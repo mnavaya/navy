@@ -1,0 +1,11 @@
+/// lightweight TMDL-ish stubs (documentation aid — not a full BIM)
+/// Import path: recreate tables via m/*.m then measures via MEASURES.dax
+
+model RGH_Ops_Finance
+  culture: en-US
+  defaultPowerBIDataSourceVersion: powerBI_V3
+
+  annotation pDataRoot = /workspace/hospital-ops
+  annotation snapshotBoarding = 2026-09-09T07:00:00-05:00
+  annotation noPHI = true
+  annotation noDiagnoses = true

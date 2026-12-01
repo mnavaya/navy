@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Research &amp; Innovation · Morut{% endblock %}
+{% block content %}
+{% include "_research_head.html" %}
+{% if section=='board' %}
+<div class="rs-kpis">
+<div class="card"><div class="label">Ideas</div><div class="value">{{ summary.ideas }}</div></div>
+{% for s,n in summary.by_status.items() %}<div class="card"><div class="label">{{ s }}</div><div class="value">{{ n }}</div></div>{% endfor %}
+<div class="card"><div class="label">Watchlist items</div><div class="value">{{ summary.watch_items }}</div></div>
+</div>
+{% if chart %}<div class="card"><h3>Impact vs effort (open, scored ideas)</h3>{{ chart|safe }}<div class="rs-small">Bubble size grows with votes. Priority = impact ÷ effort × 10 + 0.5 per vote (a simple planning heuristic, not a decision).</div></div>{% endif %}
+<form method="get" class="rs-filters" aria-label="Filter ideas">
+<div><label for="f-q">Search</label><input id="f-q" name="q" value="{{ f.q }}"></div>
+<div><label for="f-status">Status</label><select id="f-status" name="status"><option value="">All</option>{% for s in rs.STATUSES %}<option {{ 'selected' if f.status==s }}>{{ s }}</option>{% endfor %}</select></div>
+<div><label for="f-div">Division</label><select id="f-div" name="division"><option value="">All</option>{% for s in rs.DIVISIONS %}<option {{ 'selected' if f.division==s }}>{{ s }}</option>{% endfor %}</select></div>
+<div><label for="f-cat">Category</label><select id="f-cat" name="category"><option value="">All</option>{% for s in rs.CATEGORIES %}<option {{ 'selected' if f.category==s }}>{{ s }}</option>{% endfor %}</select></div>
+<button class="btn secondary sm">Filter</button></form>
+<div class="card"><h3>Ideas ranked by priority</h3><div class="table-wrap"><table><thead><tr><th>#</th><th>Idea</th><th>Division</th><th>Category</th><th>Status</th><th>Owner</th><th>Impact</th><th>Effort</th><th>Votes</th><th>Priority</th><th></th></tr></thead><tbody>
+{% for i in ideas %}<tr><td>{{ loop.index }}</td><td><a href="/research/ideas/{{ i.id }}"><strong>{{ i.title }}</strong></a>{% if i.example %}<span class="rs-example">EXAMPLE</span>{% endif %}<div class="rs-small">{{ i.id }}</div></td><td>{{ i.division }}</td><td>{{ i.category }}</td><td><span class="badge">{{ i.status }}</span></td><td>{{ i.owner or '—' }}</td><td>{{ i.impact or '—' }}</td><td>{{ i.effort or '—' }}</td><td>{{ i.votes }}</td><td>{{ i.priority if i.priority is not none else '—' }}</td>
+<td>{% if can_contribute %}<form method="post" action="/research/ideas/{{ i.id }}/vote"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="btn {{ 'secondary' if i.voted else 'ghost' }} sm" aria-label="{{ 'Remove vote from' if i.voted else 'Vote for' }} {{ i.id }}">{{ '▲ Voted' if i.voted else '▲ Vote' }}</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="11">No ideas match these filters.</td></tr>{% endfor %}</tbody></table></div></div>
+{% if can_contribute %}<h3 style="margin-top:24px">Submit an idea</h3>
+<form class="card rs-form" method="post" action="/research/ideas" style="max-width:640px"><input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<label for="n-title">Title</label><input id="n-title" name="title" maxlength="120" required>
+<label for="n-desc">Description</label><textarea id="n-desc" name="description" maxlength="1500" required></textarea>
+<label for="n-div">Department / division</label><select id="n-div" name="division">{% for s in rs.DIVISIONS %}<option>{{ s }}</option>{% endfor %}</select>
+<label for="n-cat">Category</label><select id="n-cat" name="category">{% for s in rs.CATEGORIES %}<option>{{ s }}</option>{% endfor %}</select>
+<p class="rs-small">Synthetic or de-identified text only. Emails, phone numbers and resident/family/staff IDs are rejected.</p><button class="btn" style="margin-top:8px">Submit idea</button></form>{% endif %}
+{% if journal %}<div class="rs-small" style="margin-top:14px">Hash-chained research journal: {{ 'verified' if journal.ok else 'INTEGRITY FAILURE — investigate' }} · {{ journal.records }} events</div>{% endif %}
+{% else %}
+<form method="get" class="rs-filters" aria-label="Filter watchlist">
+<div><label for="w-q">Search</label><input id="w-q" name="q" value="{{ f.q }}"></div>
+<div><label for="w-ev">Evidence level</label><select id="w-ev" name="evidence"><option value="">All</option>{% for s in rs.EVIDENCE %}<option {{ 'selected' if f.evidence==s }}>{{ s }}</option>{% endfor %}</select></div>
+<div><label for="w-tag">Tag</label><select id="w-tag" name="tag"><option value="">All</option>{% for t in tags %}<option {{ 'selected' if f.tag==t }}>{{ t }}</option>{% endfor %}</select></div>
+<button class="btn secondary sm">Filter</button></form>
+<div class="card"><h3>Research watchlist ({{ items|length }})</h3>
+{% for w in items %}<div class="rs-item"><strong>{{ w.title }}</strong>{% if w.example %}<span class="rs-example">EXAMPLE</span>{% endif %} <span class="rs-ev {{ w.evidence|replace(' ','-') }}">{{ w.evidence }}</span>
+<p style="margin:8px 0">{{ w.summary }}</p>
+<div class="rs-small"><strong>Evidence:</strong> {{ w.evidence_note }}</div>
+<div class="rs-small"><strong>Relevance to Morut:</strong> {{ w.relevance }}</div>
+<div class="rs-small"><strong>Source:</strong> {% if w.source_url %}<a href="{{ w.source_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ w.source }}</a>{% else %}{{ w.source }}{% endif %} · Added {{ w.added_on }} by {{ w.added_by }}{% if w.idea_id %} · Linked idea <a href="/research/ideas/{{ w.idea_id }}">{{ w.idea_id }}</a>{% endif %}</div>
+<div>{% for t in w.tag_list %}<span class="rs-tag">{{ t }}</span>{% endfor %}</div></div>
+{% else %}<p>No items match these filters.</p>{% endfor %}</div>
+{% if can_contribute %}<h3 style="margin-top:24px">Add a research item</h3>
+<form class="card rs-form" method="post" action="/research/watchlist" style="max-width:700px"><input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<label for="a-title">Title</label><input id="a-title" name="title" maxlength="140" required>
+<label for="a-src">Source (publication, post, vendor…)</label><input id="a-src" name="source" maxlength="140" required>
+<label for="a-url">Source link (optional, http/https)</label><input id="a-url" name="source_url" type="url" maxlength="500">
+<label for="a-sum">Summary (your words; state what the source actually claims)</label><textarea id="a-sum" name="summary" maxlength="1500" required></textarea>
+<label for="a-rel">Relevance to Morut</label><textarea id="a-rel" name="relevance" maxlength="600" required></textarea>
+<label for="a-ev">Evidence level</label><select id="a-ev" name="evidence">{% for s in rs.EVIDENCE %}<option>{{ s }}</option>{% endfor %}</select>
+<label for="a-tags">Tags (comma-separated)</label><input id="a-tags" name="tags">
+<label for="a-idea">Link to idea (optional)</label><select id="a-idea" name="idea_id"><option value="">None</option>{% for i in ideas %}<option value="{{ i.id }}">{{ i.id }} · {{ i.title }}</option>{% endfor %}</select>
+<button class="btn" style="margin-top:12px">Add to watchlist</button></form>{% endif %}
+{% endif %}
+<div class="rs-note">Research items are for learning and idea generation. Early or preclinical findings are not treatments, and no item here replaces clinical judgment or qualified review.</div>
+{% endblock %}

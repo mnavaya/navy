@@ -1,0 +1,3142 @@
+shift_date,shift,unit,budgeted_rn,actual_rn,budgeted_tech,actual_tech,census_at_shift_start,hours_overtime,sick_calls
+2026-08-20,day,ICU,6,6,2,2,10,1.8,0
+2026-08-20,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-08-20,day,Isolation,3,3,1,1,7,1.9,0
+2026-08-20,day,Observation,4,4,2,2,10,3.5,0
+2026-08-20,day,Pediatrics,5,5,2,2,9,0.0,0
+2026-08-20,day,Cardiology/Telemetry,7,6,3,3,28,5.2,1
+2026-08-20,day,Orthopedics,6,6,3,3,23,0.0,0
+2026-08-20,day,Surgical,8,8,3,3,35,4.1,0
+2026-08-20,day,MedSurg A,10,10,4,4,82,0.0,0
+2026-08-20,day,MedSurg B,10,10,4,4,82,1.5,0
+2026-08-20,day,ER,12,12,6,6,,1.2,0
+2026-08-20,day,Casualty,5,5,3,3,,1.1,0
+2026-08-20,day,OPD Medicine,4,4,2,2,,0.8,0
+2026-08-20,day,OPD Surgery,2,2,1,1,,1.4,0
+2026-08-20,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-08-20,day,OPD Orthopedics,2,2,1,1,,0.4,0
+2026-08-20,day,OPD Cardiology,2,2,1,1,,0.2,0
+2026-08-20,evening,ICU,5,5,2,2,11,1.7,0
+2026-08-20,evening,HDU/Stepdown,4,4,2,2,14,0.0,0
+2026-08-20,evening,Isolation,2,2,1,1,6,2.1,0
+2026-08-20,evening,Observation,3,3,2,2,14,2.3,0
+2026-08-20,evening,Pediatrics,4,4,2,2,8,0.0,0
+2026-08-20,evening,Cardiology/Telemetry,6,6,3,3,30,0.0,0
+2026-08-20,evening,Orthopedics,5,5,3,2,22,1.2,1
+2026-08-20,evening,Surgical,7,7,3,3,34,0.5,0
+2026-08-20,evening,MedSurg A,9,9,4,4,81,1.2,0
+2026-08-20,evening,MedSurg B,9,9,4,4,80,0.0,0
+2026-08-20,evening,ER,11,11,6,6,,0.5,0
+2026-08-20,evening,Casualty,4,4,3,3,,3.0,0
+2026-08-20,night,ICU,4,4,1,1,13,0.0,0
+2026-08-20,night,HDU/Stepdown,3,3,1,1,14,1.6,0
+2026-08-20,night,Isolation,2,2,1,1,8,1.7,0
+2026-08-20,night,Observation,2,2,1,1,14,0.0,0
+2026-08-20,night,Pediatrics,3,3,1,1,10,1.1,0
+2026-08-20,night,Cardiology/Telemetry,5,5,2,2,28,0.0,0
+2026-08-20,night,Orthopedics,4,3,2,2,21,5.2,1
+2026-08-20,night,Surgical,6,5,2,2,32,4.0,1
+2026-08-20,night,MedSurg A,8,8,3,3,83,1.7,0
+2026-08-20,night,MedSurg B,8,8,3,3,81,0.0,0
+2026-08-20,night,ER,10,10,5,5,,2.3,0
+2026-08-20,night,Casualty,3,3,2,2,,1.9,0
+2026-08-21,day,ICU,6,6,2,2,9,1.8,0
+2026-08-21,day,HDU/Stepdown,5,5,2,2,14,3.0,0
+2026-08-21,day,Isolation,3,3,1,1,5,0.0,0
+2026-08-21,day,Observation,4,4,2,2,12,2.1,0
+2026-08-21,day,Pediatrics,5,5,2,2,9,3.2,0
+2026-08-21,day,Cardiology/Telemetry,7,6,3,3,30,6.5,1
+2026-08-21,day,Orthopedics,6,6,3,3,21,0.5,0
+2026-08-21,day,Surgical,8,7,3,3,36,6.5,1
+2026-08-21,day,MedSurg A,10,10,4,4,79,0.0,0
+2026-08-21,day,MedSurg B,10,10,4,3,81,0.9,1
+2026-08-21,day,ER,12,12,6,6,,1.4,0
+2026-08-21,day,Casualty,5,5,3,3,,3.4,0
+2026-08-21,day,OPD Medicine,4,4,2,2,,1.9,0
+2026-08-21,day,OPD Surgery,2,2,1,1,,0.4,0
+2026-08-21,day,OPD Pediatrics,3,3,2,2,,0.4,0
+2026-08-21,day,OPD Orthopedics,2,2,1,1,,1.9,0
+2026-08-21,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-08-21,evening,ICU,5,5,2,2,11,1.3,0
+2026-08-21,evening,HDU/Stepdown,4,4,2,2,14,3.6,0
+2026-08-21,evening,Isolation,2,2,1,1,7,1.7,0
+2026-08-21,evening,Observation,3,3,2,2,12,0.4,0
+2026-08-21,evening,Pediatrics,4,4,2,2,9,0.8,0
+2026-08-21,evening,Cardiology/Telemetry,6,6,3,3,30,2.1,0
+2026-08-21,evening,Orthopedics,5,5,3,3,23,2.3,0
+2026-08-21,evening,Surgical,7,7,3,3,33,1.7,0
+2026-08-21,evening,MedSurg A,9,9,4,4,81,0.0,0
+2026-08-21,evening,MedSurg B,9,9,4,4,80,0.2,0
+2026-08-21,evening,ER,11,11,6,6,,0.0,0
+2026-08-21,evening,Casualty,4,4,3,3,,2.7,0
+2026-08-21,night,ICU,4,4,1,1,14,1.9,0
+2026-08-21,night,HDU/Stepdown,3,3,1,1,14,5.9,0
+2026-08-21,night,Isolation,2,2,1,1,6,2.4,0
+2026-08-21,night,Observation,2,2,1,1,13,0.7,0
+2026-08-21,night,Pediatrics,3,3,1,1,7,2.3,0
+2026-08-21,night,Cardiology/Telemetry,5,5,2,2,29,0.3,0
+2026-08-21,night,Orthopedics,4,4,2,2,23,2.8,0
+2026-08-21,night,Surgical,6,6,2,2,34,0.0,0
+2026-08-21,night,MedSurg A,8,8,3,3,82,2.0,0
+2026-08-21,night,MedSurg B,8,8,3,3,81,1.4,0
+2026-08-21,night,ER,10,10,5,5,,2.7,0
+2026-08-21,night,Casualty,3,3,2,2,,1.6,0
+2026-08-22,day,ICU,6,6,2,2,14,2.5,0
+2026-08-22,day,HDU/Stepdown,5,5,2,2,13,2.1,0
+2026-08-22,day,Isolation,3,3,1,1,7,1.5,0
+2026-08-22,day,Observation,4,3,2,2,13,5.3,1
+2026-08-22,day,Pediatrics,5,5,2,2,13,1.5,0
+2026-08-22,day,Cardiology/Telemetry,7,7,3,3,28,1.8,0
+2026-08-22,day,Orthopedics,6,6,3,3,20,1.3,0
+2026-08-22,day,Surgical,8,8,3,3,34,1.9,0
+2026-08-22,day,MedSurg A,10,10,4,4,82,2.0,0
+2026-08-22,day,MedSurg B,10,10,4,4,83,1.9,0
+2026-08-22,day,ER,12,12,6,6,,1.5,0
+2026-08-22,day,Casualty,5,5,3,3,,0.7,0
+2026-08-22,evening,ICU,5,5,2,2,11,0.1,0
+2026-08-22,evening,HDU/Stepdown,4,4,2,2,15,1.8,0
+2026-08-22,evening,Isolation,2,2,1,1,5,2.3,0
+2026-08-22,evening,Observation,3,3,2,2,10,0.0,0
+2026-08-22,evening,Pediatrics,4,4,2,2,8,3.2,0
+2026-08-22,evening,Cardiology/Telemetry,6,6,3,3,31,1.2,0
+2026-08-22,evening,Orthopedics,5,5,3,3,20,0.0,0
+2026-08-22,evening,Surgical,7,6,3,3,35,5.4,1
+2026-08-22,evening,MedSurg A,9,9,4,4,80,0.0,0
+2026-08-22,evening,MedSurg B,9,9,4,4,80,2.7,0
+2026-08-22,evening,ER,11,10,6,6,,5.7,1
+2026-08-22,evening,Casualty,4,4,3,3,,0.6,0
+2026-08-22,night,ICU,4,4,1,1,10,2.7,0
+2026-08-22,night,HDU/Stepdown,3,3,1,1,16,0.2,0
+2026-08-22,night,Isolation,2,2,1,1,8,0.6,0
+2026-08-22,night,Observation,2,2,1,1,13,0.0,1
+2026-08-22,night,Pediatrics,3,3,1,1,10,2.9,1
+2026-08-22,night,Cardiology/Telemetry,5,5,2,2,30,1.3,0
+2026-08-22,night,Orthopedics,4,4,2,2,22,1.7,0
+2026-08-22,night,Surgical,6,6,2,2,34,0.0,0
+2026-08-22,night,MedSurg A,8,7,3,3,80,8.0,1
+2026-08-22,night,MedSurg B,8,8,3,3,82,1.2,0
+2026-08-22,night,ER,10,10,5,5,,0.1,0
+2026-08-22,night,Casualty,3,3,2,2,,0.1,0
+2026-08-23,day,ICU,6,6,2,2,14,3.4,0
+2026-08-23,day,HDU/Stepdown,5,4,2,2,13,9.1,1
+2026-08-23,day,Isolation,3,3,1,1,4,2.1,0
+2026-08-23,day,Observation,4,4,2,2,11,0.0,0
+2026-08-23,day,Pediatrics,5,5,2,2,11,0.4,0
+2026-08-23,day,Cardiology/Telemetry,7,7,3,3,29,0.8,0
+2026-08-23,day,Orthopedics,6,5,3,3,21,6.8,1
+2026-08-23,day,Surgical,8,8,3,3,35,2.5,0
+2026-08-23,day,MedSurg A,10,10,4,4,82,2.1,0
+2026-08-23,day,MedSurg B,10,10,4,4,83,3.9,0
+2026-08-23,day,ER,12,12,6,6,,0.0,0
+2026-08-23,day,Casualty,5,5,3,3,,0.0,0
+2026-08-23,evening,ICU,5,5,2,2,11,0.9,0
+2026-08-23,evening,HDU/Stepdown,4,4,2,2,13,1.2,0
+2026-08-23,evening,Isolation,2,2,1,1,6,1.0,1
+2026-08-23,evening,Observation,3,2,2,2,14,5.5,1
+2026-08-23,evening,Pediatrics,4,4,2,2,11,2.9,0
+2026-08-23,evening,Cardiology/Telemetry,6,6,3,3,29,1.5,0
+2026-08-23,evening,Orthopedics,5,5,3,3,23,2.7,0
+2026-08-23,evening,Surgical,7,7,3,3,37,0.1,0
+2026-08-23,evening,MedSurg A,9,9,4,4,81,1.3,0
+2026-08-23,evening,MedSurg B,9,9,4,4,84,1.7,0
+2026-08-23,evening,ER,11,11,6,6,,0.0,0
+2026-08-23,evening,Casualty,4,4,3,3,,0.0,0
+2026-08-23,night,ICU,4,4,1,1,10,0.7,0
+2026-08-23,night,HDU/Stepdown,3,3,1,1,15,0.4,0
+2026-08-23,night,Isolation,2,2,1,1,6,2.4,0
+2026-08-23,night,Observation,2,2,1,1,14,0.8,0
+2026-08-23,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-08-23,night,Cardiology/Telemetry,5,4,2,2,30,4.7,1
+2026-08-23,night,Orthopedics,4,4,2,2,22,0.6,0
+2026-08-23,night,Surgical,6,6,2,2,36,1.5,0
+2026-08-23,night,MedSurg A,8,8,3,3,81,2.9,0
+2026-08-23,night,MedSurg B,8,8,3,3,81,3.1,0
+2026-08-23,night,ER,10,10,5,5,,1.9,0
+2026-08-23,night,Casualty,3,3,2,2,,3.6,0
+2026-08-24,day,ICU,6,6,2,2,12,0.4,0
+2026-08-24,day,HDU/Stepdown,5,5,2,2,13,2.3,0
+2026-08-24,day,Isolation,3,3,1,1,7,2.9,0
+2026-08-24,day,Observation,4,4,2,2,12,0.6,0
+2026-08-24,day,Pediatrics,5,5,2,2,10,1.9,0
+2026-08-24,day,Cardiology/Telemetry,7,7,3,3,26,3.3,0
+2026-08-24,day,Orthopedics,6,6,3,3,22,0.1,0
+2026-08-24,day,Surgical,8,8,3,3,34,2.1,0
+2026-08-24,day,MedSurg A,10,10,4,4,83,1.7,0
+2026-08-24,day,MedSurg B,10,10,4,4,81,2.0,0
+2026-08-24,day,ER,12,12,6,6,,0.5,0
+2026-08-24,day,Casualty,5,5,3,3,,2.0,0
+2026-08-24,day,OPD Medicine,4,4,2,2,,1.8,0
+2026-08-24,day,OPD Surgery,2,2,1,1,,0.7,0
+2026-08-24,day,OPD Pediatrics,3,3,2,2,,0.8,0
+2026-08-24,day,OPD Orthopedics,2,2,1,1,,1.3,0
+2026-08-24,day,OPD Cardiology,2,2,1,1,,1.2,0
+2026-08-24,evening,ICU,5,5,2,2,11,2.4,0
+2026-08-24,evening,HDU/Stepdown,4,4,2,2,17,2.9,0
+2026-08-24,evening,Isolation,2,2,1,1,5,2.1,0
+2026-08-24,evening,Observation,3,3,2,2,13,1.3,0
+2026-08-24,evening,Pediatrics,4,4,2,2,10,2.8,0
+2026-08-24,evening,Cardiology/Telemetry,6,6,3,3,27,1.4,0
+2026-08-24,evening,Orthopedics,5,5,3,3,21,0.4,0
+2026-08-24,evening,Surgical,7,7,3,3,34,1.3,0
+2026-08-24,evening,MedSurg A,9,9,4,4,85,0.0,0
+2026-08-24,evening,MedSurg B,9,9,4,4,82,1.6,0
+2026-08-24,evening,ER,11,11,6,6,,0.8,0
+2026-08-24,evening,Casualty,4,4,3,3,,0.7,0
+2026-08-24,night,ICU,4,4,1,1,10,3.4,1
+2026-08-24,night,HDU/Stepdown,3,3,1,1,13,3.1,0
+2026-08-24,night,Isolation,2,2,1,1,6,1.5,0
+2026-08-24,night,Observation,2,2,1,1,12,0.0,0
+2026-08-24,night,Pediatrics,3,3,1,1,10,1.5,0
+2026-08-24,night,Cardiology/Telemetry,5,5,2,2,27,1.0,0
+2026-08-24,night,Orthopedics,4,4,2,2,23,0.8,0
+2026-08-24,night,Surgical,6,6,2,2,34,0.9,0
+2026-08-24,night,MedSurg A,8,8,3,3,81,0.0,0
+2026-08-24,night,MedSurg B,8,8,3,3,82,1.7,0
+2026-08-24,night,ER,10,10,5,5,,0.8,0
+2026-08-24,night,Casualty,3,3,2,2,,0.9,0
+2026-08-25,day,ICU,6,6,2,2,9,0.9,0
+2026-08-25,day,HDU/Stepdown,5,5,2,2,14,0.0,0
+2026-08-25,day,Isolation,3,3,1,1,6,5.5,0
+2026-08-25,day,Observation,4,4,2,2,13,1.2,0
+2026-08-25,day,Pediatrics,5,5,2,2,9,0.0,0
+2026-08-25,day,Cardiology/Telemetry,7,7,3,2,31,3.3,1
+2026-08-25,day,Orthopedics,6,6,3,3,22,2.2,0
+2026-08-25,day,Surgical,8,8,3,3,34,0.4,0
+2026-08-25,day,MedSurg A,10,10,4,4,81,1.7,0
+2026-08-25,day,MedSurg B,10,10,4,4,80,0.9,0
+2026-08-25,day,ER,12,12,6,6,,0.0,0
+2026-08-25,day,Casualty,5,5,3,3,,3.1,0
+2026-08-25,day,OPD Medicine,4,4,2,2,,0.9,0
+2026-08-25,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-08-25,day,OPD Pediatrics,3,3,2,2,,0.6,0
+2026-08-25,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-08-25,day,OPD Cardiology,2,2,1,1,,0.9,0
+2026-08-25,evening,ICU,5,5,2,2,10,2.6,0
+2026-08-25,evening,HDU/Stepdown,4,4,2,2,15,1.3,0
+2026-08-25,evening,Isolation,2,2,1,1,6,0.0,0
+2026-08-25,evening,Observation,3,3,2,2,14,0.0,0
+2026-08-25,evening,Pediatrics,4,4,2,2,7,1.8,0
+2026-08-25,evening,Cardiology/Telemetry,6,6,3,3,26,2.2,0
+2026-08-25,evening,Orthopedics,5,5,3,3,21,0.0,0
+2026-08-25,evening,Surgical,7,7,3,3,37,0.0,0
+2026-08-25,evening,MedSurg A,9,9,4,4,83,3.1,0
+2026-08-25,evening,MedSurg B,9,9,4,4,82,1.0,0
+2026-08-25,evening,ER,11,11,6,6,,0.0,0
+2026-08-25,evening,Casualty,4,4,3,3,,0.0,0
+2026-08-25,night,ICU,4,4,1,1,10,1.0,0
+2026-08-25,night,HDU/Stepdown,3,2,1,1,14,6.5,1
+2026-08-25,night,Isolation,2,2,1,1,7,1.8,0
+2026-08-25,night,Observation,2,2,1,1,14,0.6,0
+2026-08-25,night,Pediatrics,3,2,1,1,9,5.2,1
+2026-08-25,night,Cardiology/Telemetry,5,5,2,2,25,0.7,0
+2026-08-25,night,Orthopedics,4,4,2,2,24,0.0,0
+2026-08-25,night,Surgical,6,6,2,2,35,0.4,0
+2026-08-25,night,MedSurg A,8,8,3,3,82,4.0,0
+2026-08-25,night,MedSurg B,8,8,3,3,83,3.0,0
+2026-08-25,night,ER,10,10,5,5,,0.7,0
+2026-08-25,night,Casualty,3,3,2,2,,0.9,0
+2026-08-26,day,ICU,6,6,2,2,9,1.9,0
+2026-08-26,day,HDU/Stepdown,5,5,2,2,15,1.6,0
+2026-08-26,day,Isolation,3,3,1,1,6,1.5,0
+2026-08-26,day,Observation,4,4,2,2,13,0.0,0
+2026-08-26,day,Pediatrics,5,4,2,2,10,4.5,1
+2026-08-26,day,Cardiology/Telemetry,7,7,3,3,29,1.8,0
+2026-08-26,day,Orthopedics,6,6,3,3,21,0.3,0
+2026-08-26,day,Surgical,8,8,3,2,36,1.5,1
+2026-08-26,day,MedSurg A,10,10,4,4,81,0.2,0
+2026-08-26,day,MedSurg B,10,10,4,4,81,2.6,0
+2026-08-26,day,ER,12,12,6,6,,1.7,0
+2026-08-26,day,Casualty,5,5,3,3,,1.3,0
+2026-08-26,day,OPD Medicine,4,4,2,2,,1.1,0
+2026-08-26,day,OPD Surgery,2,2,1,1,,0.8,0
+2026-08-26,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-08-26,day,OPD Orthopedics,2,2,1,1,,0.4,0
+2026-08-26,day,OPD Cardiology,2,2,1,1,,1.5,0
+2026-08-26,evening,ICU,5,5,2,2,11,0.0,0
+2026-08-26,evening,HDU/Stepdown,4,4,2,2,16,0.0,0
+2026-08-26,evening,Isolation,2,2,1,1,7,1.7,0
+2026-08-26,evening,Observation,3,3,2,2,13,0.2,0
+2026-08-26,evening,Pediatrics,4,4,2,2,10,2.3,0
+2026-08-26,evening,Cardiology/Telemetry,6,6,3,3,29,1.5,0
+2026-08-26,evening,Orthopedics,5,5,3,3,20,0.0,0
+2026-08-26,evening,Surgical,7,6,3,3,33,5.3,1
+2026-08-26,evening,MedSurg A,9,9,4,4,82,0.0,0
+2026-08-26,evening,MedSurg B,9,9,4,4,81,0.5,0
+2026-08-26,evening,ER,11,11,6,6,,0.0,0
+2026-08-26,evening,Casualty,4,4,3,3,,0.0,0
+2026-08-26,night,ICU,4,4,1,1,10,3.7,0
+2026-08-26,night,HDU/Stepdown,3,3,1,1,13,1.8,0
+2026-08-26,night,Isolation,2,1,1,1,6,4.6,1
+2026-08-26,night,Observation,2,2,1,1,13,0.9,0
+2026-08-26,night,Pediatrics,3,3,1,1,10,1.2,0
+2026-08-26,night,Cardiology/Telemetry,5,5,2,2,29,0.0,0
+2026-08-26,night,Orthopedics,4,4,2,2,21,3.7,0
+2026-08-26,night,Surgical,6,6,2,2,36,0.4,0
+2026-08-26,night,MedSurg A,8,8,3,3,83,1.1,0
+2026-08-26,night,MedSurg B,8,8,3,3,82,0.7,0
+2026-08-26,night,ER,10,10,5,5,,0.2,0
+2026-08-26,night,Casualty,3,3,2,2,,6.5,0
+2026-08-27,day,ICU,6,5,2,2,12,5.8,1
+2026-08-27,day,HDU/Stepdown,5,5,2,2,14,2.2,0
+2026-08-27,day,Isolation,3,3,1,1,7,0.3,0
+2026-08-27,day,Observation,4,4,2,2,13,2.1,0
+2026-08-27,day,Pediatrics,5,5,2,2,7,1.1,0
+2026-08-27,day,Cardiology/Telemetry,7,7,3,3,28,2.9,0
+2026-08-27,day,Orthopedics,6,6,3,2,21,2.9,1
+2026-08-27,day,Surgical,8,8,3,3,33,2.3,0
+2026-08-27,day,MedSurg A,10,10,4,4,81,2.0,0
+2026-08-27,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-08-27,day,ER,12,12,6,6,,0.0,0
+2026-08-27,day,Casualty,5,5,3,3,,1.6,0
+2026-08-27,day,OPD Medicine,4,4,2,2,,1.0,0
+2026-08-27,day,OPD Surgery,2,2,1,1,,1.6,0
+2026-08-27,day,OPD Pediatrics,3,3,2,2,,0.2,0
+2026-08-27,day,OPD Orthopedics,2,2,1,1,,0.1,0
+2026-08-27,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-08-27,evening,ICU,5,4,2,2,10,5.7,1
+2026-08-27,evening,HDU/Stepdown,4,4,2,2,14,0.6,0
+2026-08-27,evening,Isolation,2,2,1,1,9,2.6,0
+2026-08-27,evening,Observation,3,3,2,2,14,2.9,0
+2026-08-27,evening,Pediatrics,4,4,2,2,9,2.1,0
+2026-08-27,evening,Cardiology/Telemetry,6,6,3,3,28,1.8,0
+2026-08-27,evening,Orthopedics,5,5,3,3,22,1.0,0
+2026-08-27,evening,Surgical,7,7,3,3,36,0.7,0
+2026-08-27,evening,MedSurg A,9,9,4,4,81,1.7,0
+2026-08-27,evening,MedSurg B,9,9,4,4,81,1.0,0
+2026-08-27,evening,ER,11,11,6,6,,3.1,0
+2026-08-27,evening,Casualty,4,4,3,3,,0.0,0
+2026-08-27,night,ICU,4,3,1,1,11,4.0,1
+2026-08-27,night,HDU/Stepdown,3,3,1,1,14,0.0,0
+2026-08-27,night,Isolation,2,2,1,1,5,0.3,0
+2026-08-27,night,Observation,2,2,1,1,13,0.4,0
+2026-08-27,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-08-27,night,Cardiology/Telemetry,5,5,2,2,29,0.3,0
+2026-08-27,night,Orthopedics,4,4,2,2,23,1.6,0
+2026-08-27,night,Surgical,6,6,2,2,35,2.3,0
+2026-08-27,night,MedSurg A,8,8,3,3,84,0.8,0
+2026-08-27,night,MedSurg B,8,8,3,2,83,2.6,1
+2026-08-27,night,ER,10,10,5,5,,1.5,0
+2026-08-27,night,Casualty,3,3,2,2,,0.6,0
+2026-08-28,day,ICU,6,6,2,2,11,1.5,0
+2026-08-28,day,HDU/Stepdown,5,5,2,2,14,0.0,0
+2026-08-28,day,Isolation,3,3,1,1,6,0.0,0
+2026-08-28,day,Observation,4,4,2,2,13,1.3,0
+2026-08-28,day,Pediatrics,5,5,2,2,10,0.3,0
+2026-08-28,day,Cardiology/Telemetry,7,7,3,3,30,3.0,0
+2026-08-28,day,Orthopedics,6,5,3,3,22,5.7,1
+2026-08-28,day,Surgical,8,8,3,3,34,0.0,0
+2026-08-28,day,MedSurg A,10,10,4,4,82,2.2,0
+2026-08-28,day,MedSurg B,10,10,4,4,83,2.3,0
+2026-08-28,day,ER,12,12,6,6,,1.7,0
+2026-08-28,day,Casualty,5,5,3,3,,0.7,0
+2026-08-28,day,OPD Medicine,4,4,2,2,,0.5,0
+2026-08-28,day,OPD Surgery,2,2,1,1,,1.4,0
+2026-08-28,day,OPD Pediatrics,3,3,2,2,,0.2,0
+2026-08-28,day,OPD Orthopedics,2,2,1,1,,0.8,0
+2026-08-28,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-08-28,evening,ICU,5,5,2,2,11,2.7,0
+2026-08-28,evening,HDU/Stepdown,4,4,2,2,16,2.3,0
+2026-08-28,evening,Isolation,2,1,1,1,6,7.0,1
+2026-08-28,evening,Observation,3,2,2,2,11,5.0,1
+2026-08-28,evening,Pediatrics,4,4,2,2,11,0.0,0
+2026-08-28,evening,Cardiology/Telemetry,6,6,3,2,27,3.1,1
+2026-08-28,evening,Orthopedics,5,5,3,3,20,0.0,0
+2026-08-28,evening,Surgical,7,7,3,3,34,0.2,0
+2026-08-28,evening,MedSurg A,9,9,4,4,84,0.0,0
+2026-08-28,evening,MedSurg B,9,9,4,4,82,2.4,0
+2026-08-28,evening,ER,11,11,6,6,,4.1,0
+2026-08-28,evening,Casualty,4,4,3,3,,1.7,0
+2026-08-28,night,ICU,4,4,1,1,11,0.1,0
+2026-08-28,night,HDU/Stepdown,3,3,1,1,12,1.1,0
+2026-08-28,night,Isolation,2,2,1,1,6,0.1,0
+2026-08-28,night,Observation,2,2,1,1,14,0.0,0
+2026-08-28,night,Pediatrics,3,3,1,1,11,0.0,0
+2026-08-28,night,Cardiology/Telemetry,5,5,2,2,28,0.0,0
+2026-08-28,night,Orthopedics,4,4,2,2,21,1.8,0
+2026-08-28,night,Surgical,6,6,2,2,35,2.5,0
+2026-08-28,night,MedSurg A,8,7,3,3,80,6.0,1
+2026-08-28,night,MedSurg B,8,8,3,3,81,0.0,0
+2026-08-28,night,ER,10,9,5,5,,5.9,1
+2026-08-28,night,Casualty,3,3,2,2,,0.0,0
+2026-08-29,day,ICU,6,6,2,2,12,0.0,0
+2026-08-29,day,HDU/Stepdown,5,5,2,2,15,1.8,0
+2026-08-29,day,Isolation,3,3,1,1,8,2.1,0
+2026-08-29,day,Observation,4,4,2,2,11,0.0,0
+2026-08-29,day,Pediatrics,5,5,2,2,11,2.1,0
+2026-08-29,day,Cardiology/Telemetry,7,7,3,3,28,1.1,0
+2026-08-29,day,Orthopedics,6,6,3,3,23,2.1,0
+2026-08-29,day,Surgical,8,8,3,3,34,1.7,0
+2026-08-29,day,MedSurg A,10,10,4,4,82,0.6,0
+2026-08-29,day,MedSurg B,10,10,4,4,82,0.8,0
+2026-08-29,day,ER,12,11,6,6,,5.8,1
+2026-08-29,day,Casualty,5,4,3,3,,4.6,1
+2026-08-29,evening,ICU,5,5,2,2,12,2.6,0
+2026-08-29,evening,HDU/Stepdown,4,4,2,2,13,0.0,0
+2026-08-29,evening,Isolation,2,2,1,1,5,0.0,0
+2026-08-29,evening,Observation,3,3,2,2,15,4.5,0
+2026-08-29,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-08-29,evening,Cardiology/Telemetry,6,6,3,3,31,0.0,0
+2026-08-29,evening,Orthopedics,5,5,3,3,24,1.8,0
+2026-08-29,evening,Surgical,7,7,3,3,35,0.7,0
+2026-08-29,evening,MedSurg A,9,9,4,4,83,0.4,0
+2026-08-29,evening,MedSurg B,9,9,4,4,82,4.0,0
+2026-08-29,evening,ER,11,11,6,6,,0.3,0
+2026-08-29,evening,Casualty,4,4,3,3,,1.4,0
+2026-08-29,night,ICU,4,4,1,1,10,5.2,0
+2026-08-29,night,HDU/Stepdown,3,3,1,1,14,0.1,0
+2026-08-29,night,Isolation,2,2,1,1,8,0.0,0
+2026-08-29,night,Observation,2,2,1,1,12,1.2,0
+2026-08-29,night,Pediatrics,3,3,1,1,10,0.3,0
+2026-08-29,night,Cardiology/Telemetry,5,5,2,1,30,0.0,1
+2026-08-29,night,Orthopedics,4,3,2,2,22,6.2,1
+2026-08-29,night,Surgical,6,6,2,2,34,0.0,0
+2026-08-29,night,MedSurg A,8,8,3,3,83,0.0,0
+2026-08-29,night,MedSurg B,8,8,3,3,85,1.3,0
+2026-08-29,night,ER,10,10,5,5,,3.8,0
+2026-08-29,night,Casualty,3,2,2,2,,6.0,1
+2026-08-30,day,ICU,6,6,2,2,12,1.8,0
+2026-08-30,day,HDU/Stepdown,5,5,2,2,14,0.0,0
+2026-08-30,day,Isolation,3,3,1,1,7,3.1,0
+2026-08-30,day,Observation,4,4,2,2,12,0.3,0
+2026-08-30,day,Pediatrics,5,5,2,2,11,3.1,0
+2026-08-30,day,Cardiology/Telemetry,7,6,3,3,29,6.4,1
+2026-08-30,day,Orthopedics,6,6,3,3,20,3.6,0
+2026-08-30,day,Surgical,8,8,3,3,32,1.4,0
+2026-08-30,day,MedSurg A,10,10,4,4,80,2.8,0
+2026-08-30,day,MedSurg B,10,10,4,4,81,0.9,0
+2026-08-30,day,ER,12,12,6,6,,1.9,0
+2026-08-30,day,Casualty,5,5,3,3,,1.9,0
+2026-08-30,evening,ICU,5,5,2,2,10,2.5,0
+2026-08-30,evening,HDU/Stepdown,4,4,2,2,14,0.1,0
+2026-08-30,evening,Isolation,2,2,1,1,6,1.5,0
+2026-08-30,evening,Observation,3,2,2,2,12,4.6,1
+2026-08-30,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-08-30,evening,Cardiology/Telemetry,6,6,3,3,30,0.6,0
+2026-08-30,evening,Orthopedics,5,5,3,3,22,1.3,0
+2026-08-30,evening,Surgical,7,6,3,3,34,5.4,1
+2026-08-30,evening,MedSurg A,9,9,4,4,83,1.2,0
+2026-08-30,evening,MedSurg B,9,9,4,4,83,3.5,0
+2026-08-30,evening,ER,11,11,6,6,,0.0,0
+2026-08-30,evening,Casualty,4,4,3,3,,3.2,0
+2026-08-30,night,ICU,4,4,1,1,13,1.6,0
+2026-08-30,night,HDU/Stepdown,3,3,1,1,13,2.7,0
+2026-08-30,night,Isolation,2,2,1,1,6,0.4,0
+2026-08-30,night,Observation,2,2,1,1,13,5.5,0
+2026-08-30,night,Pediatrics,3,3,1,1,7,1.2,0
+2026-08-30,night,Cardiology/Telemetry,5,5,2,2,29,0.9,0
+2026-08-30,night,Orthopedics,4,4,2,2,22,0.0,0
+2026-08-30,night,Surgical,6,6,2,2,34,0.4,0
+2026-08-30,night,MedSurg A,8,8,3,3,84,0.7,0
+2026-08-30,night,MedSurg B,8,8,3,3,83,0.0,0
+2026-08-30,night,ER,10,10,5,5,,1.0,0
+2026-08-30,night,Casualty,3,3,2,2,,1.3,0
+2026-08-31,day,ICU,6,6,2,2,13,0.1,0
+2026-08-31,day,HDU/Stepdown,5,5,2,2,16,2.8,0
+2026-08-31,day,Isolation,3,3,1,1,7,0.7,0
+2026-08-31,day,Observation,4,4,2,2,12,2.0,0
+2026-08-31,day,Pediatrics,5,4,2,2,8,5.5,1
+2026-08-31,day,Cardiology/Telemetry,7,7,3,3,29,0.2,0
+2026-08-31,day,Orthopedics,6,6,3,3,21,2.0,0
+2026-08-31,day,Surgical,8,7,3,3,34,5.5,1
+2026-08-31,day,MedSurg A,10,10,4,4,81,0.0,0
+2026-08-31,day,MedSurg B,10,10,4,4,80,0.7,0
+2026-08-31,day,ER,12,12,6,6,,0.8,0
+2026-08-31,day,Casualty,5,5,3,3,,0.0,0
+2026-08-31,day,OPD Medicine,4,4,2,2,,0.7,0
+2026-08-31,day,OPD Surgery,2,2,1,1,,0.5,0
+2026-08-31,day,OPD Pediatrics,3,3,2,2,,1.1,0
+2026-08-31,day,OPD Orthopedics,2,2,1,1,,0.8,0
+2026-08-31,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-08-31,evening,ICU,5,5,2,2,11,3.0,0
+2026-08-31,evening,HDU/Stepdown,4,4,2,2,15,1.9,0
+2026-08-31,evening,Isolation,2,2,1,1,6,0.0,1
+2026-08-31,evening,Observation,3,3,2,2,13,0.0,0
+2026-08-31,evening,Pediatrics,4,4,2,2,9,0.3,0
+2026-08-31,evening,Cardiology/Telemetry,6,6,3,3,28,1.7,0
+2026-08-31,evening,Orthopedics,5,5,3,3,21,3.0,0
+2026-08-31,evening,Surgical,7,7,3,3,35,1.0,0
+2026-08-31,evening,MedSurg A,9,9,4,4,83,2.3,0
+2026-08-31,evening,MedSurg B,9,9,4,4,82,0.0,0
+2026-08-31,evening,ER,11,11,6,6,,0.3,0
+2026-08-31,evening,Casualty,4,4,3,3,,1.8,0
+2026-08-31,night,ICU,4,4,1,1,11,2.2,0
+2026-08-31,night,HDU/Stepdown,3,3,1,1,15,0.0,0
+2026-08-31,night,Isolation,2,2,1,1,8,1.5,0
+2026-08-31,night,Observation,2,2,1,1,13,0.0,0
+2026-08-31,night,Pediatrics,3,3,1,1,10,0.6,0
+2026-08-31,night,Cardiology/Telemetry,5,5,2,2,29,2.2,0
+2026-08-31,night,Orthopedics,4,4,2,2,23,3.3,0
+2026-08-31,night,Surgical,6,6,2,2,34,0.6,0
+2026-08-31,night,MedSurg A,8,8,3,3,83,0.8,0
+2026-08-31,night,MedSurg B,8,8,3,3,78,1.5,0
+2026-08-31,night,ER,10,10,5,5,,1.4,0
+2026-08-31,night,Casualty,3,3,2,2,,2.5,0
+2026-09-01,day,ICU,6,6,2,2,14,0.8,0
+2026-09-01,day,HDU/Stepdown,5,5,2,2,14,1.2,0
+2026-09-01,day,Isolation,3,3,1,1,6,0.8,0
+2026-09-01,day,Observation,4,4,2,2,14,0.4,0
+2026-09-01,day,Pediatrics,5,5,2,2,10,2.4,0
+2026-09-01,day,Cardiology/Telemetry,7,7,3,3,29,0.2,0
+2026-09-01,day,Orthopedics,6,6,3,3,21,0.6,0
+2026-09-01,day,Surgical,8,8,3,3,36,0.0,0
+2026-09-01,day,MedSurg A,10,10,4,4,83,0.8,0
+2026-09-01,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-09-01,day,ER,12,12,6,6,,2.2,0
+2026-09-01,day,Casualty,5,5,3,3,,3.2,0
+2026-09-01,day,OPD Medicine,4,4,2,2,,6.5,0
+2026-09-01,day,OPD Surgery,2,2,1,1,,0.4,0
+2026-09-01,day,OPD Pediatrics,3,3,2,2,,0.6,0
+2026-09-01,day,OPD Orthopedics,2,2,1,1,,0.2,0
+2026-09-01,day,OPD Cardiology,2,2,1,1,,0.6,0
+2026-09-01,evening,ICU,5,5,2,2,13,1.5,0
+2026-09-01,evening,HDU/Stepdown,4,4,2,2,18,0.6,0
+2026-09-01,evening,Isolation,2,2,1,1,6,2.0,0
+2026-09-01,evening,Observation,3,3,2,2,11,2.7,0
+2026-09-01,evening,Pediatrics,4,4,2,2,9,4.2,0
+2026-09-01,evening,Cardiology/Telemetry,6,6,3,3,27,1.4,0
+2026-09-01,evening,Orthopedics,5,5,3,3,22,0.0,0
+2026-09-01,evening,Surgical,7,7,3,3,34,1.6,0
+2026-09-01,evening,MedSurg A,9,9,4,4,82,1.1,0
+2026-09-01,evening,MedSurg B,9,9,4,4,84,0.9,0
+2026-09-01,evening,ER,11,11,6,6,,14.0,1
+2026-09-01,evening,Casualty,4,4,3,3,,1.5,0
+2026-09-01,night,ICU,4,4,1,1,12,1.1,0
+2026-09-01,night,HDU/Stepdown,3,3,1,1,15,3.3,0
+2026-09-01,night,Isolation,2,2,1,1,8,4.1,0
+2026-09-01,night,Observation,2,2,1,1,13,0.0,0
+2026-09-01,night,Pediatrics,3,3,1,1,9,1.0,0
+2026-09-01,night,Cardiology/Telemetry,5,5,2,2,29,0.1,0
+2026-09-01,night,Orthopedics,4,4,2,2,21,1.4,0
+2026-09-01,night,Surgical,6,6,2,2,35,0.0,0
+2026-09-01,night,MedSurg A,8,7,3,3,82,9.0,1
+2026-09-01,night,MedSurg B,8,6,3,3,82,16.5,2
+2026-09-01,night,ER,10,10,5,5,,11.5,1
+2026-09-01,night,Casualty,3,3,2,2,,3.3,0
+2026-09-02,day,ICU,6,6,2,2,13,1.0,0
+2026-09-02,day,HDU/Stepdown,5,5,2,2,14,0.6,0
+2026-09-02,day,Isolation,3,3,1,1,5,0.9,0
+2026-09-02,day,Observation,4,4,2,2,12,0.0,0
+2026-09-02,day,Pediatrics,5,5,2,2,8,2.1,0
+2026-09-02,day,Cardiology/Telemetry,7,7,3,3,30,0.9,0
+2026-09-02,day,Orthopedics,6,6,3,3,21,3.3,0
+2026-09-02,day,Surgical,8,8,3,3,35,0.0,0
+2026-09-02,day,MedSurg A,10,10,4,4,83,0.9,0
+2026-09-02,day,MedSurg B,10,9,4,4,81,5.0,1
+2026-09-02,day,ER,12,12,6,6,,2.3,0
+2026-09-02,day,Casualty,5,5,3,3,,2.5,0
+2026-09-02,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-09-02,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-02,day,OPD Pediatrics,3,3,2,2,,1.6,0
+2026-09-02,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-09-02,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-02,evening,ICU,5,5,2,1,11,0.0,1
+2026-09-02,evening,HDU/Stepdown,4,4,2,2,15,0.0,0
+2026-09-02,evening,Isolation,2,1,1,1,7,6.4,2
+2026-09-02,evening,Observation,3,3,2,1,11,0.0,1
+2026-09-02,evening,Pediatrics,4,4,2,2,10,0.0,0
+2026-09-02,evening,Cardiology/Telemetry,6,6,3,3,30,0.1,0
+2026-09-02,evening,Orthopedics,5,5,3,3,22,2.7,0
+2026-09-02,evening,Surgical,7,7,3,3,37,2.3,0
+2026-09-02,evening,MedSurg A,9,9,4,4,82,0.0,0
+2026-09-02,evening,MedSurg B,9,9,4,4,82,0.9,0
+2026-09-02,evening,ER,11,11,6,6,,1.2,0
+2026-09-02,evening,Casualty,4,4,3,3,,1.0,0
+2026-09-02,night,ICU,4,4,1,1,8,1.8,0
+2026-09-02,night,HDU/Stepdown,3,3,1,1,14,2.8,0
+2026-09-02,night,Isolation,2,2,1,1,6,1.4,0
+2026-09-02,night,Observation,2,2,1,1,13,1.1,0
+2026-09-02,night,Pediatrics,3,3,1,1,12,0.0,0
+2026-09-02,night,Cardiology/Telemetry,5,4,2,2,30,4.3,1
+2026-09-02,night,Orthopedics,4,3,2,2,21,4.7,1
+2026-09-02,night,Surgical,6,5,2,2,35,4.0,1
+2026-09-02,night,MedSurg A,8,8,3,3,82,1.7,0
+2026-09-02,night,MedSurg B,8,8,3,3,82,1.0,0
+2026-09-02,night,ER,10,10,5,5,,0.0,0
+2026-09-02,night,Casualty,3,3,2,2,,2.7,0
+2026-09-03,day,ICU,6,6,2,2,12,1.0,0
+2026-09-03,day,HDU/Stepdown,5,5,2,2,13,0.4,0
+2026-09-03,day,Isolation,3,3,1,1,6,0.0,0
+2026-09-03,day,Observation,4,4,2,2,12,0.5,0
+2026-09-03,day,Pediatrics,5,5,2,2,8,0.0,0
+2026-09-03,day,Cardiology/Telemetry,7,7,3,3,28,0.0,0
+2026-09-03,day,Orthopedics,6,6,3,3,20,0.0,0
+2026-09-03,day,Surgical,8,8,3,3,36,1.9,0
+2026-09-03,day,MedSurg A,10,10,4,4,83,1.6,0
+2026-09-03,day,MedSurg B,10,9,4,4,82,6.5,1
+2026-09-03,day,ER,12,12,6,6,,2.7,0
+2026-09-03,day,Casualty,5,5,3,3,,0.9,0
+2026-09-03,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-09-03,day,OPD Surgery,2,2,1,1,,1.0,0
+2026-09-03,day,OPD Pediatrics,3,3,2,2,,1.5,0
+2026-09-03,day,OPD Orthopedics,2,2,1,1,,0.7,0
+2026-09-03,day,OPD Cardiology,2,2,1,1,,0.1,0
+2026-09-03,evening,ICU,5,5,2,2,11,2.6,0
+2026-09-03,evening,HDU/Stepdown,4,4,2,2,13,0.0,0
+2026-09-03,evening,Isolation,2,2,1,1,9,1.6,0
+2026-09-03,evening,Observation,3,3,2,2,13,1.4,0
+2026-09-03,evening,Pediatrics,4,4,2,2,9,2.2,0
+2026-09-03,evening,Cardiology/Telemetry,6,6,3,3,27,0.0,0
+2026-09-03,evening,Orthopedics,5,5,3,3,24,3.1,0
+2026-09-03,evening,Surgical,7,7,3,3,34,2.7,0
+2026-09-03,evening,MedSurg A,9,9,4,4,81,1.7,0
+2026-09-03,evening,MedSurg B,9,9,4,4,82,1.3,0
+2026-09-03,evening,ER,11,11,6,6,,0.0,0
+2026-09-03,evening,Casualty,4,4,3,3,,3.5,0
+2026-09-03,night,ICU,4,4,1,1,11,1.8,0
+2026-09-03,night,HDU/Stepdown,3,3,1,1,13,1.6,0
+2026-09-03,night,Isolation,2,2,1,1,6,1.5,0
+2026-09-03,night,Observation,2,2,1,1,13,0.4,0
+2026-09-03,night,Pediatrics,3,2,1,1,9,7.2,1
+2026-09-03,night,Cardiology/Telemetry,5,5,2,2,30,0.0,0
+2026-09-03,night,Orthopedics,4,4,2,2,22,1.6,0
+2026-09-03,night,Surgical,6,6,2,2,35,1.1,0
+2026-09-03,night,MedSurg A,8,8,3,3,81,0.8,0
+2026-09-03,night,MedSurg B,8,8,3,3,82,0.9,0
+2026-09-03,night,ER,10,10,5,5,,1.0,0
+2026-09-03,night,Casualty,3,3,2,1,,0.9,1
+2026-09-04,day,ICU,6,6,2,2,10,1.8,0
+2026-09-04,day,HDU/Stepdown,5,5,2,2,13,1.8,0
+2026-09-04,day,Isolation,3,3,1,1,6,2.9,0
+2026-09-04,day,Observation,4,4,2,2,13,0.0,0
+2026-09-04,day,Pediatrics,5,5,2,2,10,0.0,0
+2026-09-04,day,Cardiology/Telemetry,7,7,3,3,27,3.2,0
+2026-09-04,day,Orthopedics,6,6,3,3,23,1.0,0
+2026-09-04,day,Surgical,8,8,3,3,34,0.0,0
+2026-09-04,day,MedSurg A,10,10,4,4,81,2.8,0
+2026-09-04,day,MedSurg B,10,10,4,4,81,4.1,0
+2026-09-04,day,ER,12,12,6,6,,0.0,0
+2026-09-04,day,Casualty,5,5,3,3,,0.5,0
+2026-09-04,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-09-04,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-04,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-09-04,day,OPD Orthopedics,2,2,1,1,,0.4,0
+2026-09-04,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-04,evening,ICU,5,5,2,2,11,0.0,0
+2026-09-04,evening,HDU/Stepdown,4,4,2,2,15,3.7,0
+2026-09-04,evening,Isolation,2,2,1,1,5,2.7,0
+2026-09-04,evening,Observation,3,3,2,2,11,0.0,0
+2026-09-04,evening,Pediatrics,4,4,2,2,12,1.1,0
+2026-09-04,evening,Cardiology/Telemetry,6,6,3,3,28,3.9,0
+2026-09-04,evening,Orthopedics,5,5,3,3,22,1.9,0
+2026-09-04,evening,Surgical,7,6,3,3,34,5.6,1
+2026-09-04,evening,MedSurg A,9,9,4,4,81,0.9,0
+2026-09-04,evening,MedSurg B,9,9,4,3,84,1.2,1
+2026-09-04,evening,ER,11,11,6,5,,3.8,1
+2026-09-04,evening,Casualty,4,4,3,3,,2.8,0
+2026-09-04,night,ICU,4,4,1,1,9,3.4,0
+2026-09-04,night,HDU/Stepdown,3,3,1,1,13,2.0,0
+2026-09-04,night,Isolation,2,1,1,1,7,4.0,1
+2026-09-04,night,Observation,2,2,1,1,13,2.7,0
+2026-09-04,night,Pediatrics,3,3,1,1,9,4.5,0
+2026-09-04,night,Cardiology/Telemetry,5,5,2,2,31,0.0,0
+2026-09-04,night,Orthopedics,4,4,2,2,22,3.1,0
+2026-09-04,night,Surgical,6,6,2,2,34,0.0,0
+2026-09-04,night,MedSurg A,8,8,3,3,81,0.8,0
+2026-09-04,night,MedSurg B,8,8,3,3,82,1.4,0
+2026-09-04,night,ER,10,10,5,5,,0.6,0
+2026-09-04,night,Casualty,3,2,2,2,,6.4,1
+2026-09-05,day,ICU,6,6,2,2,14,2.8,0
+2026-09-05,day,HDU/Stepdown,5,5,2,2,13,2.1,0
+2026-09-05,day,Isolation,3,3,1,1,4,1.9,0
+2026-09-05,day,Observation,4,3,2,2,12,4.0,1
+2026-09-05,day,Pediatrics,5,5,2,2,9,2.4,0
+2026-09-05,day,Cardiology/Telemetry,7,7,3,3,30,0.9,0
+2026-09-05,day,Orthopedics,6,6,3,3,22,1.2,0
+2026-09-05,day,Surgical,8,8,3,3,34,1.1,0
+2026-09-05,day,MedSurg A,10,10,4,4,82,0.0,0
+2026-09-05,day,MedSurg B,10,10,4,4,82,0.6,0
+2026-09-05,day,ER,12,12,6,6,,1.1,0
+2026-09-05,day,Casualty,5,5,3,3,,2.4,0
+2026-09-05,evening,ICU,5,5,2,2,11,1.0,0
+2026-09-05,evening,HDU/Stepdown,4,4,2,2,12,0.1,0
+2026-09-05,evening,Isolation,2,2,1,1,4,1.7,0
+2026-09-05,evening,Observation,3,3,2,2,12,0.4,0
+2026-09-05,evening,Pediatrics,4,4,2,2,6,1.8,0
+2026-09-05,evening,Cardiology/Telemetry,6,6,3,3,28,2.8,0
+2026-09-05,evening,Orthopedics,5,5,3,3,23,3.0,0
+2026-09-05,evening,Surgical,7,7,3,3,35,1.8,0
+2026-09-05,evening,MedSurg A,9,9,4,4,80,3.5,0
+2026-09-05,evening,MedSurg B,9,9,4,4,81,1.4,0
+2026-09-05,evening,ER,11,11,6,6,,0.7,0
+2026-09-05,evening,Casualty,4,4,3,3,,1.5,0
+2026-09-05,night,ICU,4,4,1,1,11,1.3,0
+2026-09-05,night,HDU/Stepdown,3,3,1,1,15,3.3,0
+2026-09-05,night,Isolation,2,2,1,1,6,2.0,0
+2026-09-05,night,Observation,2,1,1,1,12,7.4,1
+2026-09-05,night,Pediatrics,3,3,1,1,8,1.6,0
+2026-09-05,night,Cardiology/Telemetry,5,4,2,2,28,5.9,1
+2026-09-05,night,Orthopedics,4,3,2,2,20,6.6,1
+2026-09-05,night,Surgical,6,6,2,2,36,1.7,0
+2026-09-05,night,MedSurg A,8,8,3,3,81,0.7,0
+2026-09-05,night,MedSurg B,8,8,3,3,84,0.6,0
+2026-09-05,night,ER,10,10,5,5,,0.8,0
+2026-09-05,night,Casualty,3,3,2,2,,0.0,0
+2026-09-06,day,ICU,6,6,2,2,13,2.0,0
+2026-09-06,day,HDU/Stepdown,5,5,2,2,16,0.5,0
+2026-09-06,day,Isolation,3,3,1,1,6,0.0,0
+2026-09-06,day,Observation,4,4,2,2,13,0.7,0
+2026-09-06,day,Pediatrics,5,5,2,2,9,2.9,0
+2026-09-06,day,Cardiology/Telemetry,7,6,3,3,29,5.8,1
+2026-09-06,day,Orthopedics,6,6,3,3,22,1.2,0
+2026-09-06,day,Surgical,8,8,3,3,32,1.3,0
+2026-09-06,day,MedSurg A,10,10,4,4,80,1.7,0
+2026-09-06,day,MedSurg B,10,10,4,4,82,4.5,0
+2026-09-06,day,ER,12,12,6,6,,0.0,0
+2026-09-06,day,Casualty,5,5,3,3,,0.3,0
+2026-09-06,evening,ICU,5,5,2,2,11,1.4,0
+2026-09-06,evening,HDU/Stepdown,4,4,2,2,15,1.8,0
+2026-09-06,evening,Isolation,2,2,1,1,7,0.0,0
+2026-09-06,evening,Observation,3,3,2,2,12,1.0,0
+2026-09-06,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-09-06,evening,Cardiology/Telemetry,6,6,3,3,31,3.3,0
+2026-09-06,evening,Orthopedics,5,5,3,3,23,1.6,0
+2026-09-06,evening,Surgical,7,7,3,3,35,1.4,0
+2026-09-06,evening,MedSurg A,9,9,4,4,80,0.0,0
+2026-09-06,evening,MedSurg B,9,8,4,4,81,4.0,1
+2026-09-06,evening,ER,11,11,6,6,,0.8,0
+2026-09-06,evening,Casualty,4,4,3,3,,0.0,0
+2026-09-06,night,ICU,4,4,1,1,12,4.4,0
+2026-09-06,night,HDU/Stepdown,3,2,1,1,15,6.8,1
+2026-09-06,night,Isolation,2,2,1,1,5,0.3,0
+2026-09-06,night,Observation,2,1,1,1,15,5.3,1
+2026-09-06,night,Pediatrics,3,3,1,1,8,2.9,0
+2026-09-06,night,Cardiology/Telemetry,5,5,2,2,28,0.5,0
+2026-09-06,night,Orthopedics,4,4,2,2,22,0.8,0
+2026-09-06,night,Surgical,6,6,2,2,35,2.5,0
+2026-09-06,night,MedSurg A,8,8,3,3,82,4.0,0
+2026-09-06,night,MedSurg B,8,8,3,3,81,0.3,0
+2026-09-06,night,ER,10,9,5,5,,7.2,1
+2026-09-06,night,Casualty,3,3,2,2,,0.3,0
+2026-09-07,day,ICU,6,5,2,1,11,4.6,2
+2026-09-07,day,HDU/Stepdown,5,5,2,2,14,3.1,0
+2026-09-07,day,Isolation,3,3,1,1,7,2.2,0
+2026-09-07,day,Observation,4,4,2,2,14,0.0,0
+2026-09-07,day,Pediatrics,5,5,2,2,7,1.2,0
+2026-09-07,day,Cardiology/Telemetry,7,7,3,3,29,0.3,0
+2026-09-07,day,Orthopedics,6,6,3,3,18,0.9,0
+2026-09-07,day,Surgical,8,8,3,3,37,2.8,0
+2026-09-07,day,MedSurg A,10,9,4,4,83,4.0,1
+2026-09-07,day,MedSurg B,10,10,4,4,82,1.8,0
+2026-09-07,day,ER,12,12,6,6,,0.0,0
+2026-09-07,day,Casualty,5,5,3,3,,0.0,0
+2026-09-07,day,OPD Medicine,4,4,2,2,,1.6,0
+2026-09-07,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-07,day,OPD Pediatrics,3,3,2,2,,0.5,0
+2026-09-07,day,OPD Orthopedics,2,2,1,1,,0.8,0
+2026-09-07,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-07,evening,ICU,5,5,2,2,10,0.0,0
+2026-09-07,evening,HDU/Stepdown,4,4,2,2,12,0.4,0
+2026-09-07,evening,Isolation,2,2,1,1,5,4.8,0
+2026-09-07,evening,Observation,3,2,2,2,13,5.9,1
+2026-09-07,evening,Pediatrics,4,4,2,2,9,1.5,0
+2026-09-07,evening,Cardiology/Telemetry,6,6,3,3,30,2.2,0
+2026-09-07,evening,Orthopedics,5,4,3,3,21,6.9,1
+2026-09-07,evening,Surgical,7,7,3,3,35,2.5,0
+2026-09-07,evening,MedSurg A,9,9,4,4,82,1.4,0
+2026-09-07,evening,MedSurg B,9,9,4,4,82,1.3,0
+2026-09-07,evening,ER,11,11,6,6,,0.0,0
+2026-09-07,evening,Casualty,4,4,3,3,,0.0,0
+2026-09-07,night,ICU,4,4,1,1,11,2.1,0
+2026-09-07,night,HDU/Stepdown,3,3,1,1,12,1.8,0
+2026-09-07,night,Isolation,2,2,1,1,6,2.7,0
+2026-09-07,night,Observation,2,2,1,1,12,0.0,0
+2026-09-07,night,Pediatrics,3,2,1,1,10,4.9,1
+2026-09-07,night,Cardiology/Telemetry,5,5,2,1,29,1.8,1
+2026-09-07,night,Orthopedics,4,4,2,2,22,0.1,0
+2026-09-07,night,Surgical,6,6,2,2,34,0.0,0
+2026-09-07,night,MedSurg A,8,8,3,3,83,1.8,0
+2026-09-07,night,MedSurg B,8,8,3,3,81,0.8,0
+2026-09-07,night,ER,10,10,5,5,,0.8,0
+2026-09-07,night,Casualty,3,3,2,2,,0.1,0
+2026-09-08,day,ICU,6,6,2,2,10,1.6,0
+2026-09-08,day,HDU/Stepdown,5,5,2,2,14,2.9,0
+2026-09-08,day,Isolation,3,3,1,1,8,0.0,0
+2026-09-08,day,Observation,4,4,2,2,13,0.0,0
+2026-09-08,day,Pediatrics,5,5,2,2,9,2.4,0
+2026-09-08,day,Cardiology/Telemetry,7,7,3,3,29,1.5,0
+2026-09-08,day,Orthopedics,6,6,3,3,22,0.0,0
+2026-09-08,day,Surgical,8,8,3,3,33,2.4,0
+2026-09-08,day,MedSurg A,10,10,4,4,81,1.2,0
+2026-09-08,day,MedSurg B,10,9,4,4,81,6.3,1
+2026-09-08,day,ER,12,12,6,6,,0.0,0
+2026-09-08,day,Casualty,5,4,3,3,,4.0,1
+2026-09-08,day,OPD Medicine,4,4,2,2,,1.3,0
+2026-09-08,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-08,day,OPD Pediatrics,3,3,2,2,,0.6,0
+2026-09-08,day,OPD Orthopedics,2,2,1,1,,0.8,0
+2026-09-08,day,OPD Cardiology,2,2,1,1,,1.0,0
+2026-09-08,evening,ICU,5,4,2,2,10,4.1,1
+2026-09-08,evening,HDU/Stepdown,4,4,2,2,14,0.7,0
+2026-09-08,evening,Isolation,2,2,1,1,6,0.0,0
+2026-09-08,evening,Observation,3,3,2,2,10,1.7,0
+2026-09-08,evening,Pediatrics,4,4,2,2,10,2.9,0
+2026-09-08,evening,Cardiology/Telemetry,6,6,3,3,29,1.5,0
+2026-09-08,evening,Orthopedics,5,5,3,3,21,0.8,0
+2026-09-08,evening,Surgical,7,7,3,3,35,1.0,0
+2026-09-08,evening,MedSurg A,9,9,4,4,82,0.5,0
+2026-09-08,evening,MedSurg B,9,9,4,4,80,1.9,0
+2026-09-08,evening,ER,11,11,6,5,,0.2,1
+2026-09-08,evening,Casualty,4,3,3,3,,7.7,1
+2026-09-08,night,ICU,4,3,1,1,11,7.2,1
+2026-09-08,night,HDU/Stepdown,3,3,1,1,15,0.0,0
+2026-09-08,night,Isolation,2,2,1,1,5,1.6,0
+2026-09-08,night,Observation,2,2,1,1,14,0.0,0
+2026-09-08,night,Pediatrics,3,2,1,1,11,4.0,1
+2026-09-08,night,Cardiology/Telemetry,5,5,2,1,29,1.9,1
+2026-09-08,night,Orthopedics,4,4,2,2,23,2.4,0
+2026-09-08,night,Surgical,6,6,2,2,36,1.0,0
+2026-09-08,night,MedSurg A,8,7,3,3,84,5.2,1
+2026-09-08,night,MedSurg B,8,8,3,3,82,0.0,0
+2026-09-08,night,ER,10,10,5,5,,0.0,0
+2026-09-08,night,Casualty,3,3,2,2,,0.0,0
+2026-09-09,day,ICU,6,6,2,2,12,1.5,0
+2026-09-09,day,HDU/Stepdown,5,5,2,2,13,2.1,0
+2026-09-09,day,Isolation,3,3,1,1,7,0.0,0
+2026-09-09,day,Observation,4,4,2,2,13,0.0,0
+2026-09-09,day,Pediatrics,5,5,2,2,9,0.5,0
+2026-09-09,day,Cardiology/Telemetry,7,7,3,3,30,0.0,0
+2026-09-09,day,Orthopedics,6,6,3,3,22,0.0,0
+2026-09-09,day,Surgical,8,8,3,3,33,2.7,0
+2026-09-09,day,MedSurg A,10,10,4,4,82,0.0,0
+2026-09-09,day,MedSurg B,10,10,4,4,83,0.0,0
+2026-09-09,day,ER,12,12,6,6,,0.6,0
+2026-09-09,day,Casualty,5,5,3,3,,1.7,0
+2026-09-09,day,OPD Medicine,4,4,2,2,,0.8,0
+2026-09-09,day,OPD Surgery,2,2,1,1,,0.3,0
+2026-09-09,day,OPD Pediatrics,3,3,2,2,,0.2,0
+2026-09-09,day,OPD Orthopedics,2,2,1,1,,1.0,0
+2026-09-09,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-09,evening,ICU,5,5,2,2,11,0.2,0
+2026-09-09,evening,HDU/Stepdown,4,4,2,2,12,1.5,0
+2026-09-09,evening,Isolation,2,2,1,1,8,0.0,0
+2026-09-09,evening,Observation,3,2,2,2,11,6.1,1
+2026-09-09,evening,Pediatrics,4,4,2,2,9,0.8,0
+2026-09-09,evening,Cardiology/Telemetry,6,5,3,3,27,4.0,1
+2026-09-09,evening,Orthopedics,5,5,3,3,21,1.8,0
+2026-09-09,evening,Surgical,7,7,3,2,33,0.4,1
+2026-09-09,evening,MedSurg A,9,9,4,4,81,1.5,0
+2026-09-09,evening,MedSurg B,9,9,4,4,83,2.7,0
+2026-09-09,evening,ER,11,11,6,6,,0.3,0
+2026-09-09,evening,Casualty,4,4,3,3,,0.0,0
+2026-09-09,night,ICU,4,4,1,1,12,3.0,0
+2026-09-09,night,HDU/Stepdown,3,3,1,1,14,0.8,0
+2026-09-09,night,Isolation,2,2,1,1,4,3.4,0
+2026-09-09,night,Observation,2,2,1,1,15,1.9,0
+2026-09-09,night,Pediatrics,3,3,1,1,9,3.0,0
+2026-09-09,night,Cardiology/Telemetry,5,5,2,2,28,1.0,0
+2026-09-09,night,Orthopedics,4,4,2,2,22,2.6,0
+2026-09-09,night,Surgical,6,6,2,2,35,1.8,0
+2026-09-09,night,MedSurg A,8,8,3,3,82,1.0,0
+2026-09-09,night,MedSurg B,8,8,3,3,82,2.2,0
+2026-09-09,night,ER,10,9,5,5,,5.4,1
+2026-09-09,night,Casualty,3,3,2,2,,1.8,0
+2026-09-10,day,ICU,6,6,2,2,11,0.0,0
+2026-09-10,day,HDU/Stepdown,5,5,2,1,13,1.7,1
+2026-09-10,day,Isolation,3,3,1,1,6,1.0,0
+2026-09-10,day,Observation,4,4,2,2,13,3.3,0
+2026-09-10,day,Pediatrics,5,5,2,2,11,0.5,0
+2026-09-10,day,Cardiology/Telemetry,7,7,3,3,28,2.0,0
+2026-09-10,day,Orthopedics,6,6,3,3,22,0.3,0
+2026-09-10,day,Surgical,8,8,3,3,34,0.9,0
+2026-09-10,day,MedSurg A,10,10,4,4,81,0.9,0
+2026-09-10,day,MedSurg B,10,10,4,4,81,0.7,0
+2026-09-10,day,ER,12,12,6,6,,1.4,0
+2026-09-10,day,Casualty,5,5,3,3,,0.0,0
+2026-09-10,day,OPD Medicine,4,4,2,2,,0.4,0
+2026-09-10,day,OPD Surgery,2,2,1,1,,0.6,0
+2026-09-10,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-09-10,day,OPD Orthopedics,2,2,1,1,,1.5,0
+2026-09-10,day,OPD Cardiology,2,2,1,1,,0.1,0
+2026-09-10,evening,ICU,5,5,2,2,12,1.9,0
+2026-09-10,evening,HDU/Stepdown,4,4,2,2,13,0.0,0
+2026-09-10,evening,Isolation,2,2,1,1,5,0.0,0
+2026-09-10,evening,Observation,3,3,2,2,14,2.8,0
+2026-09-10,evening,Pediatrics,4,3,2,2,11,4.0,1
+2026-09-10,evening,Cardiology/Telemetry,6,6,3,3,31,3.1,0
+2026-09-10,evening,Orthopedics,5,5,3,3,21,1.1,0
+2026-09-10,evening,Surgical,7,7,3,3,34,0.9,0
+2026-09-10,evening,MedSurg A,9,9,4,4,80,0.4,0
+2026-09-10,evening,MedSurg B,9,9,4,4,82,0.0,0
+2026-09-10,evening,ER,11,11,6,6,,0.0,0
+2026-09-10,evening,Casualty,4,4,3,3,,0.0,0
+2026-09-10,night,ICU,4,4,1,1,11,0.1,0
+2026-09-10,night,HDU/Stepdown,3,3,1,1,14,1.0,0
+2026-09-10,night,Isolation,2,2,1,1,5,0.0,0
+2026-09-10,night,Observation,2,1,1,1,12,4.4,1
+2026-09-10,night,Pediatrics,3,3,1,1,10,5.0,0
+2026-09-10,night,Cardiology/Telemetry,5,5,2,2,28,1.3,0
+2026-09-10,night,Orthopedics,4,4,2,2,22,2.6,0
+2026-09-10,night,Surgical,6,5,2,2,34,6.6,1
+2026-09-10,night,MedSurg A,8,7,3,3,82,5.8,1
+2026-09-10,night,MedSurg B,8,8,3,3,81,3.8,0
+2026-09-10,night,ER,10,10,5,5,,5.2,0
+2026-09-10,night,Casualty,3,3,2,2,,2.8,0
+2026-09-11,day,ICU,6,6,2,2,12,1.6,0
+2026-09-11,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-09-11,day,Isolation,3,3,1,1,8,1.0,0
+2026-09-11,day,Observation,4,4,2,2,11,1.1,0
+2026-09-11,day,Pediatrics,5,5,2,2,10,0.0,0
+2026-09-11,day,Cardiology/Telemetry,7,7,3,3,28,0.0,0
+2026-09-11,day,Orthopedics,6,6,3,3,21,0.0,0
+2026-09-11,day,Surgical,8,8,3,3,36,0.4,0
+2026-09-11,day,MedSurg A,10,10,4,4,83,1.3,0
+2026-09-11,day,MedSurg B,10,10,4,4,80,3.1,0
+2026-09-11,day,ER,12,12,6,6,,2.0,0
+2026-09-11,day,Casualty,5,5,3,3,,2.6,0
+2026-09-11,day,OPD Medicine,4,4,2,2,,1.0,0
+2026-09-11,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-11,day,OPD Pediatrics,3,3,2,2,,1.0,0
+2026-09-11,day,OPD Orthopedics,2,2,1,1,,2.2,0
+2026-09-11,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-11,evening,ICU,5,5,2,2,9,0.5,0
+2026-09-11,evening,HDU/Stepdown,4,4,2,2,13,0.2,0
+2026-09-11,evening,Isolation,2,2,1,1,5,0.3,0
+2026-09-11,evening,Observation,3,3,2,2,14,1.2,0
+2026-09-11,evening,Pediatrics,4,4,2,2,9,1.2,0
+2026-09-11,evening,Cardiology/Telemetry,6,6,3,3,29,1.7,0
+2026-09-11,evening,Orthopedics,5,5,3,3,22,0.0,0
+2026-09-11,evening,Surgical,7,7,3,2,34,0.6,1
+2026-09-11,evening,MedSurg A,9,9,4,4,79,2.0,0
+2026-09-11,evening,MedSurg B,9,9,4,4,81,2.2,0
+2026-09-11,evening,ER,11,11,6,6,,4.9,0
+2026-09-11,evening,Casualty,4,4,3,3,,0.0,0
+2026-09-11,night,ICU,4,4,1,1,11,0.6,0
+2026-09-11,night,HDU/Stepdown,3,3,1,1,14,1.9,0
+2026-09-11,night,Isolation,2,2,1,1,4,2.4,0
+2026-09-11,night,Observation,2,2,1,1,12,1.0,0
+2026-09-11,night,Pediatrics,3,3,1,1,11,0.5,0
+2026-09-11,night,Cardiology/Telemetry,5,5,2,2,27,0.6,0
+2026-09-11,night,Orthopedics,4,4,2,2,22,0.0,0
+2026-09-11,night,Surgical,6,6,2,1,34,1.3,1
+2026-09-11,night,MedSurg A,8,8,3,3,80,2.6,0
+2026-09-11,night,MedSurg B,8,8,3,3,82,2.7,0
+2026-09-11,night,ER,10,10,5,5,,2.1,0
+2026-09-11,night,Casualty,3,3,2,2,,2.1,0
+2026-09-12,day,ICU,6,6,2,2,12,0.3,0
+2026-09-12,day,HDU/Stepdown,5,5,2,2,15,3.5,0
+2026-09-12,day,Isolation,3,3,1,1,6,2.0,0
+2026-09-12,day,Observation,4,4,2,2,12,0.9,0
+2026-09-12,day,Pediatrics,5,5,2,2,12,0.4,0
+2026-09-12,day,Cardiology/Telemetry,7,7,3,3,31,2.1,0
+2026-09-12,day,Orthopedics,6,6,3,3,22,2.5,0
+2026-09-12,day,Surgical,8,8,3,3,35,0.0,0
+2026-09-12,day,MedSurg A,10,10,4,4,80,3.8,0
+2026-09-12,day,MedSurg B,10,10,4,4,79,1.7,0
+2026-09-12,day,ER,12,12,6,6,,3.3,0
+2026-09-12,day,Casualty,5,5,3,3,,2.5,0
+2026-09-12,evening,ICU,5,5,2,2,11,0.7,0
+2026-09-12,evening,HDU/Stepdown,4,4,2,2,12,0.1,0
+2026-09-12,evening,Isolation,2,2,1,1,5,2.8,0
+2026-09-12,evening,Observation,3,3,2,2,12,1.1,0
+2026-09-12,evening,Pediatrics,4,4,2,2,9,1.1,0
+2026-09-12,evening,Cardiology/Telemetry,6,5,3,3,26,4.0,1
+2026-09-12,evening,Orthopedics,5,5,3,3,22,0.7,0
+2026-09-12,evening,Surgical,7,7,3,3,36,3.4,0
+2026-09-12,evening,MedSurg A,9,9,4,4,81,1.0,0
+2026-09-12,evening,MedSurg B,9,9,4,4,81,0.0,0
+2026-09-12,evening,ER,11,11,6,6,,0.0,0
+2026-09-12,evening,Casualty,4,4,3,3,,2.0,0
+2026-09-12,night,ICU,4,4,1,1,12,1.7,1
+2026-09-12,night,HDU/Stepdown,3,3,1,1,13,1.9,0
+2026-09-12,night,Isolation,2,2,1,1,5,1.2,0
+2026-09-12,night,Observation,2,2,1,1,10,2.2,0
+2026-09-12,night,Pediatrics,3,3,1,1,10,0.0,0
+2026-09-12,night,Cardiology/Telemetry,5,5,2,2,29,3.4,0
+2026-09-12,night,Orthopedics,4,4,2,2,21,1.4,0
+2026-09-12,night,Surgical,6,6,2,2,36,1.7,0
+2026-09-12,night,MedSurg A,8,8,3,3,78,3.3,0
+2026-09-12,night,MedSurg B,8,8,3,3,81,2.1,0
+2026-09-12,night,ER,10,10,5,5,,0.0,0
+2026-09-12,night,Casualty,3,3,2,2,,0.0,0
+2026-09-13,day,ICU,6,5,2,2,10,4.3,1
+2026-09-13,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-09-13,day,Isolation,3,3,1,1,7,2.2,0
+2026-09-13,day,Observation,4,4,2,2,13,1.5,0
+2026-09-13,day,Pediatrics,5,5,2,2,7,3.5,0
+2026-09-13,day,Cardiology/Telemetry,7,7,3,3,29,0.0,0
+2026-09-13,day,Orthopedics,6,6,3,3,23,1.0,0
+2026-09-13,day,Surgical,8,8,3,3,36,2.3,0
+2026-09-13,day,MedSurg A,10,10,4,4,82,1.5,0
+2026-09-13,day,MedSurg B,10,10,4,4,83,2.4,0
+2026-09-13,day,ER,12,12,6,6,,2.9,0
+2026-09-13,day,Casualty,5,5,3,3,,2.9,0
+2026-09-13,evening,ICU,5,5,2,2,11,2.2,0
+2026-09-13,evening,HDU/Stepdown,4,4,2,1,14,0.4,1
+2026-09-13,evening,Isolation,2,2,1,1,7,0.0,0
+2026-09-13,evening,Observation,3,3,2,2,12,3.1,0
+2026-09-13,evening,Pediatrics,4,4,2,2,11,0.0,0
+2026-09-13,evening,Cardiology/Telemetry,6,6,3,3,30,1.3,0
+2026-09-13,evening,Orthopedics,5,5,3,3,22,2.6,0
+2026-09-13,evening,Surgical,7,7,3,3,36,0.0,0
+2026-09-13,evening,MedSurg A,9,9,4,4,81,1.3,0
+2026-09-13,evening,MedSurg B,9,9,4,4,81,2.8,0
+2026-09-13,evening,ER,11,11,6,6,,1.8,0
+2026-09-13,evening,Casualty,4,4,3,3,,0.0,0
+2026-09-13,night,ICU,4,4,1,1,13,2.4,0
+2026-09-13,night,HDU/Stepdown,3,3,1,1,16,0.0,0
+2026-09-13,night,Isolation,2,2,1,1,8,0.9,0
+2026-09-13,night,Observation,2,2,1,1,12,1.5,0
+2026-09-13,night,Pediatrics,3,3,1,1,10,3.4,0
+2026-09-13,night,Cardiology/Telemetry,5,5,2,2,29,2.7,0
+2026-09-13,night,Orthopedics,4,4,2,2,22,0.0,0
+2026-09-13,night,Surgical,6,6,2,2,35,2.3,0
+2026-09-13,night,MedSurg A,8,8,3,3,82,1.9,0
+2026-09-13,night,MedSurg B,8,8,3,3,83,1.1,0
+2026-09-13,night,ER,10,10,5,5,,1.4,0
+2026-09-13,night,Casualty,3,3,2,2,,0.0,0
+2026-09-14,day,ICU,6,6,2,2,11,3.4,0
+2026-09-14,day,HDU/Stepdown,5,5,2,2,13,0.6,0
+2026-09-14,day,Isolation,3,2,1,1,7,4.5,1
+2026-09-14,day,Observation,4,4,2,2,12,2.0,0
+2026-09-14,day,Pediatrics,5,5,2,2,11,0.0,0
+2026-09-14,day,Cardiology/Telemetry,7,7,3,3,29,0.9,0
+2026-09-14,day,Orthopedics,6,6,3,3,22,1.2,0
+2026-09-14,day,Surgical,8,8,3,3,35,2.6,0
+2026-09-14,day,MedSurg A,10,10,4,4,82,1.4,0
+2026-09-14,day,MedSurg B,10,10,4,4,81,0.0,0
+2026-09-14,day,ER,12,12,6,6,,2.9,0
+2026-09-14,day,Casualty,5,5,3,3,,0.0,0
+2026-09-14,day,OPD Medicine,4,4,2,2,,1.4,0
+2026-09-14,day,OPD Surgery,2,2,1,1,,0.6,0
+2026-09-14,day,OPD Pediatrics,3,3,2,2,,0.9,0
+2026-09-14,day,OPD Orthopedics,2,2,1,1,,0.4,0
+2026-09-14,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-14,evening,ICU,5,5,2,2,11,0.4,0
+2026-09-14,evening,HDU/Stepdown,4,4,2,2,13,2.4,0
+2026-09-14,evening,Isolation,2,2,1,1,8,0.0,0
+2026-09-14,evening,Observation,3,3,2,2,13,1.0,0
+2026-09-14,evening,Pediatrics,4,4,2,2,10,0.1,0
+2026-09-14,evening,Cardiology/Telemetry,6,6,3,3,31,1.5,0
+2026-09-14,evening,Orthopedics,5,5,3,3,24,0.6,0
+2026-09-14,evening,Surgical,7,7,3,3,33,0.2,0
+2026-09-14,evening,MedSurg A,9,9,4,4,81,1.5,0
+2026-09-14,evening,MedSurg B,9,8,4,4,82,4.0,1
+2026-09-14,evening,ER,11,11,6,6,,0.0,0
+2026-09-14,evening,Casualty,4,4,3,3,,2.5,0
+2026-09-14,night,ICU,4,4,1,1,13,1.9,0
+2026-09-14,night,HDU/Stepdown,3,3,1,1,15,0.0,0
+2026-09-14,night,Isolation,2,2,1,1,7,2.8,0
+2026-09-14,night,Observation,2,2,1,1,13,1.8,0
+2026-09-14,night,Pediatrics,3,3,1,1,9,3.0,0
+2026-09-14,night,Cardiology/Telemetry,5,5,2,2,29,2.1,0
+2026-09-14,night,Orthopedics,4,4,2,2,22,3.1,0
+2026-09-14,night,Surgical,6,6,2,2,37,2.4,0
+2026-09-14,night,MedSurg A,8,7,3,3,83,4.0,1
+2026-09-14,night,MedSurg B,8,8,3,3,80,2.0,0
+2026-09-14,night,ER,10,10,5,5,,2.5,0
+2026-09-14,night,Casualty,3,3,2,2,,0.0,0
+2026-09-15,day,ICU,6,6,2,2,11,0.5,0
+2026-09-15,day,HDU/Stepdown,5,5,2,2,13,0.1,0
+2026-09-15,day,Isolation,3,3,1,1,6,1.2,0
+2026-09-15,day,Observation,4,4,2,2,12,0.0,0
+2026-09-15,day,Pediatrics,5,5,2,2,10,0.0,0
+2026-09-15,day,Cardiology/Telemetry,7,7,3,3,29,0.5,0
+2026-09-15,day,Orthopedics,6,6,3,3,24,2.5,0
+2026-09-15,day,Surgical,8,7,3,3,37,5.6,1
+2026-09-15,day,MedSurg A,10,10,4,4,84,0.2,0
+2026-09-15,day,MedSurg B,10,10,4,4,81,0.0,0
+2026-09-15,day,ER,12,12,6,6,,1.6,0
+2026-09-15,day,Casualty,5,5,3,3,,0.5,0
+2026-09-15,day,OPD Medicine,4,4,2,2,,0.6,0
+2026-09-15,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-15,day,OPD Pediatrics,3,3,2,2,,0.1,0
+2026-09-15,day,OPD Orthopedics,2,2,1,1,,1.5,0
+2026-09-15,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-15,evening,ICU,5,5,2,2,11,2.9,0
+2026-09-15,evening,HDU/Stepdown,4,4,2,2,15,1.5,0
+2026-09-15,evening,Isolation,2,1,1,1,7,4.0,1
+2026-09-15,evening,Observation,3,3,2,2,13,0.0,0
+2026-09-15,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-09-15,evening,Cardiology/Telemetry,6,6,3,3,29,0.1,0
+2026-09-15,evening,Orthopedics,5,5,3,3,23,0.0,0
+2026-09-15,evening,Surgical,7,7,3,3,34,2.0,0
+2026-09-15,evening,MedSurg A,9,9,4,4,82,1.2,0
+2026-09-15,evening,MedSurg B,9,9,4,4,81,0.0,0
+2026-09-15,evening,ER,11,11,6,6,,1.6,0
+2026-09-15,evening,Casualty,4,4,3,3,,1.8,0
+2026-09-15,night,ICU,4,4,1,1,12,2.2,0
+2026-09-15,night,HDU/Stepdown,3,3,1,1,15,1.9,0
+2026-09-15,night,Isolation,2,2,1,1,8,2.8,0
+2026-09-15,night,Observation,2,2,1,1,13,1.4,0
+2026-09-15,night,Pediatrics,3,3,1,1,9,0.7,0
+2026-09-15,night,Cardiology/Telemetry,5,5,2,2,29,0.4,0
+2026-09-15,night,Orthopedics,4,4,2,2,22,2.5,0
+2026-09-15,night,Surgical,6,6,2,2,35,0.5,0
+2026-09-15,night,MedSurg A,8,8,3,3,83,1.3,0
+2026-09-15,night,MedSurg B,8,8,3,3,82,0.9,0
+2026-09-15,night,ER,10,10,5,5,,0.3,0
+2026-09-15,night,Casualty,3,3,2,2,,0.3,0
+2026-09-16,day,ICU,6,6,2,1,12,0.3,1
+2026-09-16,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-09-16,day,Isolation,3,3,1,1,6,2.4,0
+2026-09-16,day,Observation,4,4,2,2,14,0.0,0
+2026-09-16,day,Pediatrics,5,5,2,2,9,3.3,0
+2026-09-16,day,Cardiology/Telemetry,7,7,3,3,29,3.6,0
+2026-09-16,day,Orthopedics,6,6,3,3,21,4.0,0
+2026-09-16,day,Surgical,8,7,3,3,33,5.2,1
+2026-09-16,day,MedSurg A,10,10,4,4,81,0.0,0
+2026-09-16,day,MedSurg B,10,10,4,4,82,0.7,0
+2026-09-16,day,ER,12,12,6,6,,0.5,0
+2026-09-16,day,Casualty,5,5,3,3,,0.8,0
+2026-09-16,day,OPD Medicine,4,4,2,2,,1.8,0
+2026-09-16,day,OPD Surgery,2,2,1,1,,0.5,0
+2026-09-16,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-09-16,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-09-16,day,OPD Cardiology,2,2,1,1,,1.1,0
+2026-09-16,evening,ICU,5,4,2,2,11,6.8,1
+2026-09-16,evening,HDU/Stepdown,4,4,2,2,15,0.0,0
+2026-09-16,evening,Isolation,2,2,1,1,7,2.6,0
+2026-09-16,evening,Observation,3,3,2,2,13,3.4,0
+2026-09-16,evening,Pediatrics,4,4,2,2,8,1.7,0
+2026-09-16,evening,Cardiology/Telemetry,6,6,3,3,32,1.1,0
+2026-09-16,evening,Orthopedics,5,5,3,3,18,0.0,0
+2026-09-16,evening,Surgical,7,7,3,3,35,1.9,0
+2026-09-16,evening,MedSurg A,9,9,4,4,81,1.5,0
+2026-09-16,evening,MedSurg B,9,9,4,4,81,2.7,0
+2026-09-16,evening,ER,11,11,6,6,,2.3,0
+2026-09-16,evening,Casualty,4,4,3,3,,3.8,0
+2026-09-16,night,ICU,4,4,1,1,10,1.8,0
+2026-09-16,night,HDU/Stepdown,3,3,1,1,15,0.0,0
+2026-09-16,night,Isolation,2,2,1,1,6,3.9,0
+2026-09-16,night,Observation,2,2,1,1,14,0.0,0
+2026-09-16,night,Pediatrics,3,3,1,1,10,0.0,0
+2026-09-16,night,Cardiology/Telemetry,5,5,2,2,30,2.0,0
+2026-09-16,night,Orthopedics,4,4,2,2,21,2.7,0
+2026-09-16,night,Surgical,6,6,2,2,34,0.0,0
+2026-09-16,night,MedSurg A,8,8,3,3,83,1.5,0
+2026-09-16,night,MedSurg B,8,8,3,3,83,0.5,0
+2026-09-16,night,ER,10,10,5,5,,3.5,0
+2026-09-16,night,Casualty,3,3,2,2,,1.7,0
+2026-09-17,day,ICU,6,6,2,2,11,2.6,0
+2026-09-17,day,HDU/Stepdown,5,5,2,2,15,0.0,0
+2026-09-17,day,Isolation,3,2,1,1,5,4.0,1
+2026-09-17,day,Observation,4,4,2,2,13,2.5,0
+2026-09-17,day,Pediatrics,5,5,2,2,10,0.9,0
+2026-09-17,day,Cardiology/Telemetry,7,7,3,3,29,1.5,0
+2026-09-17,day,Orthopedics,6,6,3,3,22,0.8,0
+2026-09-17,day,Surgical,8,8,3,3,33,1.5,0
+2026-09-17,day,MedSurg A,10,10,4,4,81,0.4,0
+2026-09-17,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-09-17,day,ER,12,12,6,6,,2.2,0
+2026-09-17,day,Casualty,5,5,3,3,,1.6,0
+2026-09-17,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-09-17,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-17,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-09-17,day,OPD Orthopedics,2,2,1,1,,0.7,0
+2026-09-17,day,OPD Cardiology,2,2,1,1,,0.6,0
+2026-09-17,evening,ICU,5,5,2,2,11,3.5,0
+2026-09-17,evening,HDU/Stepdown,4,4,2,2,14,0.7,0
+2026-09-17,evening,Isolation,2,2,1,1,8,3.8,0
+2026-09-17,evening,Observation,3,3,2,2,11,2.4,0
+2026-09-17,evening,Pediatrics,4,4,2,2,8,2.5,0
+2026-09-17,evening,Cardiology/Telemetry,6,6,3,3,28,2.5,0
+2026-09-17,evening,Orthopedics,5,4,3,3,22,6.6,1
+2026-09-17,evening,Surgical,7,7,3,3,35,2.6,0
+2026-09-17,evening,MedSurg A,9,9,4,4,82,1.5,0
+2026-09-17,evening,MedSurg B,9,9,4,4,84,1.6,0
+2026-09-17,evening,ER,11,11,6,6,,0.0,0
+2026-09-17,evening,Casualty,4,4,3,3,,2.1,0
+2026-09-17,night,ICU,4,4,1,1,10,0.6,0
+2026-09-17,night,HDU/Stepdown,3,3,1,1,14,0.0,0
+2026-09-17,night,Isolation,2,2,1,1,4,0.5,0
+2026-09-17,night,Observation,2,1,1,1,13,4.7,1
+2026-09-17,night,Pediatrics,3,3,1,1,9,0.2,0
+2026-09-17,night,Cardiology/Telemetry,5,5,2,2,29,0.0,0
+2026-09-17,night,Orthopedics,4,4,2,2,22,2.1,0
+2026-09-17,night,Surgical,6,6,2,2,36,3.2,0
+2026-09-17,night,MedSurg A,8,8,3,3,81,0.7,0
+2026-09-17,night,MedSurg B,8,8,3,3,82,0.0,0
+2026-09-17,night,ER,10,10,5,5,,2.8,0
+2026-09-17,night,Casualty,3,3,2,2,,2.0,0
+2026-09-18,day,ICU,6,5,2,2,11,5.3,1
+2026-09-18,day,HDU/Stepdown,5,5,2,2,15,0.7,0
+2026-09-18,day,Isolation,3,3,1,1,5,3.3,0
+2026-09-18,day,Observation,4,4,2,2,12,1.1,0
+2026-09-18,day,Pediatrics,5,5,2,2,10,0.0,0
+2026-09-18,day,Cardiology/Telemetry,7,7,3,3,30,1.2,0
+2026-09-18,day,Orthopedics,6,6,3,3,22,1.8,0
+2026-09-18,day,Surgical,8,8,3,3,35,0.0,0
+2026-09-18,day,MedSurg A,10,10,4,4,81,1.1,0
+2026-09-18,day,MedSurg B,10,10,4,4,83,0.4,0
+2026-09-18,day,ER,12,12,6,6,,0.1,0
+2026-09-18,day,Casualty,5,5,3,3,,0.0,0
+2026-09-18,day,OPD Medicine,4,4,2,2,,1.5,0
+2026-09-18,day,OPD Surgery,2,2,1,1,,0.8,0
+2026-09-18,day,OPD Pediatrics,3,3,2,2,,0.8,0
+2026-09-18,day,OPD Orthopedics,2,2,1,1,,0.4,0
+2026-09-18,day,OPD Cardiology,2,2,1,1,,0.3,0
+2026-09-18,evening,ICU,5,5,2,2,10,2.6,0
+2026-09-18,evening,HDU/Stepdown,4,4,2,2,13,3.6,0
+2026-09-18,evening,Isolation,2,2,1,1,8,1.2,0
+2026-09-18,evening,Observation,3,3,2,2,12,0.1,0
+2026-09-18,evening,Pediatrics,4,3,2,2,9,7.0,1
+2026-09-18,evening,Cardiology/Telemetry,6,6,3,3,29,0.6,0
+2026-09-18,evening,Orthopedics,5,5,3,3,24,1.2,0
+2026-09-18,evening,Surgical,7,7,3,3,35,2.3,0
+2026-09-18,evening,MedSurg A,9,9,4,4,80,4.0,0
+2026-09-18,evening,MedSurg B,9,9,4,4,82,2.1,0
+2026-09-18,evening,ER,11,10,6,6,,6.7,1
+2026-09-18,evening,Casualty,4,4,3,3,,4.3,0
+2026-09-18,night,ICU,4,4,1,1,11,1.4,0
+2026-09-18,night,HDU/Stepdown,3,3,1,1,12,0.2,0
+2026-09-18,night,Isolation,2,2,1,1,4,0.0,0
+2026-09-18,night,Observation,2,2,1,1,14,0.6,0
+2026-09-18,night,Pediatrics,3,3,1,1,8,0.2,0
+2026-09-18,night,Cardiology/Telemetry,5,5,2,2,30,1.5,0
+2026-09-18,night,Orthopedics,4,4,2,2,21,2.1,0
+2026-09-18,night,Surgical,6,6,2,2,34,2.3,0
+2026-09-18,night,MedSurg A,8,8,3,3,81,2.5,0
+2026-09-18,night,MedSurg B,8,8,3,3,82,2.1,0
+2026-09-18,night,ER,10,10,5,5,,0.6,0
+2026-09-18,night,Casualty,3,2,2,2,,5.0,1
+2026-09-19,day,ICU,6,5,2,1,13,7.1,2
+2026-09-19,day,HDU/Stepdown,5,5,2,2,13,1.3,0
+2026-09-19,day,Isolation,3,2,1,1,7,4.6,1
+2026-09-19,day,Observation,4,4,2,2,13,0.6,0
+2026-09-19,day,Pediatrics,5,5,2,2,8,0.4,0
+2026-09-19,day,Cardiology/Telemetry,7,7,3,3,28,0.8,0
+2026-09-19,day,Orthopedics,6,6,3,3,25,0.1,0
+2026-09-19,day,Surgical,8,8,3,3,35,0.0,0
+2026-09-19,day,MedSurg A,10,10,4,4,82,0.2,0
+2026-09-19,day,MedSurg B,10,9,4,4,82,4.8,1
+2026-09-19,day,ER,12,12,6,6,,0.0,0
+2026-09-19,day,Casualty,5,4,3,3,,4.9,1
+2026-09-19,evening,ICU,5,5,2,2,12,2.7,0
+2026-09-19,evening,HDU/Stepdown,4,4,2,2,13,2.3,0
+2026-09-19,evening,Isolation,2,2,1,1,7,1.8,0
+2026-09-19,evening,Observation,3,3,2,2,11,0.9,0
+2026-09-19,evening,Pediatrics,4,4,2,2,8,1.4,0
+2026-09-19,evening,Cardiology/Telemetry,6,6,3,3,30,2.0,0
+2026-09-19,evening,Orthopedics,5,5,3,3,25,3.2,0
+2026-09-19,evening,Surgical,7,7,3,3,35,0.9,0
+2026-09-19,evening,MedSurg A,9,9,4,4,84,0.7,0
+2026-09-19,evening,MedSurg B,9,9,4,3,83,0.2,1
+2026-09-19,evening,ER,11,11,6,6,,0.8,0
+2026-09-19,evening,Casualty,4,4,3,3,,3.7,0
+2026-09-19,night,ICU,4,4,1,1,11,1.5,0
+2026-09-19,night,HDU/Stepdown,3,3,1,1,15,0.2,0
+2026-09-19,night,Isolation,2,2,1,1,7,2.8,0
+2026-09-19,night,Observation,2,1,1,1,13,4.0,1
+2026-09-19,night,Pediatrics,3,2,1,1,9,5.0,1
+2026-09-19,night,Cardiology/Telemetry,5,4,2,2,31,4.3,1
+2026-09-19,night,Orthopedics,4,4,2,2,24,0.0,0
+2026-09-19,night,Surgical,6,6,2,2,35,2.3,0
+2026-09-19,night,MedSurg A,8,8,3,2,81,1.0,1
+2026-09-19,night,MedSurg B,8,8,3,3,82,0.7,0
+2026-09-19,night,ER,10,10,5,5,,1.0,0
+2026-09-19,night,Casualty,3,3,2,2,,0.7,0
+2026-09-20,day,ICU,6,6,2,2,12,0.7,0
+2026-09-20,day,HDU/Stepdown,5,5,2,2,14,0.0,0
+2026-09-20,day,Isolation,3,3,1,1,7,0.0,0
+2026-09-20,day,Observation,4,4,2,2,12,0.0,0
+2026-09-20,day,Pediatrics,5,5,2,2,8,2.7,0
+2026-09-20,day,Cardiology/Telemetry,7,7,3,3,31,1.4,0
+2026-09-20,day,Orthopedics,6,6,3,3,23,0.0,0
+2026-09-20,day,Surgical,8,8,3,3,34,0.2,0
+2026-09-20,day,MedSurg A,10,10,4,4,82,3.3,0
+2026-09-20,day,MedSurg B,10,9,4,4,82,7.2,1
+2026-09-20,day,ER,12,12,6,6,,1.6,0
+2026-09-20,day,Casualty,5,5,3,2,,2.7,1
+2026-09-20,evening,ICU,5,5,2,2,11,1.6,0
+2026-09-20,evening,HDU/Stepdown,4,4,2,2,13,1.1,0
+2026-09-20,evening,Isolation,2,2,1,1,7,0.3,0
+2026-09-20,evening,Observation,3,3,2,2,13,0.3,0
+2026-09-20,evening,Pediatrics,4,3,2,2,11,7.7,1
+2026-09-20,evening,Cardiology/Telemetry,6,6,3,3,29,0.6,0
+2026-09-20,evening,Orthopedics,5,5,3,3,21,1.6,0
+2026-09-20,evening,Surgical,7,7,3,3,35,0.0,0
+2026-09-20,evening,MedSurg A,9,9,4,4,82,1.2,0
+2026-09-20,evening,MedSurg B,9,9,4,4,83,1.3,0
+2026-09-20,evening,ER,11,11,6,6,,2.3,0
+2026-09-20,evening,Casualty,4,4,3,3,,0.8,0
+2026-09-20,night,ICU,4,4,1,1,13,0.6,0
+2026-09-20,night,HDU/Stepdown,3,2,1,1,15,6.2,1
+2026-09-20,night,Isolation,2,1,1,1,8,4.0,1
+2026-09-20,night,Observation,2,2,1,1,12,2.7,0
+2026-09-20,night,Pediatrics,3,3,1,1,10,3.6,0
+2026-09-20,night,Cardiology/Telemetry,5,5,2,2,29,2.7,0
+2026-09-20,night,Orthopedics,4,3,2,2,21,6.1,1
+2026-09-20,night,Surgical,6,5,2,2,34,7.4,1
+2026-09-20,night,MedSurg A,8,8,3,3,82,2.8,0
+2026-09-20,night,MedSurg B,8,8,3,3,81,2.1,0
+2026-09-20,night,ER,10,10,5,5,,0.5,0
+2026-09-20,night,Casualty,3,3,2,2,,3.0,0
+2026-09-21,day,ICU,6,6,2,2,10,1.4,0
+2026-09-21,day,HDU/Stepdown,5,5,2,2,15,3.7,0
+2026-09-21,day,Isolation,3,3,1,1,7,2.9,0
+2026-09-21,day,Observation,4,4,2,2,12,0.9,0
+2026-09-21,day,Pediatrics,5,5,2,2,9,1.8,0
+2026-09-21,day,Cardiology/Telemetry,7,7,3,3,29,1.0,0
+2026-09-21,day,Orthopedics,6,6,3,3,21,2.2,0
+2026-09-21,day,Surgical,8,8,3,3,34,2.5,0
+2026-09-21,day,MedSurg A,10,10,4,4,83,2.9,0
+2026-09-21,day,MedSurg B,10,10,4,4,82,2.4,0
+2026-09-21,day,ER,12,12,6,6,,3.0,0
+2026-09-21,day,Casualty,5,5,3,3,,0.0,0
+2026-09-21,day,OPD Medicine,4,4,2,2,,1.0,0
+2026-09-21,day,OPD Surgery,2,2,1,1,,0.8,0
+2026-09-21,day,OPD Pediatrics,3,3,2,2,,0.1,0
+2026-09-21,day,OPD Orthopedics,2,2,1,1,,1.3,0
+2026-09-21,day,OPD Cardiology,2,2,1,1,,0.4,0
+2026-09-21,evening,ICU,5,5,2,2,12,0.3,0
+2026-09-21,evening,HDU/Stepdown,4,4,2,2,13,0.8,0
+2026-09-21,evening,Isolation,2,2,1,1,4,0.8,0
+2026-09-21,evening,Observation,3,3,2,2,15,1.3,0
+2026-09-21,evening,Pediatrics,4,4,2,2,11,2.2,0
+2026-09-21,evening,Cardiology/Telemetry,6,6,3,3,30,0.0,0
+2026-09-21,evening,Orthopedics,5,5,3,3,23,0.7,0
+2026-09-21,evening,Surgical,7,6,3,3,34,5.6,1
+2026-09-21,evening,MedSurg A,9,9,4,4,81,0.4,0
+2026-09-21,evening,MedSurg B,9,9,4,4,82,0.9,0
+2026-09-21,evening,ER,11,11,6,6,,3.0,0
+2026-09-21,evening,Casualty,4,4,3,3,,0.0,0
+2026-09-21,night,ICU,4,4,1,1,11,0.0,0
+2026-09-21,night,HDU/Stepdown,3,3,1,1,14,0.0,0
+2026-09-21,night,Isolation,2,2,1,1,7,0.4,0
+2026-09-21,night,Observation,2,2,1,1,12,1.9,0
+2026-09-21,night,Pediatrics,3,3,1,1,7,0.2,0
+2026-09-21,night,Cardiology/Telemetry,5,5,2,2,28,1.9,0
+2026-09-21,night,Orthopedics,4,4,2,2,19,1.3,0
+2026-09-21,night,Surgical,6,6,2,2,35,2.7,0
+2026-09-21,night,MedSurg A,8,8,3,3,83,2.1,0
+2026-09-21,night,MedSurg B,8,8,3,3,82,1.2,0
+2026-09-21,night,ER,10,10,5,5,,0.9,0
+2026-09-21,night,Casualty,3,3,2,2,,0.6,0
+2026-09-22,day,ICU,6,6,2,2,10,2.3,0
+2026-09-22,day,HDU/Stepdown,5,5,2,2,15,0.0,0
+2026-09-22,day,Isolation,3,3,1,1,7,0.8,0
+2026-09-22,day,Observation,4,4,2,2,11,0.2,0
+2026-09-22,day,Pediatrics,5,5,2,2,9,0.2,0
+2026-09-22,day,Cardiology/Telemetry,7,7,3,3,29,0.0,0
+2026-09-22,day,Orthopedics,6,6,3,3,23,0.4,0
+2026-09-22,day,Surgical,8,8,3,3,35,0.6,0
+2026-09-22,day,MedSurg A,10,10,4,4,85,1.3,0
+2026-09-22,day,MedSurg B,10,10,4,4,81,0.5,0
+2026-09-22,day,ER,12,12,6,6,,1.4,0
+2026-09-22,day,Casualty,5,5,3,3,,1.1,0
+2026-09-22,day,OPD Medicine,4,4,2,2,,0.5,0
+2026-09-22,day,OPD Surgery,2,2,1,1,,0.3,0
+2026-09-22,day,OPD Pediatrics,3,3,2,2,,0.3,0
+2026-09-22,day,OPD Orthopedics,2,2,1,1,,0.6,0
+2026-09-22,day,OPD Cardiology,2,2,1,1,,0.5,0
+2026-09-22,evening,ICU,5,5,2,2,13,3.5,0
+2026-09-22,evening,HDU/Stepdown,4,4,2,2,13,1.5,0
+2026-09-22,evening,Isolation,2,2,1,1,7,4.1,0
+2026-09-22,evening,Observation,3,3,2,2,12,2.6,0
+2026-09-22,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-09-22,evening,Cardiology/Telemetry,6,6,3,3,28,1.2,0
+2026-09-22,evening,Orthopedics,5,5,3,3,21,0.4,0
+2026-09-22,evening,Surgical,7,7,3,3,34,4.0,0
+2026-09-22,evening,MedSurg A,9,9,4,4,82,3.1,0
+2026-09-22,evening,MedSurg B,9,9,4,4,82,0.1,0
+2026-09-22,evening,ER,11,11,6,6,,0.3,0
+2026-09-22,evening,Casualty,4,4,3,2,,2.0,1
+2026-09-22,night,ICU,4,4,1,1,10,2.6,0
+2026-09-22,night,HDU/Stepdown,3,3,1,1,13,2.1,0
+2026-09-22,night,Isolation,2,2,1,1,7,0.7,1
+2026-09-22,night,Observation,2,2,1,1,14,0.7,1
+2026-09-22,night,Pediatrics,3,3,1,1,9,1.8,0
+2026-09-22,night,Cardiology/Telemetry,5,5,2,2,28,3.1,0
+2026-09-22,night,Orthopedics,4,4,2,2,23,0.0,0
+2026-09-22,night,Surgical,6,6,2,2,32,1.9,0
+2026-09-22,night,MedSurg A,8,8,3,2,81,1.2,1
+2026-09-22,night,MedSurg B,8,8,3,3,82,2.5,0
+2026-09-22,night,ER,10,10,5,5,,0.0,0
+2026-09-22,night,Casualty,3,2,2,2,,5.9,1
+2026-09-23,day,ICU,6,6,2,2,13,0.6,0
+2026-09-23,day,HDU/Stepdown,5,5,2,2,15,0.6,0
+2026-09-23,day,Isolation,3,3,1,1,6,0.0,0
+2026-09-23,day,Observation,4,4,2,2,11,2.1,0
+2026-09-23,day,Pediatrics,5,5,2,2,10,2.1,0
+2026-09-23,day,Cardiology/Telemetry,7,7,3,3,28,2.5,0
+2026-09-23,day,Orthopedics,6,6,3,3,21,1.0,0
+2026-09-23,day,Surgical,8,8,3,3,34,3.5,0
+2026-09-23,day,MedSurg A,10,10,4,4,82,0.8,0
+2026-09-23,day,MedSurg B,10,10,4,4,82,3.6,0
+2026-09-23,day,ER,12,12,6,6,,3.3,0
+2026-09-23,day,Casualty,5,5,3,3,,1.5,0
+2026-09-23,day,OPD Medicine,4,4,2,2,,0.5,0
+2026-09-23,day,OPD Surgery,2,2,1,1,,0.1,0
+2026-09-23,day,OPD Pediatrics,3,3,2,2,,1.4,0
+2026-09-23,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-09-23,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-23,evening,ICU,5,5,2,2,10,2.0,0
+2026-09-23,evening,HDU/Stepdown,4,4,2,2,13,1.7,0
+2026-09-23,evening,Isolation,2,2,1,1,5,2.4,0
+2026-09-23,evening,Observation,3,3,2,2,12,1.3,0
+2026-09-23,evening,Pediatrics,4,4,2,2,10,0.4,0
+2026-09-23,evening,Cardiology/Telemetry,6,6,3,3,28,0.0,0
+2026-09-23,evening,Orthopedics,5,5,3,3,20,0.5,0
+2026-09-23,evening,Surgical,7,7,3,3,37,1.2,0
+2026-09-23,evening,MedSurg A,9,9,4,4,83,1.2,0
+2026-09-23,evening,MedSurg B,9,9,4,4,81,0.0,0
+2026-09-23,evening,ER,11,11,6,6,,1.4,0
+2026-09-23,evening,Casualty,4,3,3,3,,4.9,1
+2026-09-23,night,ICU,4,4,1,1,11,0.5,0
+2026-09-23,night,HDU/Stepdown,3,3,1,1,12,0.3,0
+2026-09-23,night,Isolation,2,2,1,1,7,0.0,0
+2026-09-23,night,Observation,2,1,1,1,11,4.0,1
+2026-09-23,night,Pediatrics,3,3,1,1,9,3.5,0
+2026-09-23,night,Cardiology/Telemetry,5,5,2,2,27,0.0,0
+2026-09-23,night,Orthopedics,4,4,2,2,22,1.2,0
+2026-09-23,night,Surgical,6,6,2,2,34,1.2,0
+2026-09-23,night,MedSurg A,8,8,3,3,83,2.1,0
+2026-09-23,night,MedSurg B,8,8,3,3,81,0.0,0
+2026-09-23,night,ER,10,10,5,5,,0.6,0
+2026-09-23,night,Casualty,3,3,2,2,,2.7,0
+2026-09-24,day,ICU,6,6,2,2,9,1.0,0
+2026-09-24,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-09-24,day,Isolation,3,3,1,1,9,0.0,0
+2026-09-24,day,Observation,4,4,2,2,15,0.0,0
+2026-09-24,day,Pediatrics,5,5,2,1,11,0.8,1
+2026-09-24,day,Cardiology/Telemetry,7,7,3,3,31,4.1,0
+2026-09-24,day,Orthopedics,6,6,3,3,23,0.0,0
+2026-09-24,day,Surgical,8,8,3,3,33,0.2,0
+2026-09-24,day,MedSurg A,10,9,4,4,80,6.5,1
+2026-09-24,day,MedSurg B,10,10,4,4,84,1.6,0
+2026-09-24,day,ER,12,12,6,6,,3.2,0
+2026-09-24,day,Casualty,5,5,3,3,,1.0,0
+2026-09-24,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-09-24,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-24,day,OPD Pediatrics,3,3,2,2,,1.3,0
+2026-09-24,day,OPD Orthopedics,2,2,1,1,,0.7,0
+2026-09-24,day,OPD Cardiology,2,2,1,1,,1.1,0
+2026-09-24,evening,ICU,5,5,2,2,12,1.4,0
+2026-09-24,evening,HDU/Stepdown,4,4,2,2,13,1.4,0
+2026-09-24,evening,Isolation,2,2,1,1,7,3.0,0
+2026-09-24,evening,Observation,3,3,2,2,12,0.0,0
+2026-09-24,evening,Pediatrics,4,4,2,2,10,0.0,0
+2026-09-24,evening,Cardiology/Telemetry,6,6,3,3,31,0.2,0
+2026-09-24,evening,Orthopedics,5,5,3,3,22,0.0,0
+2026-09-24,evening,Surgical,7,7,3,3,35,1.7,0
+2026-09-24,evening,MedSurg A,9,9,4,4,80,0.0,0
+2026-09-24,evening,MedSurg B,9,9,4,4,84,0.0,0
+2026-09-24,evening,ER,11,11,6,6,,1.7,0
+2026-09-24,evening,Casualty,4,4,3,3,,0.1,0
+2026-09-24,night,ICU,4,4,1,1,11,1.6,0
+2026-09-24,night,HDU/Stepdown,3,3,1,1,13,2.1,0
+2026-09-24,night,Isolation,2,1,1,1,7,4.0,1
+2026-09-24,night,Observation,2,2,1,1,12,2.6,0
+2026-09-24,night,Pediatrics,3,3,1,1,10,1.2,0
+2026-09-24,night,Cardiology/Telemetry,5,5,2,2,28,0.0,0
+2026-09-24,night,Orthopedics,4,4,2,2,21,3.6,0
+2026-09-24,night,Surgical,6,6,2,2,33,3.6,0
+2026-09-24,night,MedSurg A,8,8,3,3,83,0.7,0
+2026-09-24,night,MedSurg B,8,8,3,2,82,1.6,1
+2026-09-24,night,ER,10,10,5,5,,0.1,0
+2026-09-24,night,Casualty,3,3,2,2,,2.1,0
+2026-09-25,day,ICU,6,6,2,2,12,0.0,0
+2026-09-25,day,HDU/Stepdown,5,5,2,2,15,0.2,0
+2026-09-25,day,Isolation,3,3,1,1,3,0.0,0
+2026-09-25,day,Observation,4,4,2,2,10,1.9,0
+2026-09-25,day,Pediatrics,5,5,2,2,11,0.0,0
+2026-09-25,day,Cardiology/Telemetry,7,7,3,3,28,1.8,0
+2026-09-25,day,Orthopedics,6,6,3,3,22,2.7,0
+2026-09-25,day,Surgical,8,8,3,3,34,2.8,0
+2026-09-25,day,MedSurg A,10,10,4,4,81,0.0,0
+2026-09-25,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-09-25,day,ER,12,11,6,6,,4.8,1
+2026-09-25,day,Casualty,5,5,3,3,,1.1,0
+2026-09-25,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-09-25,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-25,day,OPD Pediatrics,3,3,2,2,,1.6,0
+2026-09-25,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-09-25,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-09-25,evening,ICU,5,5,2,2,12,2.6,0
+2026-09-25,evening,HDU/Stepdown,4,4,2,2,14,0.9,0
+2026-09-25,evening,Isolation,2,2,1,1,7,0.5,0
+2026-09-25,evening,Observation,3,3,2,2,12,1.6,0
+2026-09-25,evening,Pediatrics,4,4,2,2,9,2.4,0
+2026-09-25,evening,Cardiology/Telemetry,6,6,3,3,30,0.0,0
+2026-09-25,evening,Orthopedics,5,5,3,3,19,0.6,0
+2026-09-25,evening,Surgical,7,7,3,3,35,2.0,0
+2026-09-25,evening,MedSurg A,9,9,4,4,80,1.3,0
+2026-09-25,evening,MedSurg B,9,9,4,4,83,1.8,0
+2026-09-25,evening,ER,11,11,6,6,,1.2,0
+2026-09-25,evening,Casualty,4,4,3,3,,3.2,0
+2026-09-25,night,ICU,4,4,1,1,11,0.0,0
+2026-09-25,night,HDU/Stepdown,3,3,1,1,13,2.1,0
+2026-09-25,night,Isolation,2,2,1,1,7,0.0,0
+2026-09-25,night,Observation,2,2,1,1,13,0.0,0
+2026-09-25,night,Pediatrics,3,3,1,1,10,0.0,0
+2026-09-25,night,Cardiology/Telemetry,5,5,2,2,27,3.1,0
+2026-09-25,night,Orthopedics,4,4,2,2,23,2.8,0
+2026-09-25,night,Surgical,6,6,2,2,35,0.4,0
+2026-09-25,night,MedSurg A,8,8,3,3,82,1.7,0
+2026-09-25,night,MedSurg B,8,8,3,3,80,0.0,0
+2026-09-25,night,ER,10,10,5,5,,0.0,0
+2026-09-25,night,Casualty,3,3,2,2,,1.4,0
+2026-09-26,day,ICU,6,6,2,2,10,0.0,0
+2026-09-26,day,HDU/Stepdown,5,5,2,2,15,0.4,0
+2026-09-26,day,Isolation,3,3,1,1,7,0.0,0
+2026-09-26,day,Observation,4,4,2,2,13,0.8,0
+2026-09-26,day,Pediatrics,5,5,2,2,9,1.0,0
+2026-09-26,day,Cardiology/Telemetry,7,7,3,3,30,1.2,0
+2026-09-26,day,Orthopedics,6,6,3,3,23,0.0,0
+2026-09-26,day,Surgical,8,8,3,3,35,2.2,0
+2026-09-26,day,MedSurg A,10,10,4,4,83,0.0,0
+2026-09-26,day,MedSurg B,10,10,4,4,84,0.2,0
+2026-09-26,day,ER,12,11,6,6,,7.2,1
+2026-09-26,day,Casualty,5,4,3,3,,4.0,1
+2026-09-26,evening,ICU,5,5,2,2,10,6.1,0
+2026-09-26,evening,HDU/Stepdown,4,4,2,2,13,0.9,0
+2026-09-26,evening,Isolation,2,1,1,1,7,4.0,1
+2026-09-26,evening,Observation,3,2,2,2,12,5.6,1
+2026-09-26,evening,Pediatrics,4,4,2,2,9,0.6,0
+2026-09-26,evening,Cardiology/Telemetry,6,6,3,3,30,0.5,0
+2026-09-26,evening,Orthopedics,5,4,3,3,20,4.6,1
+2026-09-26,evening,Surgical,7,7,3,3,36,2.1,0
+2026-09-26,evening,MedSurg A,9,9,4,4,83,1.8,0
+2026-09-26,evening,MedSurg B,9,9,4,4,84,0.0,0
+2026-09-26,evening,ER,11,11,6,6,,1.2,0
+2026-09-26,evening,Casualty,4,4,3,3,,0.7,0
+2026-09-26,night,ICU,4,3,1,1,13,4.0,1
+2026-09-26,night,HDU/Stepdown,3,3,1,1,14,0.0,0
+2026-09-26,night,Isolation,2,2,1,1,7,1.1,0
+2026-09-26,night,Observation,2,2,1,1,10,3.2,1
+2026-09-26,night,Pediatrics,3,3,1,1,11,2.5,0
+2026-09-26,night,Cardiology/Telemetry,5,5,2,2,28,3.9,0
+2026-09-26,night,Orthopedics,4,4,2,2,22,1.0,0
+2026-09-26,night,Surgical,6,6,2,2,36,2.4,0
+2026-09-26,night,MedSurg A,8,7,3,3,83,4.0,1
+2026-09-26,night,MedSurg B,8,8,3,3,81,0.9,0
+2026-09-26,night,ER,10,10,5,4,,1.9,1
+2026-09-26,night,Casualty,3,3,2,2,,1.1,0
+2026-09-27,day,ICU,6,6,2,2,13,0.0,0
+2026-09-27,day,HDU/Stepdown,5,5,2,2,15,3.2,0
+2026-09-27,day,Isolation,3,3,1,1,8,0.1,0
+2026-09-27,day,Observation,4,4,2,2,14,0.7,0
+2026-09-27,day,Pediatrics,5,5,2,2,9,2.2,0
+2026-09-27,day,Cardiology/Telemetry,7,7,3,3,26,0.1,0
+2026-09-27,day,Orthopedics,6,6,3,3,23,0.1,0
+2026-09-27,day,Surgical,8,8,3,2,33,0.6,1
+2026-09-27,day,MedSurg A,10,10,4,4,83,0.0,0
+2026-09-27,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-09-27,day,ER,12,12,6,6,,1.4,0
+2026-09-27,day,Casualty,5,5,3,3,,0.4,0
+2026-09-27,evening,ICU,5,5,2,2,11,0.1,0
+2026-09-27,evening,HDU/Stepdown,4,4,2,2,12,1.1,0
+2026-09-27,evening,Isolation,2,2,1,1,5,0.1,1
+2026-09-27,evening,Observation,3,3,2,2,11,0.5,0
+2026-09-27,evening,Pediatrics,4,4,2,2,8,0.6,0
+2026-09-27,evening,Cardiology/Telemetry,6,5,3,3,28,4.0,1
+2026-09-27,evening,Orthopedics,5,5,3,3,22,0.0,0
+2026-09-27,evening,Surgical,7,6,3,3,36,4.0,1
+2026-09-27,evening,MedSurg A,9,9,4,4,81,0.2,0
+2026-09-27,evening,MedSurg B,9,9,4,4,83,1.4,0
+2026-09-27,evening,ER,11,11,6,6,,0.2,0
+2026-09-27,evening,Casualty,4,4,3,3,,2.1,0
+2026-09-27,night,ICU,4,4,1,1,12,0.5,0
+2026-09-27,night,HDU/Stepdown,3,3,1,1,15,3.3,0
+2026-09-27,night,Isolation,2,2,1,1,6,2.4,0
+2026-09-27,night,Observation,2,2,1,1,11,1.2,0
+2026-09-27,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-09-27,night,Cardiology/Telemetry,5,5,2,2,30,0.0,0
+2026-09-27,night,Orthopedics,4,4,2,2,23,2.0,0
+2026-09-27,night,Surgical,6,6,2,2,34,0.0,0
+2026-09-27,night,MedSurg A,8,8,3,3,83,0.0,0
+2026-09-27,night,MedSurg B,8,8,3,3,84,2.3,0
+2026-09-27,night,ER,10,9,5,5,,6.6,1
+2026-09-27,night,Casualty,3,3,2,2,,0.5,0
+2026-09-28,day,ICU,6,6,2,2,12,2.1,0
+2026-09-28,day,HDU/Stepdown,5,5,2,2,13,1.2,0
+2026-09-28,day,Isolation,3,3,1,1,6,2.4,0
+2026-09-28,day,Observation,4,4,2,2,11,2.1,0
+2026-09-28,day,Pediatrics,5,5,2,2,8,4.0,0
+2026-09-28,day,Cardiology/Telemetry,7,7,3,3,31,3.9,0
+2026-09-28,day,Orthopedics,6,6,3,3,21,1.8,0
+2026-09-28,day,Surgical,8,8,3,3,34,2.6,0
+2026-09-28,day,MedSurg A,10,10,4,4,82,0.0,0
+2026-09-28,day,MedSurg B,10,9,4,4,82,5.4,1
+2026-09-28,day,ER,12,11,6,6,,4.2,1
+2026-09-28,day,Casualty,5,5,3,3,,1.8,0
+2026-09-28,day,OPD Medicine,4,4,2,2,,1.8,0
+2026-09-28,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-09-28,day,OPD Pediatrics,3,3,2,2,,1.2,0
+2026-09-28,day,OPD Orthopedics,2,2,1,1,,0.9,0
+2026-09-28,day,OPD Cardiology,2,2,1,1,,0.4,0
+2026-09-28,evening,ICU,5,4,2,2,9,5.7,1
+2026-09-28,evening,HDU/Stepdown,4,4,2,2,16,0.9,0
+2026-09-28,evening,Isolation,2,2,1,1,6,0.6,0
+2026-09-28,evening,Observation,3,3,2,2,14,2.4,0
+2026-09-28,evening,Pediatrics,4,3,2,2,8,4.0,1
+2026-09-28,evening,Cardiology/Telemetry,6,6,3,3,29,0.9,0
+2026-09-28,evening,Orthopedics,5,5,3,2,25,0.0,1
+2026-09-28,evening,Surgical,7,7,3,3,37,2.7,0
+2026-09-28,evening,MedSurg A,9,9,4,4,84,0.0,0
+2026-09-28,evening,MedSurg B,9,9,4,4,79,0.7,0
+2026-09-28,evening,ER,11,11,6,6,,0.7,0
+2026-09-28,evening,Casualty,4,4,3,3,,1.0,0
+2026-09-28,night,ICU,4,4,1,1,11,1.5,0
+2026-09-28,night,HDU/Stepdown,3,3,1,1,15,0.7,0
+2026-09-28,night,Isolation,2,2,1,1,6,0.0,0
+2026-09-28,night,Observation,2,2,1,1,14,0.0,0
+2026-09-28,night,Pediatrics,3,3,1,1,9,0.9,0
+2026-09-28,night,Cardiology/Telemetry,5,5,2,2,30,1.5,0
+2026-09-28,night,Orthopedics,4,4,2,2,23,0.3,0
+2026-09-28,night,Surgical,6,6,2,2,37,0.6,0
+2026-09-28,night,MedSurg A,8,7,3,3,80,5.9,1
+2026-09-28,night,MedSurg B,8,8,3,3,83,0.0,0
+2026-09-28,night,ER,10,9,5,5,,4.0,1
+2026-09-28,night,Casualty,3,3,2,2,,2.8,0
+2026-09-29,day,ICU,6,6,2,2,10,0.1,0
+2026-09-29,day,HDU/Stepdown,5,4,2,2,13,6.9,1
+2026-09-29,day,Isolation,3,3,1,1,5,0.6,0
+2026-09-29,day,Observation,4,4,2,2,11,0.9,0
+2026-09-29,day,Pediatrics,5,5,2,2,10,0.4,0
+2026-09-29,day,Cardiology/Telemetry,7,7,3,3,29,1.2,0
+2026-09-29,day,Orthopedics,6,6,3,3,22,2.9,0
+2026-09-29,day,Surgical,8,8,3,3,36,0.0,0
+2026-09-29,day,MedSurg A,10,10,4,4,82,3.3,0
+2026-09-29,day,MedSurg B,10,10,4,4,81,0.0,0
+2026-09-29,day,ER,12,12,6,6,,3.0,0
+2026-09-29,day,Casualty,5,5,3,3,,1.1,0
+2026-09-29,day,OPD Medicine,4,4,2,2,,1.5,0
+2026-09-29,day,OPD Surgery,2,2,1,1,,0.9,0
+2026-09-29,day,OPD Pediatrics,3,3,2,2,,0.9,0
+2026-09-29,day,OPD Orthopedics,2,2,1,1,,0.6,0
+2026-09-29,day,OPD Cardiology,2,2,1,1,,1.5,0
+2026-09-29,evening,ICU,5,5,2,2,11,0.4,0
+2026-09-29,evening,HDU/Stepdown,4,3,2,2,15,5.5,1
+2026-09-29,evening,Isolation,2,1,1,1,5,6.3,1
+2026-09-29,evening,Observation,3,3,2,2,11,3.6,0
+2026-09-29,evening,Pediatrics,4,3,2,2,12,7.8,1
+2026-09-29,evening,Cardiology/Telemetry,6,6,3,3,28,1.7,0
+2026-09-29,evening,Orthopedics,5,5,3,3,22,1.0,0
+2026-09-29,evening,Surgical,7,7,3,3,33,0.5,0
+2026-09-29,evening,MedSurg A,9,9,4,4,83,2.0,0
+2026-09-29,evening,MedSurg B,9,9,4,4,81,0.0,0
+2026-09-29,evening,ER,11,11,6,6,,0.3,0
+2026-09-29,evening,Casualty,4,4,3,3,,3.7,0
+2026-09-29,night,ICU,4,4,1,1,12,4.2,0
+2026-09-29,night,HDU/Stepdown,3,3,1,1,13,2.7,0
+2026-09-29,night,Isolation,2,2,1,1,7,1.4,0
+2026-09-29,night,Observation,2,2,1,1,14,0.6,0
+2026-09-29,night,Pediatrics,3,3,1,1,10,2.8,0
+2026-09-29,night,Cardiology/Telemetry,5,4,2,2,29,4.0,1
+2026-09-29,night,Orthopedics,4,4,2,2,22,0.7,0
+2026-09-29,night,Surgical,6,6,2,2,32,0.8,0
+2026-09-29,night,MedSurg A,8,8,3,3,81,2.0,0
+2026-09-29,night,MedSurg B,8,8,3,3,83,1.0,0
+2026-09-29,night,ER,10,9,5,5,,4.5,1
+2026-09-29,night,Casualty,3,3,2,2,,2.8,0
+2026-09-30,day,ICU,6,6,2,2,12,1.4,0
+2026-09-30,day,HDU/Stepdown,5,5,2,2,13,1.7,0
+2026-09-30,day,Isolation,3,3,1,1,9,3.3,0
+2026-09-30,day,Observation,4,3,2,1,11,5.5,2
+2026-09-30,day,Pediatrics,5,5,2,2,8,0.0,0
+2026-09-30,day,Cardiology/Telemetry,7,7,3,3,29,0.9,0
+2026-09-30,day,Orthopedics,6,6,3,3,21,1.9,0
+2026-09-30,day,Surgical,8,8,3,3,35,0.0,0
+2026-09-30,day,MedSurg A,10,10,4,4,81,0.5,0
+2026-09-30,day,MedSurg B,10,10,4,4,80,2.3,0
+2026-09-30,day,ER,12,12,6,6,,2.9,0
+2026-09-30,day,Casualty,5,5,3,3,,2.1,0
+2026-09-30,day,OPD Medicine,4,4,2,2,,0.7,0
+2026-09-30,day,OPD Surgery,2,2,1,1,,0.5,0
+2026-09-30,day,OPD Pediatrics,3,3,2,2,,2.3,0
+2026-09-30,day,OPD Orthopedics,2,2,1,1,,0.2,0
+2026-09-30,day,OPD Cardiology,2,2,1,1,,0.5,0
+2026-09-30,evening,ICU,5,5,2,2,11,2.2,0
+2026-09-30,evening,HDU/Stepdown,4,4,2,2,14,1.7,0
+2026-09-30,evening,Isolation,2,2,1,1,7,1.3,0
+2026-09-30,evening,Observation,3,3,2,2,13,2.3,0
+2026-09-30,evening,Pediatrics,4,4,2,2,9,1.9,0
+2026-09-30,evening,Cardiology/Telemetry,6,6,3,3,29,1.0,0
+2026-09-30,evening,Orthopedics,5,5,3,3,22,1.6,0
+2026-09-30,evening,Surgical,7,7,3,3,34,0.0,0
+2026-09-30,evening,MedSurg A,9,9,4,4,82,0.4,0
+2026-09-30,evening,MedSurg B,9,9,4,4,80,2.3,0
+2026-09-30,evening,ER,11,11,6,6,,2.1,0
+2026-09-30,evening,Casualty,4,4,3,3,,1.3,0
+2026-09-30,night,ICU,4,4,1,1,10,0.0,0
+2026-09-30,night,HDU/Stepdown,3,3,1,1,12,3.4,0
+2026-09-30,night,Isolation,2,2,1,1,6,2.8,0
+2026-09-30,night,Observation,2,2,1,1,12,2.0,0
+2026-09-30,night,Pediatrics,3,3,1,1,8,4.3,0
+2026-09-30,night,Cardiology/Telemetry,5,5,2,2,28,3.6,0
+2026-09-30,night,Orthopedics,4,4,2,2,21,0.8,0
+2026-09-30,night,Surgical,6,6,2,2,34,2.1,0
+2026-09-30,night,MedSurg A,8,8,3,3,83,0.0,0
+2026-09-30,night,MedSurg B,8,8,3,3,80,0.2,0
+2026-09-30,night,ER,10,10,5,5,,0.7,0
+2026-09-30,night,Casualty,3,3,2,2,,2.1,0
+2026-10-01,day,ICU,6,5,2,2,10,5.8,1
+2026-10-01,day,HDU/Stepdown,5,5,2,2,15,0.2,0
+2026-10-01,day,Isolation,3,3,1,1,6,0.7,0
+2026-10-01,day,Observation,4,4,2,2,11,2.1,0
+2026-10-01,day,Pediatrics,5,5,2,2,9,2.2,0
+2026-10-01,day,Cardiology/Telemetry,7,7,3,3,29,1.8,0
+2026-10-01,day,Orthopedics,6,6,3,3,21,0.0,0
+2026-10-01,day,Surgical,8,8,3,3,35,2.8,0
+2026-10-01,day,MedSurg A,10,10,4,4,82,0.0,0
+2026-10-01,day,MedSurg B,10,10,4,4,84,1.4,0
+2026-10-01,day,ER,12,12,6,6,,0.0,0
+2026-10-01,day,Casualty,5,5,3,3,,0.0,0
+2026-10-01,day,OPD Medicine,4,4,2,2,,0.4,0
+2026-10-01,day,OPD Surgery,2,2,1,1,,0.5,0
+2026-10-01,day,OPD Pediatrics,3,3,2,2,,0.9,0
+2026-10-01,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-01,day,OPD Cardiology,2,2,1,1,,1.1,0
+2026-10-01,evening,ICU,5,5,2,2,12,1.5,0
+2026-10-01,evening,HDU/Stepdown,4,4,2,2,14,2.4,0
+2026-10-01,evening,Isolation,2,2,1,1,6,3.3,0
+2026-10-01,evening,Observation,3,3,2,2,12,3.0,0
+2026-10-01,evening,Pediatrics,4,3,2,2,10,5.3,1
+2026-10-01,evening,Cardiology/Telemetry,6,6,3,3,28,0.7,0
+2026-10-01,evening,Orthopedics,5,5,3,3,22,1.0,0
+2026-10-01,evening,Surgical,7,7,3,3,34,1.7,0
+2026-10-01,evening,MedSurg A,9,9,4,4,82,1.4,0
+2026-10-01,evening,MedSurg B,9,8,4,4,82,4.0,1
+2026-10-01,evening,ER,11,11,6,6,,1.0,0
+2026-10-01,evening,Casualty,4,4,3,3,,0.9,0
+2026-10-01,night,ICU,4,4,1,1,11,1.9,0
+2026-10-01,night,HDU/Stepdown,3,3,1,1,12,4.0,0
+2026-10-01,night,Isolation,2,2,1,1,5,4.9,0
+2026-10-01,night,Observation,2,2,1,1,11,2.5,0
+2026-10-01,night,Pediatrics,3,3,1,1,10,0.0,0
+2026-10-01,night,Cardiology/Telemetry,5,5,2,2,28,1.9,0
+2026-10-01,night,Orthopedics,4,4,2,2,24,0.0,0
+2026-10-01,night,Surgical,6,6,2,2,33,0.0,0
+2026-10-01,night,MedSurg A,8,8,3,3,82,1.6,0
+2026-10-01,night,MedSurg B,8,8,3,3,84,0.6,0
+2026-10-01,night,ER,10,10,5,5,,1.5,0
+2026-10-01,night,Casualty,3,3,2,2,,0.0,0
+2026-10-02,day,ICU,6,6,2,2,10,1.0,0
+2026-10-02,day,HDU/Stepdown,5,5,2,2,14,0.0,0
+2026-10-02,day,Isolation,3,3,1,1,6,1.9,1
+2026-10-02,day,Observation,4,4,2,2,13,0.0,0
+2026-10-02,day,Pediatrics,5,5,2,2,9,0.0,0
+2026-10-02,day,Cardiology/Telemetry,7,7,3,3,29,2.6,0
+2026-10-02,day,Orthopedics,6,5,3,3,21,5.3,1
+2026-10-02,day,Surgical,8,8,3,2,34,1.2,1
+2026-10-02,day,MedSurg A,10,10,4,4,82,4.0,0
+2026-10-02,day,MedSurg B,10,10,4,4,81,1.1,0
+2026-10-02,day,ER,12,12,6,6,,0.0,0
+2026-10-02,day,Casualty,5,5,3,3,,1.4,0
+2026-10-02,day,OPD Medicine,4,4,2,2,,1.3,0
+2026-10-02,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-02,day,OPD Pediatrics,3,3,2,2,,1.2,0
+2026-10-02,day,OPD Orthopedics,2,2,1,1,,0.7,0
+2026-10-02,day,OPD Cardiology,2,2,1,1,,0.8,0
+2026-10-02,evening,ICU,5,5,2,2,10,1.0,0
+2026-10-02,evening,HDU/Stepdown,4,4,2,2,15,1.1,0
+2026-10-02,evening,Isolation,2,2,1,1,7,0.0,0
+2026-10-02,evening,Observation,3,2,2,1,15,6.5,2
+2026-10-02,evening,Pediatrics,4,4,2,2,12,0.7,0
+2026-10-02,evening,Cardiology/Telemetry,6,6,3,3,29,1.6,0
+2026-10-02,evening,Orthopedics,5,5,3,3,23,2.3,0
+2026-10-02,evening,Surgical,7,7,3,3,33,0.0,0
+2026-10-02,evening,MedSurg A,9,9,4,4,82,0.9,0
+2026-10-02,evening,MedSurg B,9,9,4,4,84,1.8,0
+2026-10-02,evening,ER,11,11,6,6,,2.7,0
+2026-10-02,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-02,night,ICU,4,4,1,1,11,1.1,0
+2026-10-02,night,HDU/Stepdown,3,3,1,1,13,0.6,0
+2026-10-02,night,Isolation,2,2,1,1,5,2.9,0
+2026-10-02,night,Observation,2,2,1,1,13,0.8,1
+2026-10-02,night,Pediatrics,3,3,1,1,10,2.4,0
+2026-10-02,night,Cardiology/Telemetry,5,5,2,2,29,2.0,0
+2026-10-02,night,Orthopedics,4,3,2,2,24,5.3,1
+2026-10-02,night,Surgical,6,5,2,2,33,5.3,1
+2026-10-02,night,MedSurg A,8,8,3,3,77,1.7,0
+2026-10-02,night,MedSurg B,8,8,3,3,83,2.0,0
+2026-10-02,night,ER,10,10,5,5,,1.4,0
+2026-10-02,night,Casualty,3,3,2,2,,0.4,0
+2026-10-03,day,ICU,6,6,2,2,11,1.2,0
+2026-10-03,day,HDU/Stepdown,5,5,2,2,12,1.1,0
+2026-10-03,day,Isolation,3,3,1,1,8,0.0,0
+2026-10-03,day,Observation,4,4,2,2,13,1.3,0
+2026-10-03,day,Pediatrics,5,5,2,2,9,1.1,0
+2026-10-03,day,Cardiology/Telemetry,7,7,3,3,28,3.3,0
+2026-10-03,day,Orthopedics,6,6,3,3,21,4.7,0
+2026-10-03,day,Surgical,8,8,3,3,35,1.2,0
+2026-10-03,day,MedSurg A,10,10,4,4,82,2.8,0
+2026-10-03,day,MedSurg B,10,10,4,4,81,2.6,0
+2026-10-03,day,ER,12,12,6,6,,1.4,0
+2026-10-03,day,Casualty,5,5,3,3,,0.0,0
+2026-10-03,evening,ICU,5,5,2,2,12,0.3,0
+2026-10-03,evening,HDU/Stepdown,4,4,2,2,13,2.2,0
+2026-10-03,evening,Isolation,2,2,1,1,5,1.5,0
+2026-10-03,evening,Observation,3,3,2,2,11,2.3,0
+2026-10-03,evening,Pediatrics,4,4,2,2,10,0.0,0
+2026-10-03,evening,Cardiology/Telemetry,6,6,3,3,29,2.2,0
+2026-10-03,evening,Orthopedics,5,5,3,3,23,0.0,0
+2026-10-03,evening,Surgical,7,7,3,3,34,0.0,0
+2026-10-03,evening,MedSurg A,9,9,4,4,84,1.0,0
+2026-10-03,evening,MedSurg B,9,9,4,4,84,0.9,0
+2026-10-03,evening,ER,11,11,6,6,,1.9,0
+2026-10-03,evening,Casualty,4,4,3,3,,2.5,0
+2026-10-03,night,ICU,4,4,1,1,11,1.6,0
+2026-10-03,night,HDU/Stepdown,3,3,1,1,14,1.5,0
+2026-10-03,night,Isolation,2,2,1,1,8,0.7,0
+2026-10-03,night,Observation,2,2,1,1,13,0.6,0
+2026-10-03,night,Pediatrics,3,3,1,1,11,3.5,0
+2026-10-03,night,Cardiology/Telemetry,5,4,2,2,29,5.2,1
+2026-10-03,night,Orthopedics,4,4,2,2,21,5.2,0
+2026-10-03,night,Surgical,6,6,2,2,33,2.4,0
+2026-10-03,night,MedSurg A,8,8,3,3,82,0.2,0
+2026-10-03,night,MedSurg B,8,7,3,3,84,6.1,1
+2026-10-03,night,ER,10,10,5,5,,1.5,0
+2026-10-03,night,Casualty,3,3,2,2,,0.9,0
+2026-10-04,day,ICU,6,6,2,2,13,1.2,0
+2026-10-04,day,HDU/Stepdown,5,5,2,2,16,2.2,0
+2026-10-04,day,Isolation,3,3,1,1,8,3.2,0
+2026-10-04,day,Observation,4,4,2,2,14,3.2,0
+2026-10-04,day,Pediatrics,5,5,2,2,9,0.0,0
+2026-10-04,day,Cardiology/Telemetry,7,7,3,3,29,1.2,0
+2026-10-04,day,Orthopedics,6,6,3,3,21,1.7,0
+2026-10-04,day,Surgical,8,8,3,3,35,2.5,0
+2026-10-04,day,MedSurg A,10,10,4,4,83,1.7,0
+2026-10-04,day,MedSurg B,10,10,4,4,81,5.0,0
+2026-10-04,day,ER,12,12,6,6,,1.9,0
+2026-10-04,day,Casualty,5,4,3,3,,4.5,1
+2026-10-04,evening,ICU,5,4,2,2,11,4.0,1
+2026-10-04,evening,HDU/Stepdown,4,4,2,2,12,0.0,0
+2026-10-04,evening,Isolation,2,2,1,1,6,1.1,0
+2026-10-04,evening,Observation,3,3,2,2,12,0.0,0
+2026-10-04,evening,Pediatrics,4,4,2,2,9,1.2,0
+2026-10-04,evening,Cardiology/Telemetry,6,6,3,3,31,2.3,0
+2026-10-04,evening,Orthopedics,5,5,3,3,21,1.3,0
+2026-10-04,evening,Surgical,7,7,3,3,34,0.2,0
+2026-10-04,evening,MedSurg A,9,9,4,4,82,1.1,0
+2026-10-04,evening,MedSurg B,9,8,4,4,81,4.1,1
+2026-10-04,evening,ER,11,11,6,6,,2.8,0
+2026-10-04,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-04,night,ICU,4,4,1,1,11,5.3,0
+2026-10-04,night,HDU/Stepdown,3,3,1,1,14,1.2,0
+2026-10-04,night,Isolation,2,2,1,1,7,0.6,0
+2026-10-04,night,Observation,2,1,1,1,13,6.9,1
+2026-10-04,night,Pediatrics,3,3,1,1,6,0.0,0
+2026-10-04,night,Cardiology/Telemetry,5,5,2,2,29,0.0,0
+2026-10-04,night,Orthopedics,4,4,2,2,23,4.2,0
+2026-10-04,night,Surgical,6,6,2,2,33,0.0,0
+2026-10-04,night,MedSurg A,8,8,3,3,83,4.8,0
+2026-10-04,night,MedSurg B,8,8,3,3,83,0.0,0
+2026-10-04,night,ER,10,10,5,5,,0.0,0
+2026-10-04,night,Casualty,3,3,2,2,,1.8,0
+2026-10-05,day,ICU,6,6,2,2,11,0.4,0
+2026-10-05,day,HDU/Stepdown,5,5,2,2,15,0.0,0
+2026-10-05,day,Isolation,3,3,1,1,7,0.1,0
+2026-10-05,day,Observation,4,4,2,2,13,0.4,0
+2026-10-05,day,Pediatrics,5,5,2,2,10,0.0,0
+2026-10-05,day,Cardiology/Telemetry,7,7,3,3,29,0.5,0
+2026-10-05,day,Orthopedics,6,6,3,3,21,3.2,0
+2026-10-05,day,Surgical,8,7,3,3,34,8.9,1
+2026-10-05,day,MedSurg A,10,10,4,4,83,0.0,0
+2026-10-05,day,MedSurg B,10,10,4,4,84,1.0,0
+2026-10-05,day,ER,12,12,6,6,,1.2,0
+2026-10-05,day,Casualty,5,5,3,3,,1.2,0
+2026-10-05,day,OPD Medicine,4,4,2,2,,0.1,0
+2026-10-05,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-05,day,OPD Pediatrics,3,3,2,2,,2.1,0
+2026-10-05,day,OPD Orthopedics,2,2,1,1,,0.1,0
+2026-10-05,day,OPD Cardiology,2,2,1,1,,0.6,0
+2026-10-05,evening,ICU,5,5,2,2,10,1.7,0
+2026-10-05,evening,HDU/Stepdown,4,4,2,2,16,2.0,0
+2026-10-05,evening,Isolation,2,2,1,1,7,2.1,0
+2026-10-05,evening,Observation,3,3,2,2,13,0.7,0
+2026-10-05,evening,Pediatrics,4,4,2,2,11,0.0,0
+2026-10-05,evening,Cardiology/Telemetry,6,6,3,3,31,0.8,0
+2026-10-05,evening,Orthopedics,5,5,3,3,23,2.2,0
+2026-10-05,evening,Surgical,7,7,3,3,34,0.8,0
+2026-10-05,evening,MedSurg A,9,9,4,4,84,0.0,0
+2026-10-05,evening,MedSurg B,9,9,4,4,84,0.8,0
+2026-10-05,evening,ER,11,11,6,6,,0.0,0
+2026-10-05,evening,Casualty,4,4,3,3,,1.8,0
+2026-10-05,night,ICU,4,4,1,1,10,2.9,0
+2026-10-05,night,HDU/Stepdown,3,3,1,1,14,0.6,1
+2026-10-05,night,Isolation,2,2,1,1,6,4.8,0
+2026-10-05,night,Observation,2,2,1,1,13,2.7,0
+2026-10-05,night,Pediatrics,3,3,1,1,9,2.5,0
+2026-10-05,night,Cardiology/Telemetry,5,5,2,2,29,0.0,0
+2026-10-05,night,Orthopedics,4,4,2,2,22,3.5,0
+2026-10-05,night,Surgical,6,6,2,2,33,2.4,0
+2026-10-05,night,MedSurg A,8,8,3,3,82,0.2,0
+2026-10-05,night,MedSurg B,8,8,3,3,81,0.0,0
+2026-10-05,night,ER,10,10,5,5,,1.4,0
+2026-10-05,night,Casualty,3,3,2,2,,2.3,0
+2026-10-06,day,ICU,6,6,2,2,12,1.0,0
+2026-10-06,day,HDU/Stepdown,5,4,2,2,13,7.1,1
+2026-10-06,day,Isolation,3,3,1,1,4,0.0,0
+2026-10-06,day,Observation,4,4,2,2,12,1.2,0
+2026-10-06,day,Pediatrics,5,5,2,2,11,0.7,0
+2026-10-06,day,Cardiology/Telemetry,7,7,3,3,29,1.0,0
+2026-10-06,day,Orthopedics,6,6,3,3,22,0.0,0
+2026-10-06,day,Surgical,8,8,3,3,34,1.5,0
+2026-10-06,day,MedSurg A,10,10,4,4,82,0.4,0
+2026-10-06,day,MedSurg B,10,10,4,4,82,2.5,0
+2026-10-06,day,ER,12,12,6,6,,0.0,0
+2026-10-06,day,Casualty,5,5,3,3,,0.0,0
+2026-10-06,day,OPD Medicine,4,4,2,2,,1.2,0
+2026-10-06,day,OPD Surgery,2,2,1,1,,1.0,0
+2026-10-06,day,OPD Pediatrics,3,3,2,2,,0.5,0
+2026-10-06,day,OPD Orthopedics,2,2,1,1,,0.1,0
+2026-10-06,day,OPD Cardiology,2,2,1,1,,0.7,0
+2026-10-06,evening,ICU,5,5,2,2,11,1.7,0
+2026-10-06,evening,HDU/Stepdown,4,4,2,2,16,3.2,0
+2026-10-06,evening,Isolation,2,2,1,1,8,1.4,0
+2026-10-06,evening,Observation,3,3,2,2,15,0.0,0
+2026-10-06,evening,Pediatrics,4,4,2,2,9,1.4,0
+2026-10-06,evening,Cardiology/Telemetry,6,6,3,3,29,0.2,0
+2026-10-06,evening,Orthopedics,5,5,3,3,19,0.0,0
+2026-10-06,evening,Surgical,7,6,3,3,33,4.0,1
+2026-10-06,evening,MedSurg A,9,9,4,4,80,0.0,0
+2026-10-06,evening,MedSurg B,9,9,4,4,81,1.0,0
+2026-10-06,evening,ER,11,11,6,6,,0.3,0
+2026-10-06,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-06,night,ICU,4,4,1,1,12,0.0,0
+2026-10-06,night,HDU/Stepdown,3,2,1,1,14,4.4,1
+2026-10-06,night,Isolation,2,2,1,1,8,2.4,0
+2026-10-06,night,Observation,2,2,1,1,13,0.0,0
+2026-10-06,night,Pediatrics,3,3,1,1,9,3.3,0
+2026-10-06,night,Cardiology/Telemetry,5,5,2,2,28,0.0,0
+2026-10-06,night,Orthopedics,4,4,2,2,20,3.1,0
+2026-10-06,night,Surgical,6,6,2,2,36,0.4,0
+2026-10-06,night,MedSurg A,8,8,3,3,83,0.0,0
+2026-10-06,night,MedSurg B,8,8,3,3,81,0.0,0
+2026-10-06,night,ER,10,10,5,5,,3.1,0
+2026-10-06,night,Casualty,3,3,2,2,,0.0,0
+2026-10-07,day,ICU,6,5,2,2,12,6.3,1
+2026-10-07,day,HDU/Stepdown,5,5,2,2,14,2.4,0
+2026-10-07,day,Isolation,3,3,1,1,7,1.3,0
+2026-10-07,day,Observation,4,4,2,2,13,2.5,0
+2026-10-07,day,Pediatrics,5,5,2,2,11,2.1,0
+2026-10-07,day,Cardiology/Telemetry,7,7,3,3,29,4.0,0
+2026-10-07,day,Orthopedics,6,6,3,3,22,4.3,0
+2026-10-07,day,Surgical,8,8,3,3,35,2.6,0
+2026-10-07,day,MedSurg A,10,10,4,3,83,5.3,1
+2026-10-07,day,MedSurg B,10,10,4,4,82,0.2,0
+2026-10-07,day,ER,12,12,6,6,,2.4,0
+2026-10-07,day,Casualty,5,5,3,3,,2.2,0
+2026-10-07,day,OPD Medicine,4,4,2,2,,0.8,0
+2026-10-07,day,OPD Surgery,2,2,1,1,,0.3,0
+2026-10-07,day,OPD Pediatrics,3,3,2,2,,0.7,0
+2026-10-07,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-07,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-07,evening,ICU,5,5,2,2,13,2.1,0
+2026-10-07,evening,HDU/Stepdown,4,4,2,2,13,1.8,0
+2026-10-07,evening,Isolation,2,2,1,1,5,0.2,0
+2026-10-07,evening,Observation,3,3,2,1,13,0.0,1
+2026-10-07,evening,Pediatrics,4,4,2,2,10,1.5,0
+2026-10-07,evening,Cardiology/Telemetry,6,6,3,3,29,3.2,0
+2026-10-07,evening,Orthopedics,5,5,3,3,22,1.7,0
+2026-10-07,evening,Surgical,7,7,3,3,35,3.3,0
+2026-10-07,evening,MedSurg A,9,9,4,4,82,1.7,0
+2026-10-07,evening,MedSurg B,9,9,4,4,82,0.9,0
+2026-10-07,evening,ER,11,11,6,6,,0.7,0
+2026-10-07,evening,Casualty,4,4,3,3,,0.4,0
+2026-10-07,night,ICU,4,4,1,1,8,0.5,0
+2026-10-07,night,HDU/Stepdown,3,3,1,1,15,1.1,0
+2026-10-07,night,Isolation,2,2,1,1,7,0.8,0
+2026-10-07,night,Observation,2,2,1,1,13,0.9,0
+2026-10-07,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-10-07,night,Cardiology/Telemetry,5,5,2,2,29,1.1,0
+2026-10-07,night,Orthopedics,4,4,2,2,21,1.8,0
+2026-10-07,night,Surgical,6,6,2,2,35,3.2,0
+2026-10-07,night,MedSurg A,8,8,3,3,82,1.8,0
+2026-10-07,night,MedSurg B,8,8,3,3,80,1.0,0
+2026-10-07,night,ER,10,10,5,5,,1.1,0
+2026-10-07,night,Casualty,3,3,2,2,,0.8,0
+2026-10-08,day,ICU,6,6,2,2,9,3.6,0
+2026-10-08,day,HDU/Stepdown,5,4,2,2,15,4.0,1
+2026-10-08,day,Isolation,3,3,1,1,8,0.1,0
+2026-10-08,day,Observation,4,4,2,2,14,0.0,0
+2026-10-08,day,Pediatrics,5,5,2,2,10,2.6,0
+2026-10-08,day,Cardiology/Telemetry,7,7,3,3,28,1.7,0
+2026-10-08,day,Orthopedics,6,6,3,3,21,0.0,0
+2026-10-08,day,Surgical,8,8,3,3,33,3.6,0
+2026-10-08,day,MedSurg A,10,10,4,4,81,0.0,0
+2026-10-08,day,MedSurg B,10,10,4,4,81,0.0,0
+2026-10-08,day,ER,12,12,6,6,,2.8,0
+2026-10-08,day,Casualty,5,5,3,3,,0.8,0
+2026-10-08,day,OPD Medicine,4,4,2,2,,1.3,0
+2026-10-08,day,OPD Surgery,2,2,1,1,,1.2,0
+2026-10-08,day,OPD Pediatrics,3,3,2,2,,0.2,0
+2026-10-08,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-08,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-08,evening,ICU,5,5,2,2,12,2.2,0
+2026-10-08,evening,HDU/Stepdown,4,4,2,2,14,0.7,0
+2026-10-08,evening,Isolation,2,2,1,1,9,2.6,0
+2026-10-08,evening,Observation,3,3,2,2,12,0.0,0
+2026-10-08,evening,Pediatrics,4,4,2,2,12,3.3,0
+2026-10-08,evening,Cardiology/Telemetry,6,6,3,3,31,1.8,0
+2026-10-08,evening,Orthopedics,5,5,3,3,21,2.0,0
+2026-10-08,evening,Surgical,7,7,3,3,36,1.3,0
+2026-10-08,evening,MedSurg A,9,9,4,4,82,1.9,0
+2026-10-08,evening,MedSurg B,9,9,4,4,81,1.4,0
+2026-10-08,evening,ER,11,11,6,6,,3.5,0
+2026-10-08,evening,Casualty,4,4,3,3,,0.9,0
+2026-10-08,night,ICU,4,4,1,1,11,0.0,0
+2026-10-08,night,HDU/Stepdown,3,3,1,1,14,1.3,0
+2026-10-08,night,Isolation,2,2,1,1,6,3.7,0
+2026-10-08,night,Observation,2,2,1,1,14,0.4,0
+2026-10-08,night,Pediatrics,3,3,1,1,10,2.7,0
+2026-10-08,night,Cardiology/Telemetry,5,4,2,2,30,6.1,1
+2026-10-08,night,Orthopedics,4,4,2,2,22,0.0,0
+2026-10-08,night,Surgical,6,6,2,2,35,2.6,0
+2026-10-08,night,MedSurg A,8,8,3,3,82,1.1,0
+2026-10-08,night,MedSurg B,8,8,3,3,81,0.5,0
+2026-10-08,night,ER,10,10,5,5,,0.7,0
+2026-10-08,night,Casualty,3,3,2,2,,1.2,0
+2026-10-09,day,ICU,6,6,2,2,10,0.0,0
+2026-10-09,day,HDU/Stepdown,5,5,2,2,16,1.5,0
+2026-10-09,day,Isolation,3,3,1,1,7,0.0,0
+2026-10-09,day,Observation,4,4,2,2,14,0.0,0
+2026-10-09,day,Pediatrics,5,5,2,2,9,0.2,0
+2026-10-09,day,Cardiology/Telemetry,7,6,3,2,31,7.0,2
+2026-10-09,day,Orthopedics,6,6,3,3,22,3.6,0
+2026-10-09,day,Surgical,8,8,3,3,33,3.4,0
+2026-10-09,day,MedSurg A,10,10,4,4,82,1.2,0
+2026-10-09,day,MedSurg B,10,10,4,4,83,1.7,0
+2026-10-09,day,ER,12,12,6,6,,0.7,0
+2026-10-09,day,Casualty,5,5,3,3,,0.0,0
+2026-10-09,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-10-09,day,OPD Surgery,2,2,1,1,,1.3,0
+2026-10-09,day,OPD Pediatrics,3,3,2,2,,1.0,0
+2026-10-09,day,OPD Orthopedics,2,2,1,1,,0.6,0
+2026-10-09,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-09,evening,ICU,5,5,2,2,9,0.0,0
+2026-10-09,evening,HDU/Stepdown,4,4,2,2,14,2.9,0
+2026-10-09,evening,Isolation,2,2,1,1,5,0.3,0
+2026-10-09,evening,Observation,3,3,2,2,12,0.9,0
+2026-10-09,evening,Pediatrics,4,4,2,2,11,0.5,0
+2026-10-09,evening,Cardiology/Telemetry,6,6,3,3,28,3.8,0
+2026-10-09,evening,Orthopedics,5,5,3,3,22,2.2,0
+2026-10-09,evening,Surgical,7,7,3,3,34,0.0,0
+2026-10-09,evening,MedSurg A,9,9,4,3,83,0.0,1
+2026-10-09,evening,MedSurg B,9,9,4,4,80,0.0,0
+2026-10-09,evening,ER,11,11,6,6,,1.8,0
+2026-10-09,evening,Casualty,4,4,3,3,,0.5,0
+2026-10-09,night,ICU,4,4,1,1,11,3.7,0
+2026-10-09,night,HDU/Stepdown,3,3,1,1,12,2.1,0
+2026-10-09,night,Isolation,2,2,1,1,8,2.0,0
+2026-10-09,night,Observation,2,2,1,1,13,0.9,0
+2026-10-09,night,Pediatrics,3,3,1,1,12,2.3,0
+2026-10-09,night,Cardiology/Telemetry,5,4,2,2,31,5.1,1
+2026-10-09,night,Orthopedics,4,4,2,2,18,2.8,0
+2026-10-09,night,Surgical,6,6,2,2,34,2.7,0
+2026-10-09,night,MedSurg A,8,8,3,3,81,0.0,0
+2026-10-09,night,MedSurg B,8,8,3,3,84,0.0,0
+2026-10-09,night,ER,10,10,5,4,,0.1,1
+2026-10-09,night,Casualty,3,3,2,2,,3.5,0
+2026-10-10,day,ICU,6,6,2,2,12,1.9,0
+2026-10-10,day,HDU/Stepdown,5,5,2,2,16,0.7,0
+2026-10-10,day,Isolation,3,3,1,1,7,1.7,0
+2026-10-10,day,Observation,4,3,2,2,11,5.8,1
+2026-10-10,day,Pediatrics,5,5,2,2,8,1.7,0
+2026-10-10,day,Cardiology/Telemetry,7,7,3,3,29,0.0,0
+2026-10-10,day,Orthopedics,6,6,3,3,22,0.5,0
+2026-10-10,day,Surgical,8,8,3,3,34,2.0,0
+2026-10-10,day,MedSurg A,10,10,4,4,82,0.1,0
+2026-10-10,day,MedSurg B,10,10,4,4,81,0.0,0
+2026-10-10,day,ER,12,12,6,6,,2.4,0
+2026-10-10,day,Casualty,5,5,3,3,,0.3,0
+2026-10-10,evening,ICU,5,5,2,1,12,0.0,1
+2026-10-10,evening,HDU/Stepdown,4,4,2,2,13,4.2,0
+2026-10-10,evening,Isolation,2,2,1,1,8,0.3,0
+2026-10-10,evening,Observation,3,3,2,2,13,2.3,0
+2026-10-10,evening,Pediatrics,4,4,2,2,11,1.4,0
+2026-10-10,evening,Cardiology/Telemetry,6,6,3,2,29,0.0,1
+2026-10-10,evening,Orthopedics,5,5,3,3,20,1.0,0
+2026-10-10,evening,Surgical,7,6,3,3,36,5.4,1
+2026-10-10,evening,MedSurg A,9,9,4,4,82,1.6,0
+2026-10-10,evening,MedSurg B,9,9,4,4,82,0.1,0
+2026-10-10,evening,ER,11,11,6,6,,0.5,0
+2026-10-10,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-10,night,ICU,4,3,1,1,11,5.0,1
+2026-10-10,night,HDU/Stepdown,3,3,1,1,14,1.6,0
+2026-10-10,night,Isolation,2,2,1,1,5,1.1,0
+2026-10-10,night,Observation,2,2,1,1,10,1.3,0
+2026-10-10,night,Pediatrics,3,3,1,1,9,2.9,0
+2026-10-10,night,Cardiology/Telemetry,5,5,2,2,28,0.0,0
+2026-10-10,night,Orthopedics,4,4,2,2,21,3.2,0
+2026-10-10,night,Surgical,6,6,2,2,34,3.4,0
+2026-10-10,night,MedSurg A,8,8,3,3,82,0.0,0
+2026-10-10,night,MedSurg B,8,8,3,3,83,0.5,0
+2026-10-10,night,ER,10,10,5,5,,1.0,0
+2026-10-10,night,Casualty,3,3,2,2,,1.4,0
+2026-10-11,day,ICU,6,6,2,2,12,1.3,0
+2026-10-11,day,HDU/Stepdown,5,5,2,2,14,1.8,0
+2026-10-11,day,Isolation,3,3,1,1,7,1.6,0
+2026-10-11,day,Observation,4,3,2,2,14,6.5,1
+2026-10-11,day,Pediatrics,5,5,2,2,10,3.2,0
+2026-10-11,day,Cardiology/Telemetry,7,7,3,3,28,0.6,0
+2026-10-11,day,Orthopedics,6,6,3,3,21,2.3,0
+2026-10-11,day,Surgical,8,8,3,3,33,3.3,0
+2026-10-11,day,MedSurg A,10,10,4,4,82,1.1,0
+2026-10-11,day,MedSurg B,10,10,4,4,82,0.3,0
+2026-10-11,day,ER,12,12,6,6,,0.9,0
+2026-10-11,day,Casualty,5,5,3,3,,2.2,0
+2026-10-11,evening,ICU,5,5,2,1,12,1.8,1
+2026-10-11,evening,HDU/Stepdown,4,4,2,2,14,1.1,0
+2026-10-11,evening,Isolation,2,2,1,1,7,1.1,0
+2026-10-11,evening,Observation,3,3,2,2,13,2.2,0
+2026-10-11,evening,Pediatrics,4,4,2,2,7,0.0,0
+2026-10-11,evening,Cardiology/Telemetry,6,6,3,3,30,1.5,0
+2026-10-11,evening,Orthopedics,5,5,3,3,22,0.0,0
+2026-10-11,evening,Surgical,7,7,3,3,33,2.7,0
+2026-10-11,evening,MedSurg A,9,9,4,4,81,0.9,0
+2026-10-11,evening,MedSurg B,9,9,4,4,83,2.5,0
+2026-10-11,evening,ER,11,11,6,6,,0.0,0
+2026-10-11,evening,Casualty,4,4,3,3,,1.6,0
+2026-10-11,night,ICU,4,4,1,1,10,0.0,0
+2026-10-11,night,HDU/Stepdown,3,3,1,1,15,0.0,0
+2026-10-11,night,Isolation,2,2,1,1,8,1.6,0
+2026-10-11,night,Observation,2,2,1,1,11,0.0,0
+2026-10-11,night,Pediatrics,3,3,1,1,10,0.0,0
+2026-10-11,night,Cardiology/Telemetry,5,5,2,2,29,4.9,0
+2026-10-11,night,Orthopedics,4,4,2,2,21,1.5,0
+2026-10-11,night,Surgical,6,6,2,2,35,1.5,0
+2026-10-11,night,MedSurg A,8,8,3,3,82,0.5,0
+2026-10-11,night,MedSurg B,8,8,3,3,83,1.0,0
+2026-10-11,night,ER,10,10,5,5,,3.2,0
+2026-10-11,night,Casualty,3,3,2,2,,2.0,0
+2026-10-12,day,ICU,6,6,2,2,9,2.7,0
+2026-10-12,day,HDU/Stepdown,5,5,2,2,14,1.5,0
+2026-10-12,day,Isolation,3,3,1,1,7,1.4,0
+2026-10-12,day,Observation,4,4,2,2,14,3.8,0
+2026-10-12,day,Pediatrics,5,5,2,2,10,0.0,0
+2026-10-12,day,Cardiology/Telemetry,7,6,3,3,28,4.0,1
+2026-10-12,day,Orthopedics,6,6,3,3,22,2.1,0
+2026-10-12,day,Surgical,8,8,3,3,33,3.6,0
+2026-10-12,day,MedSurg A,10,10,4,4,83,2.6,0
+2026-10-12,day,MedSurg B,10,10,4,4,82,1.2,0
+2026-10-12,day,ER,12,12,6,6,,1.2,0
+2026-10-12,day,Casualty,5,5,3,3,,0.0,0
+2026-10-12,day,OPD Medicine,4,4,2,2,,1.1,0
+2026-10-12,day,OPD Surgery,2,2,1,1,,1.1,0
+2026-10-12,day,OPD Pediatrics,3,3,2,2,,0.4,0
+2026-10-12,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-12,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-12,evening,ICU,5,5,2,2,12,3.2,0
+2026-10-12,evening,HDU/Stepdown,4,4,2,2,14,0.0,0
+2026-10-12,evening,Isolation,2,2,1,1,6,3.0,0
+2026-10-12,evening,Observation,3,3,2,2,11,2.1,0
+2026-10-12,evening,Pediatrics,4,3,2,2,8,6.8,1
+2026-10-12,evening,Cardiology/Telemetry,6,5,3,3,29,4.0,1
+2026-10-12,evening,Orthopedics,5,5,3,3,21,2.5,0
+2026-10-12,evening,Surgical,7,7,3,3,34,2.4,0
+2026-10-12,evening,MedSurg A,9,9,4,4,82,3.0,0
+2026-10-12,evening,MedSurg B,9,9,4,4,82,2.0,0
+2026-10-12,evening,ER,11,11,6,6,,0.4,0
+2026-10-12,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-12,night,ICU,4,4,1,1,11,2.8,0
+2026-10-12,night,HDU/Stepdown,3,3,1,1,14,0.5,0
+2026-10-12,night,Isolation,2,2,1,1,7,0.1,0
+2026-10-12,night,Observation,2,2,1,1,15,1.0,0
+2026-10-12,night,Pediatrics,3,3,1,1,12,1.1,0
+2026-10-12,night,Cardiology/Telemetry,5,5,2,1,29,2.3,1
+2026-10-12,night,Orthopedics,4,4,2,2,22,2.4,0
+2026-10-12,night,Surgical,6,6,2,2,34,1.1,0
+2026-10-12,night,MedSurg A,8,8,3,3,82,1.5,0
+2026-10-12,night,MedSurg B,8,8,3,3,82,1.0,0
+2026-10-12,night,ER,10,9,5,5,,5.4,1
+2026-10-12,night,Casualty,3,3,2,2,,1.3,0
+2026-10-13,day,ICU,6,6,2,2,11,0.0,0
+2026-10-13,day,HDU/Stepdown,5,5,2,2,17,0.7,0
+2026-10-13,day,Isolation,3,3,1,1,7,3.6,0
+2026-10-13,day,Observation,4,4,2,2,13,0.7,0
+2026-10-13,day,Pediatrics,5,5,2,2,9,3.5,0
+2026-10-13,day,Cardiology/Telemetry,7,7,3,3,28,4.2,0
+2026-10-13,day,Orthopedics,6,6,3,3,22,0.3,0
+2026-10-13,day,Surgical,8,8,3,3,35,0.1,0
+2026-10-13,day,MedSurg A,10,10,4,4,81,2.0,0
+2026-10-13,day,MedSurg B,10,10,4,4,82,2.4,0
+2026-10-13,day,ER,12,12,6,5,,1.0,1
+2026-10-13,day,Casualty,5,5,3,3,,0.9,0
+2026-10-13,day,OPD Medicine,4,4,2,2,,1.8,0
+2026-10-13,day,OPD Surgery,2,2,1,1,,0.2,0
+2026-10-13,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-13,day,OPD Orthopedics,2,2,1,1,,0.4,0
+2026-10-13,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-13,evening,ICU,5,5,2,2,12,1.8,0
+2026-10-13,evening,HDU/Stepdown,4,4,2,2,15,0.0,0
+2026-10-13,evening,Isolation,2,2,1,1,6,1.6,0
+2026-10-13,evening,Observation,3,3,2,2,13,3.8,0
+2026-10-13,evening,Pediatrics,4,4,2,2,9,0.8,0
+2026-10-13,evening,Cardiology/Telemetry,6,6,3,3,27,1.9,0
+2026-10-13,evening,Orthopedics,5,5,3,3,23,0.5,0
+2026-10-13,evening,Surgical,7,7,3,3,34,3.0,0
+2026-10-13,evening,MedSurg A,9,9,4,4,80,1.5,0
+2026-10-13,evening,MedSurg B,9,8,4,4,80,4.2,1
+2026-10-13,evening,ER,11,11,6,6,,2.4,0
+2026-10-13,evening,Casualty,4,4,3,3,,0.7,0
+2026-10-13,night,ICU,4,4,1,1,12,2.6,0
+2026-10-13,night,HDU/Stepdown,3,3,1,1,15,0.8,0
+2026-10-13,night,Isolation,2,2,1,1,7,0.3,0
+2026-10-13,night,Observation,2,2,1,1,12,3.5,0
+2026-10-13,night,Pediatrics,3,3,1,1,8,3.0,0
+2026-10-13,night,Cardiology/Telemetry,5,5,2,2,30,1.1,0
+2026-10-13,night,Orthopedics,4,3,2,2,23,4.3,1
+2026-10-13,night,Surgical,6,5,2,2,35,8.0,1
+2026-10-13,night,MedSurg A,8,7,3,3,83,4.6,1
+2026-10-13,night,MedSurg B,8,8,3,3,79,0.2,0
+2026-10-13,night,ER,10,10,5,5,,0.0,0
+2026-10-13,night,Casualty,3,3,2,2,,3.0,0
+2026-10-14,day,ICU,6,5,2,2,11,5.7,1
+2026-10-14,day,HDU/Stepdown,5,5,2,2,15,0.0,0
+2026-10-14,day,Isolation,3,3,1,1,7,1.1,0
+2026-10-14,day,Observation,4,4,2,2,11,1.5,0
+2026-10-14,day,Pediatrics,5,5,2,2,9,0.4,0
+2026-10-14,day,Cardiology/Telemetry,7,7,3,3,29,1.2,0
+2026-10-14,day,Orthopedics,6,6,3,3,23,0.0,0
+2026-10-14,day,Surgical,8,8,3,3,36,2.2,0
+2026-10-14,day,MedSurg A,10,10,4,4,80,1.9,0
+2026-10-14,day,MedSurg B,10,10,4,4,82,0.9,0
+2026-10-14,day,ER,12,12,6,6,,1.2,0
+2026-10-14,day,Casualty,5,5,3,3,,0.0,0
+2026-10-14,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-10-14,day,OPD Surgery,2,2,1,1,,0.8,0
+2026-10-14,day,OPD Pediatrics,3,3,2,2,,1.1,0
+2026-10-14,day,OPD Orthopedics,2,2,1,1,,0.6,0
+2026-10-14,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-14,evening,ICU,5,5,2,2,11,0.0,0
+2026-10-14,evening,HDU/Stepdown,4,4,2,2,14,1.7,0
+2026-10-14,evening,Isolation,2,2,1,1,7,0.5,0
+2026-10-14,evening,Observation,3,3,2,2,12,2.3,0
+2026-10-14,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-10-14,evening,Cardiology/Telemetry,6,6,3,3,28,1.9,0
+2026-10-14,evening,Orthopedics,5,5,3,3,20,0.6,0
+2026-10-14,evening,Surgical,7,7,3,3,33,0.2,0
+2026-10-14,evening,MedSurg A,9,9,4,4,81,0.3,0
+2026-10-14,evening,MedSurg B,9,9,4,3,83,0.0,1
+2026-10-14,evening,ER,11,11,6,6,,1.8,0
+2026-10-14,evening,Casualty,4,4,3,3,,2.9,0
+2026-10-14,night,ICU,4,4,1,1,12,2.8,0
+2026-10-14,night,HDU/Stepdown,3,3,1,1,15,1.1,0
+2026-10-14,night,Isolation,2,2,1,1,7,0.7,1
+2026-10-14,night,Observation,2,2,1,1,12,0.0,0
+2026-10-14,night,Pediatrics,3,3,1,1,12,2.3,0
+2026-10-14,night,Cardiology/Telemetry,5,5,2,2,31,0.5,0
+2026-10-14,night,Orthopedics,4,4,2,2,19,0.0,0
+2026-10-14,night,Surgical,6,6,2,2,36,0.0,0
+2026-10-14,night,MedSurg A,8,8,3,3,80,0.0,0
+2026-10-14,night,MedSurg B,8,8,3,3,80,3.3,0
+2026-10-14,night,ER,10,10,5,4,,0.0,1
+2026-10-14,night,Casualty,3,3,2,2,,2.0,0
+2026-10-15,day,ICU,6,6,2,2,12,0.0,0
+2026-10-15,day,HDU/Stepdown,5,5,2,2,16,0.3,0
+2026-10-15,day,Isolation,3,3,1,1,6,0.4,0
+2026-10-15,day,Observation,4,4,2,2,11,0.6,0
+2026-10-15,day,Pediatrics,5,5,2,2,8,0.5,0
+2026-10-15,day,Cardiology/Telemetry,7,7,3,3,28,0.2,0
+2026-10-15,day,Orthopedics,6,6,3,3,24,1.4,0
+2026-10-15,day,Surgical,8,7,3,3,36,6.0,1
+2026-10-15,day,MedSurg A,10,10,4,3,80,0.0,1
+2026-10-15,day,MedSurg B,10,10,4,4,81,0.0,0
+2026-10-15,day,ER,12,12,6,6,,0.0,0
+2026-10-15,day,Casualty,5,5,3,3,,1.3,0
+2026-10-15,day,OPD Medicine,4,4,2,2,,1.2,0
+2026-10-15,day,OPD Surgery,2,2,1,1,,0.9,0
+2026-10-15,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-15,day,OPD Orthopedics,2,2,1,1,,0.6,0
+2026-10-15,day,OPD Cardiology,2,2,1,1,,0.8,0
+2026-10-15,evening,ICU,5,5,2,2,13,0.0,0
+2026-10-15,evening,HDU/Stepdown,4,4,2,2,13,1.2,0
+2026-10-15,evening,Isolation,2,2,1,1,5,0.0,0
+2026-10-15,evening,Observation,3,3,2,2,14,1.7,0
+2026-10-15,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-10-15,evening,Cardiology/Telemetry,6,6,3,3,30,0.0,0
+2026-10-15,evening,Orthopedics,5,5,3,3,22,0.0,0
+2026-10-15,evening,Surgical,7,7,3,3,35,1.2,0
+2026-10-15,evening,MedSurg A,9,9,4,4,81,0.8,0
+2026-10-15,evening,MedSurg B,9,9,4,4,82,1.1,0
+2026-10-15,evening,ER,11,10,6,6,,7.9,1
+2026-10-15,evening,Casualty,4,3,3,3,,4.0,1
+2026-10-15,night,ICU,4,4,1,1,10,0.1,0
+2026-10-15,night,HDU/Stepdown,3,3,1,1,17,2.3,0
+2026-10-15,night,Isolation,2,2,1,1,7,0.7,0
+2026-10-15,night,Observation,2,2,1,1,14,0.0,0
+2026-10-15,night,Pediatrics,3,3,1,1,9,2.1,0
+2026-10-15,night,Cardiology/Telemetry,5,5,2,2,29,4.0,0
+2026-10-15,night,Orthopedics,4,4,2,2,23,1.2,0
+2026-10-15,night,Surgical,6,6,2,1,34,1.8,1
+2026-10-15,night,MedSurg A,8,8,3,3,83,1.2,0
+2026-10-15,night,MedSurg B,8,8,3,3,81,0.0,0
+2026-10-15,night,ER,10,9,5,5,,5.8,1
+2026-10-15,night,Casualty,3,3,2,2,,0.2,0
+2026-10-16,day,ICU,6,6,2,2,10,2.0,0
+2026-10-16,day,HDU/Stepdown,5,5,2,2,17,0.6,0
+2026-10-16,day,Isolation,3,3,1,1,5,3.5,0
+2026-10-16,day,Observation,4,4,2,2,10,1.9,0
+2026-10-16,day,Pediatrics,5,5,2,2,12,1.4,0
+2026-10-16,day,Cardiology/Telemetry,7,7,3,3,28,0.0,0
+2026-10-16,day,Orthopedics,6,6,3,3,21,0.1,0
+2026-10-16,day,Surgical,8,8,3,3,35,1.1,0
+2026-10-16,day,MedSurg A,10,10,4,4,82,2.4,0
+2026-10-16,day,MedSurg B,10,10,4,4,82,0.6,0
+2026-10-16,day,ER,12,11,6,6,,4.0,1
+2026-10-16,day,Casualty,5,5,3,3,,3.3,0
+2026-10-16,day,OPD Medicine,4,4,2,2,,0.3,0
+2026-10-16,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-16,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-16,day,OPD Orthopedics,2,2,1,1,,0.6,0
+2026-10-16,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-16,evening,ICU,5,5,2,2,12,1.7,0
+2026-10-16,evening,HDU/Stepdown,4,4,2,2,14,0.5,0
+2026-10-16,evening,Isolation,2,2,1,1,8,1.6,0
+2026-10-16,evening,Observation,3,3,2,2,12,1.4,0
+2026-10-16,evening,Pediatrics,4,4,2,2,9,0.0,0
+2026-10-16,evening,Cardiology/Telemetry,6,6,3,3,28,1.0,0
+2026-10-16,evening,Orthopedics,5,5,3,3,21,3.8,0
+2026-10-16,evening,Surgical,7,7,3,3,34,0.9,0
+2026-10-16,evening,MedSurg A,9,9,4,4,81,2.1,0
+2026-10-16,evening,MedSurg B,9,9,4,4,83,0.5,0
+2026-10-16,evening,ER,11,11,6,6,,0.0,0
+2026-10-16,evening,Casualty,4,4,3,3,,3.2,0
+2026-10-16,night,ICU,4,4,1,1,11,2.0,0
+2026-10-16,night,HDU/Stepdown,3,3,1,1,10,2.7,0
+2026-10-16,night,Isolation,2,2,1,1,6,1.9,0
+2026-10-16,night,Observation,2,2,1,1,14,2.2,0
+2026-10-16,night,Pediatrics,3,3,1,1,7,2.7,0
+2026-10-16,night,Cardiology/Telemetry,5,5,2,2,28,2.6,0
+2026-10-16,night,Orthopedics,4,4,2,2,22,2.2,0
+2026-10-16,night,Surgical,6,6,2,2,35,0.0,0
+2026-10-16,night,MedSurg A,8,7,3,3,82,4.0,1
+2026-10-16,night,MedSurg B,8,8,3,3,85,1.2,0
+2026-10-16,night,ER,10,10,5,5,,2.4,0
+2026-10-16,night,Casualty,3,3,2,2,,1.7,0
+2026-10-17,day,ICU,6,6,2,2,12,1.4,0
+2026-10-17,day,HDU/Stepdown,5,5,2,2,15,2.0,0
+2026-10-17,day,Isolation,3,2,1,1,6,6.6,1
+2026-10-17,day,Observation,4,4,2,2,10,4.8,0
+2026-10-17,day,Pediatrics,5,5,2,2,8,0.0,0
+2026-10-17,day,Cardiology/Telemetry,7,7,3,3,29,1.8,0
+2026-10-17,day,Orthopedics,6,6,3,3,23,0.0,0
+2026-10-17,day,Surgical,8,8,3,3,34,1.2,0
+2026-10-17,day,MedSurg A,10,10,4,4,79,1.9,0
+2026-10-17,day,MedSurg B,10,10,4,4,81,1.7,0
+2026-10-17,day,ER,12,12,6,6,,0.2,0
+2026-10-17,day,Casualty,5,5,3,3,,0.0,0
+2026-10-17,evening,ICU,5,5,2,2,10,2.7,0
+2026-10-17,evening,HDU/Stepdown,4,4,2,2,15,1.8,0
+2026-10-17,evening,Isolation,2,2,1,1,6,0.7,1
+2026-10-17,evening,Observation,3,3,2,2,14,3.5,0
+2026-10-17,evening,Pediatrics,4,4,2,2,9,1.4,0
+2026-10-17,evening,Cardiology/Telemetry,6,6,3,3,30,2.4,0
+2026-10-17,evening,Orthopedics,5,5,3,3,22,1.3,0
+2026-10-17,evening,Surgical,7,7,3,3,35,1.9,0
+2026-10-17,evening,MedSurg A,9,9,4,4,83,1.8,0
+2026-10-17,evening,MedSurg B,9,9,4,4,81,0.0,0
+2026-10-17,evening,ER,11,11,6,6,,2.5,0
+2026-10-17,evening,Casualty,4,4,3,3,,0.5,0
+2026-10-17,night,ICU,4,4,1,1,11,2.8,0
+2026-10-17,night,HDU/Stepdown,3,3,1,1,15,0.0,0
+2026-10-17,night,Isolation,2,2,1,1,7,2.9,0
+2026-10-17,night,Observation,2,2,1,1,11,0.1,0
+2026-10-17,night,Pediatrics,3,3,1,1,8,0.0,0
+2026-10-17,night,Cardiology/Telemetry,5,5,2,2,31,2.7,0
+2026-10-17,night,Orthopedics,4,4,2,2,21,0.7,0
+2026-10-17,night,Surgical,6,6,2,2,33,3.5,0
+2026-10-17,night,MedSurg A,8,8,3,3,84,0.0,0
+2026-10-17,night,MedSurg B,8,7,3,3,79,4.1,1
+2026-10-17,night,ER,10,10,5,5,,0.0,0
+2026-10-17,night,Casualty,3,3,2,2,,0.0,0
+2026-10-18,day,ICU,6,6,2,2,12,1.7,0
+2026-10-18,day,HDU/Stepdown,5,5,2,2,15,3.9,0
+2026-10-18,day,Isolation,3,3,1,1,3,1.6,0
+2026-10-18,day,Observation,4,3,2,2,11,5.4,1
+2026-10-18,day,Pediatrics,5,5,2,2,10,1.0,0
+2026-10-18,day,Cardiology/Telemetry,7,7,3,3,30,2.5,0
+2026-10-18,day,Orthopedics,6,6,3,3,21,0.0,0
+2026-10-18,day,Surgical,8,8,3,3,35,1.8,0
+2026-10-18,day,MedSurg A,10,9,4,4,84,5.6,1
+2026-10-18,day,MedSurg B,10,10,4,4,82,0.1,0
+2026-10-18,day,ER,12,12,6,6,,0.0,0
+2026-10-18,day,Casualty,5,5,3,3,,0.3,0
+2026-10-18,evening,ICU,5,5,2,2,12,0.0,0
+2026-10-18,evening,HDU/Stepdown,4,4,2,2,14,2.8,0
+2026-10-18,evening,Isolation,2,2,1,1,8,1.3,0
+2026-10-18,evening,Observation,3,3,2,2,15,1.2,0
+2026-10-18,evening,Pediatrics,4,4,2,2,9,2.4,0
+2026-10-18,evening,Cardiology/Telemetry,6,6,3,3,31,0.0,0
+2026-10-18,evening,Orthopedics,5,5,3,3,24,5.0,0
+2026-10-18,evening,Surgical,7,7,3,3,36,2.3,0
+2026-10-18,evening,MedSurg A,9,9,4,4,84,0.4,0
+2026-10-18,evening,MedSurg B,9,9,4,4,83,0.0,0
+2026-10-18,evening,ER,11,11,6,6,,1.3,0
+2026-10-18,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-18,night,ICU,4,4,1,1,12,1.3,0
+2026-10-18,night,HDU/Stepdown,3,3,1,1,16,0.4,0
+2026-10-18,night,Isolation,2,2,1,1,7,0.4,0
+2026-10-18,night,Observation,2,2,1,1,13,0.9,0
+2026-10-18,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-10-18,night,Cardiology/Telemetry,5,5,2,2,28,0.0,0
+2026-10-18,night,Orthopedics,4,4,2,2,21,1.0,0
+2026-10-18,night,Surgical,6,6,2,2,33,0.5,0
+2026-10-18,night,MedSurg A,8,8,3,3,81,1.6,0
+2026-10-18,night,MedSurg B,8,8,3,3,81,1.9,0
+2026-10-18,night,ER,10,10,5,5,,0.8,0
+2026-10-18,night,Casualty,3,3,2,2,,0.5,0
+2026-10-19,day,ICU,6,6,2,2,12,2.2,0
+2026-10-19,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-10-19,day,Isolation,3,3,1,1,8,0.0,0
+2026-10-19,day,Observation,4,4,2,2,12,2.0,0
+2026-10-19,day,Pediatrics,5,5,2,2,9,2.1,0
+2026-10-19,day,Cardiology/Telemetry,7,6,3,3,27,5.6,1
+2026-10-19,day,Orthopedics,6,6,3,3,25,0.7,0
+2026-10-19,day,Surgical,8,8,3,3,34,1.2,0
+2026-10-19,day,MedSurg A,10,9,4,4,82,6.6,1
+2026-10-19,day,MedSurg B,10,10,4,4,81,0.4,0
+2026-10-19,day,ER,12,12,6,6,,2.8,0
+2026-10-19,day,Casualty,5,5,3,3,,0.0,0
+2026-10-19,day,OPD Medicine,4,4,2,2,,1.3,0
+2026-10-19,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-19,day,OPD Pediatrics,3,3,2,2,,1.4,0
+2026-10-19,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-19,day,OPD Cardiology,2,2,1,1,,1.1,0
+2026-10-19,evening,ICU,5,5,2,2,11,1.0,0
+2026-10-19,evening,HDU/Stepdown,4,4,2,2,14,3.8,0
+2026-10-19,evening,Isolation,2,2,1,1,6,0.9,0
+2026-10-19,evening,Observation,3,3,2,2,12,1.6,0
+2026-10-19,evening,Pediatrics,4,4,2,2,7,1.3,0
+2026-10-19,evening,Cardiology/Telemetry,6,6,3,3,28,0.0,0
+2026-10-19,evening,Orthopedics,5,5,3,3,20,5.5,0
+2026-10-19,evening,Surgical,7,7,3,3,35,1.0,0
+2026-10-19,evening,MedSurg A,9,9,4,3,83,1.5,1
+2026-10-19,evening,MedSurg B,9,9,4,4,83,0.7,0
+2026-10-19,evening,ER,11,11,6,6,,2.6,0
+2026-10-19,evening,Casualty,4,4,3,3,,0.8,0
+2026-10-19,night,ICU,4,4,1,1,12,0.0,0
+2026-10-19,night,HDU/Stepdown,3,3,1,1,14,0.3,0
+2026-10-19,night,Isolation,2,2,1,1,5,2.4,0
+2026-10-19,night,Observation,2,2,1,1,13,3.9,0
+2026-10-19,night,Pediatrics,3,3,1,1,11,1.5,0
+2026-10-19,night,Cardiology/Telemetry,5,5,2,2,29,0.9,0
+2026-10-19,night,Orthopedics,4,4,2,2,23,0.7,0
+2026-10-19,night,Surgical,6,6,2,2,36,0.3,0
+2026-10-19,night,MedSurg A,8,8,3,3,81,0.7,0
+2026-10-19,night,MedSurg B,8,8,3,3,79,0.7,0
+2026-10-19,night,ER,10,10,5,5,,1.8,0
+2026-10-19,night,Casualty,3,3,2,2,,3.3,0
+2026-10-20,day,ICU,6,6,2,2,10,0.0,0
+2026-10-20,day,HDU/Stepdown,5,5,2,2,15,0.0,0
+2026-10-20,day,Isolation,3,3,1,1,6,0.0,0
+2026-10-20,day,Observation,4,4,2,2,13,1.4,0
+2026-10-20,day,Pediatrics,5,5,2,2,12,1.0,0
+2026-10-20,day,Cardiology/Telemetry,7,7,3,3,30,0.8,0
+2026-10-20,day,Orthopedics,6,6,3,3,22,0.7,0
+2026-10-20,day,Surgical,8,8,3,3,36,1.4,0
+2026-10-20,day,MedSurg A,10,10,4,4,82,0.1,0
+2026-10-20,day,MedSurg B,10,10,4,4,80,3.0,0
+2026-10-20,day,ER,12,11,6,6,,6.2,1
+2026-10-20,day,Casualty,5,5,3,3,,2.8,0
+2026-10-20,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-10-20,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-20,day,OPD Pediatrics,3,3,2,2,,0.4,0
+2026-10-20,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-20,day,OPD Cardiology,2,2,1,1,,0.9,0
+2026-10-20,evening,ICU,5,5,2,2,10,1.7,0
+2026-10-20,evening,HDU/Stepdown,4,4,2,2,13,2.5,0
+2026-10-20,evening,Isolation,2,2,1,1,7,2.7,0
+2026-10-20,evening,Observation,3,3,2,2,12,1.5,0
+2026-10-20,evening,Pediatrics,4,4,2,2,10,0.0,0
+2026-10-20,evening,Cardiology/Telemetry,6,6,3,3,29,2.8,0
+2026-10-20,evening,Orthopedics,5,5,3,3,21,0.8,0
+2026-10-20,evening,Surgical,7,7,3,3,32,2.0,0
+2026-10-20,evening,MedSurg A,9,9,4,4,80,1.8,0
+2026-10-20,evening,MedSurg B,9,9,4,4,81,1.3,0
+2026-10-20,evening,ER,11,11,6,6,,2.1,0
+2026-10-20,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-20,night,ICU,4,4,1,1,9,2.6,0
+2026-10-20,night,HDU/Stepdown,3,2,1,1,13,4.8,1
+2026-10-20,night,Isolation,2,2,1,1,8,1.2,0
+2026-10-20,night,Observation,2,2,1,1,16,0.0,0
+2026-10-20,night,Pediatrics,3,3,1,1,8,0.8,0
+2026-10-20,night,Cardiology/Telemetry,5,5,2,2,30,2.7,0
+2026-10-20,night,Orthopedics,4,3,2,2,22,4.0,1
+2026-10-20,night,Surgical,6,6,2,2,34,0.0,0
+2026-10-20,night,MedSurg A,8,8,3,2,83,3.6,1
+2026-10-20,night,MedSurg B,8,8,3,3,83,4.7,0
+2026-10-20,night,ER,10,10,5,5,,1.1,0
+2026-10-20,night,Casualty,3,3,2,1,,3.0,1
+2026-10-21,day,ICU,6,6,2,2,10,0.6,0
+2026-10-21,day,HDU/Stepdown,5,5,2,2,12,2.0,0
+2026-10-21,day,Isolation,3,3,1,1,8,1.5,0
+2026-10-21,day,Observation,4,4,2,2,12,1.6,0
+2026-10-21,day,Pediatrics,5,5,2,2,10,0.2,0
+2026-10-21,day,Cardiology/Telemetry,7,7,3,3,29,1.7,0
+2026-10-21,day,Orthopedics,6,6,3,3,22,2.8,0
+2026-10-21,day,Surgical,8,8,3,3,34,1.2,0
+2026-10-21,day,MedSurg A,10,10,4,4,82,0.3,0
+2026-10-21,day,MedSurg B,10,10,4,4,81,4.1,0
+2026-10-21,day,ER,12,12,6,6,,2.7,0
+2026-10-21,day,Casualty,5,5,3,3,,1.6,0
+2026-10-21,day,OPD Medicine,4,4,2,2,,0.7,0
+2026-10-21,day,OPD Surgery,2,2,1,1,,0.4,0
+2026-10-21,day,OPD Pediatrics,3,3,2,2,,0.2,0
+2026-10-21,day,OPD Orthopedics,2,2,1,1,,0.9,0
+2026-10-21,day,OPD Cardiology,2,2,1,1,,1.5,0
+2026-10-21,evening,ICU,5,5,2,2,11,2.7,0
+2026-10-21,evening,HDU/Stepdown,4,4,2,2,15,0.9,0
+2026-10-21,evening,Isolation,2,2,1,1,7,1.9,0
+2026-10-21,evening,Observation,3,3,2,2,11,1.2,0
+2026-10-21,evening,Pediatrics,4,4,2,2,9,1.1,0
+2026-10-21,evening,Cardiology/Telemetry,6,6,3,3,28,1.6,0
+2026-10-21,evening,Orthopedics,5,5,3,3,22,1.8,0
+2026-10-21,evening,Surgical,7,7,3,3,34,0.4,0
+2026-10-21,evening,MedSurg A,9,9,4,4,81,3.8,0
+2026-10-21,evening,MedSurg B,9,9,4,4,83,0.5,0
+2026-10-21,evening,ER,11,11,6,6,,0.2,0
+2026-10-21,evening,Casualty,4,4,3,3,,0.6,0
+2026-10-21,night,ICU,4,3,1,1,13,4.0,1
+2026-10-21,night,HDU/Stepdown,3,3,1,1,13,2.6,0
+2026-10-21,night,Isolation,2,2,1,1,7,2.0,0
+2026-10-21,night,Observation,2,2,1,1,14,1.1,0
+2026-10-21,night,Pediatrics,3,3,1,1,10,1.1,0
+2026-10-21,night,Cardiology/Telemetry,5,4,2,2,29,4.0,1
+2026-10-21,night,Orthopedics,4,4,2,2,20,1.6,0
+2026-10-21,night,Surgical,6,6,2,2,37,1.3,0
+2026-10-21,night,MedSurg A,8,8,3,3,83,3.1,0
+2026-10-21,night,MedSurg B,8,8,3,3,81,1.8,0
+2026-10-21,night,ER,10,10,5,5,,1.2,0
+2026-10-21,night,Casualty,3,3,2,2,,3.1,0
+2026-10-22,day,ICU,6,6,2,2,10,0.0,0
+2026-10-22,day,HDU/Stepdown,5,5,2,2,13,3.1,0
+2026-10-22,day,Isolation,3,3,1,1,7,3.2,0
+2026-10-22,day,Observation,4,4,2,2,13,0.0,0
+2026-10-22,day,Pediatrics,5,5,2,2,10,0.7,0
+2026-10-22,day,Cardiology/Telemetry,7,7,3,3,29,0.5,0
+2026-10-22,day,Orthopedics,6,6,3,3,19,0.0,0
+2026-10-22,day,Surgical,8,8,3,3,34,1.0,0
+2026-10-22,day,MedSurg A,10,10,4,4,84,0.8,0
+2026-10-22,day,MedSurg B,10,10,4,4,81,2.0,0
+2026-10-22,day,ER,12,12,6,6,,0.0,0
+2026-10-22,day,Casualty,5,5,3,3,,0.0,0
+2026-10-22,day,OPD Medicine,4,4,2,2,,1.9,0
+2026-10-22,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-22,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-22,day,OPD Orthopedics,2,2,1,1,,1.9,0
+2026-10-22,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-22,evening,ICU,5,5,2,2,13,0.0,0
+2026-10-22,evening,HDU/Stepdown,4,4,2,2,17,1.4,0
+2026-10-22,evening,Isolation,2,2,1,1,9,0.0,0
+2026-10-22,evening,Observation,3,3,2,1,14,0.0,1
+2026-10-22,evening,Pediatrics,4,3,2,2,9,7.6,1
+2026-10-22,evening,Cardiology/Telemetry,6,6,3,3,29,3.0,0
+2026-10-22,evening,Orthopedics,5,5,3,3,23,3.5,0
+2026-10-22,evening,Surgical,7,7,3,2,35,0.5,1
+2026-10-22,evening,MedSurg A,9,9,4,4,82,3.2,0
+2026-10-22,evening,MedSurg B,9,9,4,4,82,0.0,0
+2026-10-22,evening,ER,11,11,6,6,,1.3,0
+2026-10-22,evening,Casualty,4,4,3,3,,2.2,0
+2026-10-22,night,ICU,4,4,1,1,10,2.6,0
+2026-10-22,night,HDU/Stepdown,3,3,1,1,14,0.6,0
+2026-10-22,night,Isolation,2,2,1,1,7,0.5,0
+2026-10-22,night,Observation,2,1,1,1,12,5.8,1
+2026-10-22,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-10-22,night,Cardiology/Telemetry,5,5,2,2,29,0.0,0
+2026-10-22,night,Orthopedics,4,4,2,2,23,1.8,0
+2026-10-22,night,Surgical,6,6,2,2,33,2.2,0
+2026-10-22,night,MedSurg A,8,8,3,3,82,0.9,0
+2026-10-22,night,MedSurg B,8,8,3,3,82,0.0,0
+2026-10-22,night,ER,10,10,5,5,,0.9,0
+2026-10-22,night,Casualty,3,3,2,2,,0.7,0
+2026-10-23,day,ICU,6,6,2,2,12,0.3,0
+2026-10-23,day,HDU/Stepdown,5,5,2,2,14,1.0,0
+2026-10-23,day,Isolation,3,2,1,1,6,5.6,1
+2026-10-23,day,Observation,4,4,2,2,12,1.8,0
+2026-10-23,day,Pediatrics,5,5,2,2,11,0.1,0
+2026-10-23,day,Cardiology/Telemetry,7,7,3,3,28,2.2,0
+2026-10-23,day,Orthopedics,6,6,3,3,22,0.1,0
+2026-10-23,day,Surgical,8,8,3,3,33,3.2,0
+2026-10-23,day,MedSurg A,10,9,4,4,80,4.0,1
+2026-10-23,day,MedSurg B,10,9,4,4,82,7.6,1
+2026-10-23,day,ER,12,12,6,6,,1.5,0
+2026-10-23,day,Casualty,5,5,3,3,,0.0,0
+2026-10-23,day,OPD Medicine,4,4,2,2,,1.0,0
+2026-10-23,day,OPD Surgery,2,2,1,1,,0.7,0
+2026-10-23,day,OPD Pediatrics,3,3,2,2,,0.9,0
+2026-10-23,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-23,day,OPD Cardiology,2,2,1,1,,0.8,0
+2026-10-23,evening,ICU,5,5,2,2,12,0.5,0
+2026-10-23,evening,HDU/Stepdown,4,4,2,2,15,0.0,0
+2026-10-23,evening,Isolation,2,2,1,1,6,0.3,0
+2026-10-23,evening,Observation,3,3,2,2,10,1.1,0
+2026-10-23,evening,Pediatrics,4,4,2,2,11,0.7,0
+2026-10-23,evening,Cardiology/Telemetry,6,6,3,3,30,0.0,0
+2026-10-23,evening,Orthopedics,5,5,3,3,21,3.1,0
+2026-10-23,evening,Surgical,7,6,3,3,32,5.0,1
+2026-10-23,evening,MedSurg A,9,9,4,4,85,0.0,0
+2026-10-23,evening,MedSurg B,9,8,4,4,81,7.3,1
+2026-10-23,evening,ER,11,11,6,6,,1.6,0
+2026-10-23,evening,Casualty,4,4,3,3,,3.3,0
+2026-10-23,night,ICU,4,4,1,1,13,0.0,0
+2026-10-23,night,HDU/Stepdown,3,3,1,1,15,0.0,0
+2026-10-23,night,Isolation,2,2,1,1,8,2.2,0
+2026-10-23,night,Observation,2,2,1,1,14,0.0,0
+2026-10-23,night,Pediatrics,3,3,1,1,10,0.6,0
+2026-10-23,night,Cardiology/Telemetry,5,5,2,2,28,1.4,0
+2026-10-23,night,Orthopedics,4,4,2,2,21,2.4,0
+2026-10-23,night,Surgical,6,6,2,2,34,0.7,0
+2026-10-23,night,MedSurg A,8,8,3,3,81,1.1,0
+2026-10-23,night,MedSurg B,8,8,3,3,81,2.1,0
+2026-10-23,night,ER,10,10,5,5,,0.4,0
+2026-10-23,night,Casualty,3,3,2,2,,0.0,0
+2026-10-24,day,ICU,6,6,2,2,12,0.0,0
+2026-10-24,day,HDU/Stepdown,5,5,2,2,14,1.9,0
+2026-10-24,day,Isolation,3,2,1,1,6,5.2,1
+2026-10-24,day,Observation,4,4,2,2,14,0.1,0
+2026-10-24,day,Pediatrics,5,5,2,2,12,0.0,0
+2026-10-24,day,Cardiology/Telemetry,7,7,3,3,31,0.0,0
+2026-10-24,day,Orthopedics,6,6,3,3,22,3.4,0
+2026-10-24,day,Surgical,8,8,3,3,36,0.0,0
+2026-10-24,day,MedSurg A,10,10,4,3,80,1.2,1
+2026-10-24,day,MedSurg B,10,10,4,4,80,0.0,0
+2026-10-24,day,ER,12,11,6,6,,5.3,1
+2026-10-24,day,Casualty,5,5,3,3,,1.8,0
+2026-10-24,evening,ICU,5,5,2,2,10,1.9,0
+2026-10-24,evening,HDU/Stepdown,4,4,2,2,14,0.7,0
+2026-10-24,evening,Isolation,2,2,1,1,8,0.6,0
+2026-10-24,evening,Observation,3,3,2,2,13,1.2,0
+2026-10-24,evening,Pediatrics,4,4,2,2,10,1.9,0
+2026-10-24,evening,Cardiology/Telemetry,6,6,3,3,27,1.2,0
+2026-10-24,evening,Orthopedics,5,5,3,3,21,2.4,0
+2026-10-24,evening,Surgical,7,7,3,3,34,1.2,0
+2026-10-24,evening,MedSurg A,9,9,4,4,82,1.7,0
+2026-10-24,evening,MedSurg B,9,9,4,4,82,0.0,0
+2026-10-24,evening,ER,11,11,6,6,,0.0,0
+2026-10-24,evening,Casualty,4,4,3,3,,0.4,0
+2026-10-24,night,ICU,4,4,1,1,11,2.1,0
+2026-10-24,night,HDU/Stepdown,3,3,1,1,13,1.0,0
+2026-10-24,night,Isolation,2,2,1,1,6,0.6,0
+2026-10-24,night,Observation,2,2,1,1,10,1.3,0
+2026-10-24,night,Pediatrics,3,3,1,1,11,0.0,0
+2026-10-24,night,Cardiology/Telemetry,5,5,2,1,31,0.8,1
+2026-10-24,night,Orthopedics,4,4,2,2,21,3.8,0
+2026-10-24,night,Surgical,6,6,2,2,35,0.9,0
+2026-10-24,night,MedSurg A,8,8,3,3,82,3.9,0
+2026-10-24,night,MedSurg B,8,8,3,3,83,0.0,0
+2026-10-24,night,ER,10,9,5,5,,6.6,1
+2026-10-24,night,Casualty,3,3,2,2,,0.7,0
+2026-10-25,day,ICU,6,6,2,2,13,0.2,0
+2026-10-25,day,HDU/Stepdown,5,5,2,2,13,0.9,0
+2026-10-25,day,Isolation,3,3,1,1,7,0.0,0
+2026-10-25,day,Observation,4,4,2,2,14,0.0,0
+2026-10-25,day,Pediatrics,5,5,2,2,9,0.0,0
+2026-10-25,day,Cardiology/Telemetry,7,7,3,3,29,1.1,0
+2026-10-25,day,Orthopedics,6,6,3,3,23,1.3,0
+2026-10-25,day,Surgical,8,8,3,3,35,1.2,0
+2026-10-25,day,MedSurg A,10,10,4,4,82,0.0,0
+2026-10-25,day,MedSurg B,10,10,4,4,82,2.1,0
+2026-10-25,day,ER,12,12,6,6,,3.0,0
+2026-10-25,day,Casualty,5,5,3,3,,1.0,0
+2026-10-25,evening,ICU,5,5,2,2,11,0.0,0
+2026-10-25,evening,HDU/Stepdown,4,4,2,2,14,2.1,0
+2026-10-25,evening,Isolation,2,2,1,1,5,1.6,0
+2026-10-25,evening,Observation,3,3,2,2,13,3.3,0
+2026-10-25,evening,Pediatrics,4,4,2,2,10,1.3,0
+2026-10-25,evening,Cardiology/Telemetry,6,6,3,3,29,3.3,0
+2026-10-25,evening,Orthopedics,5,4,3,3,22,5.5,1
+2026-10-25,evening,Surgical,7,7,3,3,33,0.4,0
+2026-10-25,evening,MedSurg A,9,9,4,4,81,0.0,0
+2026-10-25,evening,MedSurg B,9,9,4,4,82,0.0,0
+2026-10-25,evening,ER,11,11,6,6,,3.3,0
+2026-10-25,evening,Casualty,4,3,3,3,,6.5,1
+2026-10-25,night,ICU,4,4,1,1,13,2.0,0
+2026-10-25,night,HDU/Stepdown,3,2,1,1,15,4.9,1
+2026-10-25,night,Isolation,2,2,1,1,5,2.6,0
+2026-10-25,night,Observation,2,2,1,1,12,1.9,0
+2026-10-25,night,Pediatrics,3,3,1,1,12,0.9,0
+2026-10-25,night,Cardiology/Telemetry,5,5,2,2,28,0.6,0
+2026-10-25,night,Orthopedics,4,4,2,2,21,3.6,0
+2026-10-25,night,Surgical,6,6,2,2,33,0.7,0
+2026-10-25,night,MedSurg A,8,8,3,3,81,2.0,0
+2026-10-25,night,MedSurg B,8,8,3,3,81,0.7,0
+2026-10-25,night,ER,10,10,5,5,,0.5,0
+2026-10-25,night,Casualty,3,3,2,2,,0.4,0
+2026-10-26,day,ICU,6,6,2,2,10,1.9,0
+2026-10-26,day,HDU/Stepdown,5,5,2,2,14,2.4,0
+2026-10-26,day,Isolation,3,3,1,1,8,0.8,0
+2026-10-26,day,Observation,4,4,2,2,13,2.5,0
+2026-10-26,day,Pediatrics,5,5,2,2,11,1.1,0
+2026-10-26,day,Cardiology/Telemetry,7,7,3,3,29,1.6,0
+2026-10-26,day,Orthopedics,6,6,3,3,24,0.1,0
+2026-10-26,day,Surgical,8,8,3,3,35,2.7,0
+2026-10-26,day,MedSurg A,10,10,4,4,84,1.5,0
+2026-10-26,day,MedSurg B,10,10,4,4,83,0.4,0
+2026-10-26,day,ER,12,12,6,6,,0.5,0
+2026-10-26,day,Casualty,5,5,3,3,,1.5,0
+2026-10-26,day,OPD Medicine,4,4,2,2,,1.4,0
+2026-10-26,day,OPD Surgery,2,2,1,1,,0.3,0
+2026-10-26,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-26,day,OPD Orthopedics,2,2,1,1,,1.4,0
+2026-10-26,day,OPD Cardiology,2,2,1,1,,1.6,0
+2026-10-26,evening,ICU,5,5,2,2,11,3.4,0
+2026-10-26,evening,HDU/Stepdown,4,4,2,2,15,0.0,0
+2026-10-26,evening,Isolation,2,2,1,1,6,1.8,0
+2026-10-26,evening,Observation,3,3,2,2,13,2.4,0
+2026-10-26,evening,Pediatrics,4,4,2,2,8,1.9,0
+2026-10-26,evening,Cardiology/Telemetry,6,6,3,3,29,2.1,0
+2026-10-26,evening,Orthopedics,5,5,3,3,23,0.0,0
+2026-10-26,evening,Surgical,7,7,3,3,34,0.0,0
+2026-10-26,evening,MedSurg A,9,9,4,4,82,0.0,0
+2026-10-26,evening,MedSurg B,9,9,4,4,80,5.0,0
+2026-10-26,evening,ER,11,11,6,6,,1.0,0
+2026-10-26,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-26,night,ICU,4,4,1,1,11,1.0,0
+2026-10-26,night,HDU/Stepdown,3,3,1,1,14,1.6,0
+2026-10-26,night,Isolation,2,2,1,1,5,0.6,0
+2026-10-26,night,Observation,2,2,1,1,13,1.4,0
+2026-10-26,night,Pediatrics,3,3,1,1,9,2.6,0
+2026-10-26,night,Cardiology/Telemetry,5,5,2,2,30,0.8,0
+2026-10-26,night,Orthopedics,4,4,2,2,23,0.4,0
+2026-10-26,night,Surgical,6,6,2,2,33,1.3,0
+2026-10-26,night,MedSurg A,8,8,3,3,81,3.9,0
+2026-10-26,night,MedSurg B,8,8,3,3,83,0.0,0
+2026-10-26,night,ER,10,10,5,5,,0.0,0
+2026-10-26,night,Casualty,3,3,2,2,,0.0,0
+2026-10-27,day,ICU,6,6,2,2,13,1.2,0
+2026-10-27,day,HDU/Stepdown,5,4,2,2,16,5.7,1
+2026-10-27,day,Isolation,3,3,1,1,7,0.3,0
+2026-10-27,day,Observation,4,4,2,2,12,2.5,0
+2026-10-27,day,Pediatrics,5,5,2,2,10,0.0,0
+2026-10-27,day,Cardiology/Telemetry,7,7,3,3,30,0.0,0
+2026-10-27,day,Orthopedics,6,6,3,3,21,0.9,0
+2026-10-27,day,Surgical,8,7,3,3,35,4.8,1
+2026-10-27,day,MedSurg A,10,10,4,4,83,2.1,0
+2026-10-27,day,MedSurg B,10,10,4,4,83,0.4,0
+2026-10-27,day,ER,12,12,6,6,,0.7,0
+2026-10-27,day,Casualty,5,5,3,3,,0.0,0
+2026-10-27,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-10-27,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-27,day,OPD Pediatrics,3,3,2,2,,0.1,0
+2026-10-27,day,OPD Orthopedics,2,2,1,1,,1.1,0
+2026-10-27,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-10-27,evening,ICU,5,5,2,2,12,0.4,0
+2026-10-27,evening,HDU/Stepdown,4,3,2,2,13,6.2,1
+2026-10-27,evening,Isolation,2,2,1,1,5,0.2,0
+2026-10-27,evening,Observation,3,3,2,2,11,0.6,0
+2026-10-27,evening,Pediatrics,4,4,2,2,10,1.3,0
+2026-10-27,evening,Cardiology/Telemetry,6,6,3,3,30,0.0,0
+2026-10-27,evening,Orthopedics,5,5,3,3,25,0.6,0
+2026-10-27,evening,Surgical,7,7,3,3,35,0.8,0
+2026-10-27,evening,MedSurg A,9,9,4,4,83,1.7,0
+2026-10-27,evening,MedSurg B,9,9,4,4,83,0.0,0
+2026-10-27,evening,ER,11,11,6,6,,1.0,0
+2026-10-27,evening,Casualty,4,4,3,3,,1.1,0
+2026-10-27,night,ICU,4,4,1,1,10,1.4,0
+2026-10-27,night,HDU/Stepdown,3,3,1,1,14,1.3,0
+2026-10-27,night,Isolation,2,2,1,1,8,0.9,0
+2026-10-27,night,Observation,2,2,1,1,12,0.0,0
+2026-10-27,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-10-27,night,Cardiology/Telemetry,5,5,2,2,29,0.0,0
+2026-10-27,night,Orthopedics,4,4,2,2,24,0.2,0
+2026-10-27,night,Surgical,6,6,2,2,34,0.3,0
+2026-10-27,night,MedSurg A,8,8,3,3,82,0.1,0
+2026-10-27,night,MedSurg B,8,7,3,3,81,4.0,1
+2026-10-27,night,ER,10,10,5,5,,0.0,0
+2026-10-27,night,Casualty,3,2,2,2,,6.3,1
+2026-10-28,day,ICU,6,6,2,2,13,1.9,0
+2026-10-28,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-10-28,day,Isolation,3,3,1,1,7,0.0,0
+2026-10-28,day,Observation,4,4,2,2,12,2.4,0
+2026-10-28,day,Pediatrics,5,5,2,2,10,1.0,0
+2026-10-28,day,Cardiology/Telemetry,7,7,3,3,30,0.7,0
+2026-10-28,day,Orthopedics,6,6,3,3,22,0.6,0
+2026-10-28,day,Surgical,8,8,3,3,33,0.0,0
+2026-10-28,day,MedSurg A,10,10,4,4,80,2.1,0
+2026-10-28,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-10-28,day,ER,12,11,6,6,,5.6,1
+2026-10-28,day,Casualty,5,5,3,3,,2.0,0
+2026-10-28,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-10-28,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-10-28,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-28,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-10-28,day,OPD Cardiology,2,2,1,1,,0.9,0
+2026-10-28,evening,ICU,5,5,2,1,11,0.5,1
+2026-10-28,evening,HDU/Stepdown,4,4,2,2,13,0.3,0
+2026-10-28,evening,Isolation,2,2,1,1,7,3.7,0
+2026-10-28,evening,Observation,3,3,2,2,14,2.7,0
+2026-10-28,evening,Pediatrics,4,4,2,2,9,1.8,0
+2026-10-28,evening,Cardiology/Telemetry,6,6,3,3,29,0.0,0
+2026-10-28,evening,Orthopedics,5,5,3,2,20,0.0,1
+2026-10-28,evening,Surgical,7,7,3,3,33,0.8,0
+2026-10-28,evening,MedSurg A,9,8,4,4,81,7.3,1
+2026-10-28,evening,MedSurg B,9,9,4,4,83,1.8,0
+2026-10-28,evening,ER,11,11,6,6,,0.0,0
+2026-10-28,evening,Casualty,4,4,3,3,,0.9,0
+2026-10-28,night,ICU,4,4,1,1,13,0.2,0
+2026-10-28,night,HDU/Stepdown,3,3,1,1,14,1.4,0
+2026-10-28,night,Isolation,2,2,1,1,6,0.4,0
+2026-10-28,night,Observation,2,2,1,1,10,0.0,0
+2026-10-28,night,Pediatrics,3,3,1,1,5,0.0,0
+2026-10-28,night,Cardiology/Telemetry,5,5,2,2,28,2.5,0
+2026-10-28,night,Orthopedics,4,4,2,2,20,2.0,0
+2026-10-28,night,Surgical,6,6,2,2,33,1.7,0
+2026-10-28,night,MedSurg A,8,7,3,3,81,5.4,1
+2026-10-28,night,MedSurg B,8,8,3,3,83,3.5,0
+2026-10-28,night,ER,10,10,5,5,,1.8,0
+2026-10-28,night,Casualty,3,3,2,2,,3.4,0
+2026-10-29,day,ICU,6,6,2,2,12,1.4,0
+2026-10-29,day,HDU/Stepdown,5,5,2,2,15,1.0,0
+2026-10-29,day,Isolation,3,3,1,1,4,3.0,0
+2026-10-29,day,Observation,4,4,2,2,11,2.8,0
+2026-10-29,day,Pediatrics,5,5,2,2,8,2.9,0
+2026-10-29,day,Cardiology/Telemetry,7,7,3,3,30,1.5,0
+2026-10-29,day,Orthopedics,6,6,3,2,22,0.1,1
+2026-10-29,day,Surgical,8,7,3,3,36,5.9,1
+2026-10-29,day,MedSurg A,10,9,4,3,84,4.6,2
+2026-10-29,day,MedSurg B,10,10,4,4,81,3.9,0
+2026-10-29,day,ER,12,12,6,6,,0.9,0
+2026-10-29,day,Casualty,5,4,3,3,,5.3,1
+2026-10-29,day,OPD Medicine,4,4,2,2,,1.4,0
+2026-10-29,day,OPD Surgery,2,2,1,1,,0.9,0
+2026-10-29,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-29,day,OPD Orthopedics,2,2,1,1,,2.0,0
+2026-10-29,day,OPD Cardiology,2,2,1,1,,0.4,0
+2026-10-29,evening,ICU,5,5,2,2,12,3.4,0
+2026-10-29,evening,HDU/Stepdown,4,4,2,2,15,4.7,0
+2026-10-29,evening,Isolation,2,2,1,1,7,2.7,0
+2026-10-29,evening,Observation,3,2,2,2,13,5.3,1
+2026-10-29,evening,Pediatrics,4,3,2,2,9,5.7,1
+2026-10-29,evening,Cardiology/Telemetry,6,6,3,3,27,1.2,0
+2026-10-29,evening,Orthopedics,5,5,3,3,22,1.5,0
+2026-10-29,evening,Surgical,7,7,3,2,36,0.0,1
+2026-10-29,evening,MedSurg A,9,9,4,4,82,0.8,0
+2026-10-29,evening,MedSurg B,9,9,4,4,82,0.0,0
+2026-10-29,evening,ER,11,11,6,6,,0.3,0
+2026-10-29,evening,Casualty,4,4,3,3,,0.0,0
+2026-10-29,night,ICU,4,4,1,1,15,0.0,0
+2026-10-29,night,HDU/Stepdown,3,3,1,1,13,2.9,0
+2026-10-29,night,Isolation,2,2,1,1,5,0.0,0
+2026-10-29,night,Observation,2,1,1,1,13,4.0,1
+2026-10-29,night,Pediatrics,3,3,1,1,9,0.0,0
+2026-10-29,night,Cardiology/Telemetry,5,5,2,2,29,2.2,0
+2026-10-29,night,Orthopedics,4,4,2,2,22,1.4,0
+2026-10-29,night,Surgical,6,6,2,2,34,2.3,0
+2026-10-29,night,MedSurg A,8,8,3,3,83,1.4,0
+2026-10-29,night,MedSurg B,8,8,3,3,82,2.0,0
+2026-10-29,night,ER,10,10,5,5,,2.1,0
+2026-10-29,night,Casualty,3,3,2,2,,0.6,0
+2026-10-30,day,ICU,6,6,2,2,10,1.1,0
+2026-10-30,day,HDU/Stepdown,5,5,2,2,14,1.8,0
+2026-10-30,day,Isolation,3,3,1,1,6,1.2,0
+2026-10-30,day,Observation,4,4,2,2,11,0.9,0
+2026-10-30,day,Pediatrics,5,5,2,2,10,1.7,0
+2026-10-30,day,Cardiology/Telemetry,7,7,3,3,27,1.8,0
+2026-10-30,day,Orthopedics,6,6,3,3,22,2.6,0
+2026-10-30,day,Surgical,8,8,3,3,36,1.2,0
+2026-10-30,day,MedSurg A,10,10,4,3,81,0.3,1
+2026-10-30,day,MedSurg B,10,9,4,4,81,4.7,1
+2026-10-30,day,ER,12,12,6,6,,2.4,0
+2026-10-30,day,Casualty,5,5,3,3,,1.1,0
+2026-10-30,day,OPD Medicine,4,4,2,2,,1.1,0
+2026-10-30,day,OPD Surgery,2,2,1,1,,1.6,0
+2026-10-30,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-10-30,day,OPD Orthopedics,2,2,1,1,,0.6,0
+2026-10-30,day,OPD Cardiology,2,2,1,1,,0.1,0
+2026-10-30,evening,ICU,5,5,2,2,11,1.1,0
+2026-10-30,evening,HDU/Stepdown,4,4,2,2,14,0.0,0
+2026-10-30,evening,Isolation,2,2,1,1,6,2.1,0
+2026-10-30,evening,Observation,3,3,2,2,13,0.0,0
+2026-10-30,evening,Pediatrics,4,4,2,2,9,0.2,0
+2026-10-30,evening,Cardiology/Telemetry,6,6,3,3,31,2.8,0
+2026-10-30,evening,Orthopedics,5,5,3,3,24,0.4,0
+2026-10-30,evening,Surgical,7,7,3,3,34,1.9,0
+2026-10-30,evening,MedSurg A,9,9,4,4,84,1.3,0
+2026-10-30,evening,MedSurg B,9,9,4,4,81,0.7,0
+2026-10-30,evening,ER,11,11,6,6,,2.3,0
+2026-10-30,evening,Casualty,4,4,3,3,,2.0,0
+2026-10-30,night,ICU,4,4,1,1,10,2.0,0
+2026-10-30,night,HDU/Stepdown,3,3,1,1,14,0.0,0
+2026-10-30,night,Isolation,2,2,1,1,8,1.9,0
+2026-10-30,night,Observation,2,2,1,1,13,0.0,0
+2026-10-30,night,Pediatrics,3,3,1,1,9,1.1,0
+2026-10-30,night,Cardiology/Telemetry,5,5,2,2,30,0.0,0
+2026-10-30,night,Orthopedics,4,4,2,2,22,0.7,0
+2026-10-30,night,Surgical,6,6,2,2,35,3.7,0
+2026-10-30,night,MedSurg A,8,8,3,3,83,1.7,0
+2026-10-30,night,MedSurg B,8,8,3,3,82,2.1,0
+2026-10-30,night,ER,10,10,5,5,,0.5,0
+2026-10-30,night,Casualty,3,3,2,2,,0.7,0
+2026-10-31,day,ICU,6,6,2,2,11,0.8,0
+2026-10-31,day,HDU/Stepdown,5,5,2,2,13,1.1,0
+2026-10-31,day,Isolation,3,3,1,1,6,4.8,0
+2026-10-31,day,Observation,4,4,2,2,12,0.4,0
+2026-10-31,day,Pediatrics,5,5,2,2,11,1.8,0
+2026-10-31,day,Cardiology/Telemetry,7,7,3,3,30,0.3,0
+2026-10-31,day,Orthopedics,6,6,3,3,21,0.9,0
+2026-10-31,day,Surgical,8,8,3,3,34,3.2,0
+2026-10-31,day,MedSurg A,10,10,4,4,84,2.1,0
+2026-10-31,day,MedSurg B,10,10,4,4,81,0.0,0
+2026-10-31,day,ER,12,12,6,6,,1.6,0
+2026-10-31,day,Casualty,5,5,3,3,,1.4,0
+2026-10-31,evening,ICU,5,5,2,2,12,0.7,0
+2026-10-31,evening,HDU/Stepdown,4,4,2,2,13,0.0,0
+2026-10-31,evening,Isolation,2,2,1,1,5,2.0,0
+2026-10-31,evening,Observation,3,3,2,2,11,0.0,0
+2026-10-31,evening,Pediatrics,4,4,2,2,10,0.5,0
+2026-10-31,evening,Cardiology/Telemetry,6,6,3,3,30,0.0,0
+2026-10-31,evening,Orthopedics,5,5,3,3,23,0.0,0
+2026-10-31,evening,Surgical,7,7,3,3,33,0.7,0
+2026-10-31,evening,MedSurg A,9,9,4,4,82,0.0,0
+2026-10-31,evening,MedSurg B,9,9,4,4,81,1.0,0
+2026-10-31,evening,ER,11,11,6,6,,0.0,0
+2026-10-31,evening,Casualty,4,4,3,3,,2.6,0
+2026-10-31,night,ICU,4,4,1,1,11,2.1,0
+2026-10-31,night,HDU/Stepdown,3,3,1,1,15,2.9,0
+2026-10-31,night,Isolation,2,1,1,1,7,7.9,1
+2026-10-31,night,Observation,2,2,1,1,14,1.4,0
+2026-10-31,night,Pediatrics,3,3,1,1,9,3.8,1
+2026-10-31,night,Cardiology/Telemetry,5,5,2,2,30,2.8,0
+2026-10-31,night,Orthopedics,4,4,2,2,22,0.8,0
+2026-10-31,night,Surgical,6,6,2,2,35,0.1,0
+2026-10-31,night,MedSurg A,8,8,3,3,81,1.8,0
+2026-10-31,night,MedSurg B,8,8,3,3,80,1.2,0
+2026-10-31,night,ER,10,10,5,5,,1.8,0
+2026-10-31,night,Casualty,3,3,2,2,,0.0,0
+2026-11-01,day,ICU,6,6,2,2,12,0.0,0
+2026-11-01,day,HDU/Stepdown,5,4,2,2,14,4.4,1
+2026-11-01,day,Isolation,3,2,1,1,8,6.4,1
+2026-11-01,day,Observation,4,4,2,2,12,2.8,0
+2026-11-01,day,Pediatrics,5,5,2,2,10,1.7,0
+2026-11-01,day,Cardiology/Telemetry,7,7,3,2,28,2.9,1
+2026-11-01,day,Orthopedics,6,6,3,3,22,2.4,0
+2026-11-01,day,Surgical,8,8,3,3,33,1.0,0
+2026-11-01,day,MedSurg A,10,10,4,4,83,1.4,0
+2026-11-01,day,MedSurg B,10,10,4,4,82,2.3,0
+2026-11-01,day,ER,12,12,6,6,,1.1,0
+2026-11-01,day,Casualty,5,5,3,3,,1.4,0
+2026-11-01,evening,ICU,5,5,2,2,10,3.1,0
+2026-11-01,evening,HDU/Stepdown,4,4,2,2,16,0.1,0
+2026-11-01,evening,Isolation,2,2,1,1,4,0.0,0
+2026-11-01,evening,Observation,3,3,2,2,13,0.0,0
+2026-11-01,evening,Pediatrics,4,4,2,2,9,1.4,0
+2026-11-01,evening,Cardiology/Telemetry,6,6,3,3,28,0.4,0
+2026-11-01,evening,Orthopedics,5,5,3,3,21,0.2,0
+2026-11-01,evening,Surgical,7,7,3,3,33,2.4,0
+2026-11-01,evening,MedSurg A,9,9,4,4,82,1.2,0
+2026-11-01,evening,MedSurg B,9,8,4,4,82,7.4,1
+2026-11-01,evening,ER,11,11,6,6,,1.7,0
+2026-11-01,evening,Casualty,4,4,3,3,,1.6,0
+2026-11-01,night,ICU,4,4,1,1,10,3.6,0
+2026-11-01,night,HDU/Stepdown,3,3,1,1,15,2.5,0
+2026-11-01,night,Isolation,2,2,1,1,5,3.1,0
+2026-11-01,night,Observation,2,2,1,1,13,1.3,0
+2026-11-01,night,Pediatrics,3,3,1,1,10,1.8,0
+2026-11-01,night,Cardiology/Telemetry,5,5,2,2,28,0.4,0
+2026-11-01,night,Orthopedics,4,4,2,2,22,2.3,0
+2026-11-01,night,Surgical,6,6,2,2,37,0.4,0
+2026-11-01,night,MedSurg A,8,8,3,3,83,0.3,0
+2026-11-01,night,MedSurg B,8,8,3,3,80,2.6,0
+2026-11-01,night,ER,10,10,5,5,,1.2,0
+2026-11-01,night,Casualty,3,3,2,2,,1.4,0
+2026-11-02,day,ICU,6,6,2,2,10,2.2,0
+2026-11-02,day,HDU/Stepdown,5,5,2,2,14,0.5,0
+2026-11-02,day,Isolation,3,3,1,1,6,0.6,0
+2026-11-02,day,Observation,4,4,2,2,12,2.4,0
+2026-11-02,day,Pediatrics,5,5,2,2,8,1.9,0
+2026-11-02,day,Cardiology/Telemetry,7,7,3,3,28,2.3,0
+2026-11-02,day,Orthopedics,6,6,3,3,20,0.0,0
+2026-11-02,day,Surgical,8,8,3,3,33,1.8,0
+2026-11-02,day,MedSurg A,10,10,4,4,83,2.5,0
+2026-11-02,day,MedSurg B,10,10,4,4,82,1.1,0
+2026-11-02,day,ER,12,12,6,6,,0.0,0
+2026-11-02,day,Casualty,5,5,3,3,,0.1,0
+2026-11-02,day,OPD Medicine,4,4,2,2,,0.0,0
+2026-11-02,day,OPD Surgery,2,2,1,1,,0.0,0
+2026-11-02,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-11-02,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-11-02,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-11-02,evening,ICU,5,5,2,2,12,0.0,0
+2026-11-02,evening,HDU/Stepdown,4,4,2,2,17,1.9,0
+2026-11-02,evening,Isolation,2,2,1,1,8,1.5,0
+2026-11-02,evening,Observation,3,3,2,2,13,0.6,0
+2026-11-02,evening,Pediatrics,4,4,2,2,9,2.6,0
+2026-11-02,evening,Cardiology/Telemetry,6,6,3,3,28,0.0,0
+2026-11-02,evening,Orthopedics,5,5,3,3,21,0.0,0
+2026-11-02,evening,Surgical,7,7,3,3,34,0.7,0
+2026-11-02,evening,MedSurg A,9,8,4,4,82,5.7,1
+2026-11-02,evening,MedSurg B,9,8,4,4,81,7.3,1
+2026-11-02,evening,ER,11,11,6,6,,1.3,0
+2026-11-02,evening,Casualty,4,4,3,3,,0.0,0
+2026-11-02,night,ICU,4,4,1,1,10,1.3,0
+2026-11-02,night,HDU/Stepdown,3,3,1,1,14,0.0,0
+2026-11-02,night,Isolation,2,2,1,1,6,0.5,0
+2026-11-02,night,Observation,2,2,1,1,11,0.7,1
+2026-11-02,night,Pediatrics,3,3,1,1,8,0.0,0
+2026-11-02,night,Cardiology/Telemetry,5,5,2,2,30,0.0,0
+2026-11-02,night,Orthopedics,4,4,2,2,24,1.7,0
+2026-11-02,night,Surgical,6,6,2,2,33,1.8,0
+2026-11-02,night,MedSurg A,8,8,3,3,79,0.0,0
+2026-11-02,night,MedSurg B,8,7,3,3,83,5.5,1
+2026-11-02,night,ER,10,10,5,5,,0.0,0
+2026-11-02,night,Casualty,3,3,2,2,,1.6,0
+2026-11-03,day,ICU,6,6,2,2,11,0.8,0
+2026-11-03,day,HDU/Stepdown,5,5,2,2,14,0.1,0
+2026-11-03,day,Isolation,3,3,1,1,6,0.0,0
+2026-11-03,day,Observation,4,4,2,2,13,2.1,0
+2026-11-03,day,Pediatrics,5,5,2,2,7,2.7,0
+2026-11-03,day,Cardiology/Telemetry,7,7,3,3,29,0.9,0
+2026-11-03,day,Orthopedics,6,6,3,3,21,2.9,0
+2026-11-03,day,Surgical,8,8,3,3,33,2.8,0
+2026-11-03,day,MedSurg A,10,10,4,4,79,0.3,0
+2026-11-03,day,MedSurg B,10,10,4,4,83,2.2,0
+2026-11-03,day,ER,12,12,6,6,,1.7,0
+2026-11-03,day,Casualty,5,5,3,3,,3.7,0
+2026-11-03,day,OPD Medicine,4,4,2,2,,1.7,0
+2026-11-03,day,OPD Surgery,2,2,1,1,,1.2,0
+2026-11-03,day,OPD Pediatrics,3,3,2,2,,0.9,0
+2026-11-03,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-11-03,day,OPD Cardiology,2,2,1,1,,1.0,0
+2026-11-03,evening,ICU,5,5,2,2,11,4.1,0
+2026-11-03,evening,HDU/Stepdown,4,4,2,1,13,2.0,1
+2026-11-03,evening,Isolation,2,2,1,1,7,2.1,0
+2026-11-03,evening,Observation,3,3,2,2,14,2.0,0
+2026-11-03,evening,Pediatrics,4,3,2,2,9,4.2,1
+2026-11-03,evening,Cardiology/Telemetry,6,6,3,3,29,1.7,0
+2026-11-03,evening,Orthopedics,5,5,3,3,20,2.8,0
+2026-11-03,evening,Surgical,7,7,3,3,33,0.9,0
+2026-11-03,evening,MedSurg A,9,9,4,4,80,0.6,0
+2026-11-03,evening,MedSurg B,9,9,4,4,83,0.0,0
+2026-11-03,evening,ER,11,10,6,6,,4.0,1
+2026-11-03,evening,Casualty,4,4,3,3,,1.5,0
+2026-11-03,night,ICU,4,4,1,1,13,0.0,0
+2026-11-03,night,HDU/Stepdown,3,3,1,1,11,1.8,0
+2026-11-03,night,Isolation,2,2,1,1,8,0.8,0
+2026-11-03,night,Observation,2,2,1,1,13,2.1,0
+2026-11-03,night,Pediatrics,3,3,1,1,11,0.1,0
+2026-11-03,night,Cardiology/Telemetry,5,5,2,2,29,3.4,0
+2026-11-03,night,Orthopedics,4,4,2,2,23,0.0,0
+2026-11-03,night,Surgical,6,6,2,2,34,2.4,0
+2026-11-03,night,MedSurg A,8,8,3,3,81,0.5,0
+2026-11-03,night,MedSurg B,8,7,3,3,81,5.0,1
+2026-11-03,night,ER,10,10,5,5,,0.0,0
+2026-11-03,night,Casualty,3,3,2,2,,1.8,0
+2026-11-04,day,ICU,6,6,2,2,12,0.3,0
+2026-11-04,day,HDU/Stepdown,5,5,2,2,12,0.0,0
+2026-11-04,day,Isolation,3,3,1,1,6,2.8,0
+2026-11-04,day,Observation,4,4,2,2,13,1.5,0
+2026-11-04,day,Pediatrics,5,5,2,2,8,2.5,0
+2026-11-04,day,Cardiology/Telemetry,7,7,3,3,27,2.2,0
+2026-11-04,day,Orthopedics,6,6,3,3,23,0.9,0
+2026-11-04,day,Surgical,8,8,3,3,34,2.5,0
+2026-11-04,day,MedSurg A,10,10,4,4,80,2.9,0
+2026-11-04,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-11-04,day,ER,12,12,6,6,,1.9,0
+2026-11-04,day,Casualty,5,5,3,3,,1.0,0
+2026-11-04,day,OPD Medicine,4,4,2,2,,0.7,0
+2026-11-04,day,OPD Surgery,2,2,1,1,,1.7,0
+2026-11-04,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-11-04,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-11-04,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-11-04,evening,ICU,5,5,2,2,11,1.4,0
+2026-11-04,evening,HDU/Stepdown,4,4,2,2,14,0.5,0
+2026-11-04,evening,Isolation,2,2,1,1,6,1.6,0
+2026-11-04,evening,Observation,3,3,2,2,12,0.0,0
+2026-11-04,evening,Pediatrics,4,4,2,2,10,0.2,0
+2026-11-04,evening,Cardiology/Telemetry,6,6,3,3,28,0.2,0
+2026-11-04,evening,Orthopedics,5,5,3,3,22,1.7,0
+2026-11-04,evening,Surgical,7,7,3,3,34,2.4,0
+2026-11-04,evening,MedSurg A,9,9,4,4,83,0.9,0
+2026-11-04,evening,MedSurg B,9,9,4,4,80,0.0,0
+2026-11-04,evening,ER,11,11,6,6,,3.3,0
+2026-11-04,evening,Casualty,4,4,3,3,,0.0,0
+2026-11-04,night,ICU,4,4,1,1,11,2.9,0
+2026-11-04,night,HDU/Stepdown,3,3,1,1,13,1.7,0
+2026-11-04,night,Isolation,2,2,1,1,6,1.8,0
+2026-11-04,night,Observation,2,1,1,1,11,5.6,1
+2026-11-04,night,Pediatrics,3,2,1,1,10,4.2,1
+2026-11-04,night,Cardiology/Telemetry,5,5,2,2,29,3.4,0
+2026-11-04,night,Orthopedics,4,4,2,2,21,0.0,0
+2026-11-04,night,Surgical,6,6,2,2,35,0.4,0
+2026-11-04,night,MedSurg A,8,8,3,3,81,0.4,0
+2026-11-04,night,MedSurg B,8,8,3,3,82,2.0,0
+2026-11-04,night,ER,10,9,5,5,,6.2,1
+2026-11-04,night,Casualty,3,3,2,2,,2.6,0
+2026-11-05,day,ICU,6,6,2,2,11,2.1,0
+2026-11-05,day,HDU/Stepdown,5,5,2,2,13,0.0,0
+2026-11-05,day,Isolation,3,3,1,1,6,0.0,0
+2026-11-05,day,Observation,4,4,2,2,15,1.8,0
+2026-11-05,day,Pediatrics,5,5,2,2,11,2.7,0
+2026-11-05,day,Cardiology/Telemetry,7,7,3,3,28,0.1,0
+2026-11-05,day,Orthopedics,6,6,3,3,22,1.4,0
+2026-11-05,day,Surgical,8,8,3,3,36,0.8,0
+2026-11-05,day,MedSurg A,10,10,4,4,85,1.0,0
+2026-11-05,day,MedSurg B,10,10,4,4,80,1.7,0
+2026-11-05,day,ER,12,12,6,6,,4.4,0
+2026-11-05,day,Casualty,5,5,3,3,,4.7,0
+2026-11-05,day,OPD Medicine,4,4,2,2,,1.2,0
+2026-11-05,day,OPD Surgery,2,2,1,1,,0.9,0
+2026-11-05,day,OPD Pediatrics,3,3,2,2,,0.8,0
+2026-11-05,day,OPD Orthopedics,2,2,1,1,,1.8,0
+2026-11-05,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-11-05,evening,ICU,5,5,2,2,11,0.0,0
+2026-11-05,evening,HDU/Stepdown,4,4,2,2,15,0.4,0
+2026-11-05,evening,Isolation,2,2,1,1,5,0.8,0
+2026-11-05,evening,Observation,3,3,2,2,12,4.0,0
+2026-11-05,evening,Pediatrics,4,3,2,2,9,4.6,1
+2026-11-05,evening,Cardiology/Telemetry,6,6,3,3,29,0.8,0
+2026-11-05,evening,Orthopedics,5,5,3,3,21,1.2,0
+2026-11-05,evening,Surgical,7,7,3,3,33,3.7,0
+2026-11-05,evening,MedSurg A,9,9,4,4,82,2.1,0
+2026-11-05,evening,MedSurg B,9,9,4,4,80,1.3,0
+2026-11-05,evening,ER,11,11,6,6,,0.0,0
+2026-11-05,evening,Casualty,4,4,3,3,,0.0,0
+2026-11-05,night,ICU,4,4,1,1,12,1.8,0
+2026-11-05,night,HDU/Stepdown,3,3,1,1,13,1.4,0
+2026-11-05,night,Isolation,2,2,1,1,8,0.0,0
+2026-11-05,night,Observation,2,2,1,1,12,0.7,0
+2026-11-05,night,Pediatrics,3,3,1,1,10,1.6,0
+2026-11-05,night,Cardiology/Telemetry,5,5,2,2,28,0.0,0
+2026-11-05,night,Orthopedics,4,4,2,2,22,3.1,0
+2026-11-05,night,Surgical,6,6,2,2,35,1.8,0
+2026-11-05,night,MedSurg A,8,8,3,3,80,0.2,0
+2026-11-05,night,MedSurg B,8,8,3,3,82,0.7,0
+2026-11-05,night,ER,10,10,5,5,,1.4,0
+2026-11-05,night,Casualty,3,3,2,2,,1.1,0
+2026-11-06,day,ICU,6,6,2,2,11,2.1,0
+2026-11-06,day,HDU/Stepdown,5,5,2,2,15,0.0,0
+2026-11-06,day,Isolation,3,3,1,1,3,2.1,0
+2026-11-06,day,Observation,4,4,2,2,12,0.7,0
+2026-11-06,day,Pediatrics,5,5,2,2,7,4.1,0
+2026-11-06,day,Cardiology/Telemetry,7,7,3,3,30,2.7,0
+2026-11-06,day,Orthopedics,6,6,3,3,25,5.3,0
+2026-11-06,day,Surgical,8,8,3,3,35,0.4,0
+2026-11-06,day,MedSurg A,10,10,4,4,83,0.0,0
+2026-11-06,day,MedSurg B,10,10,4,4,81,1.5,0
+2026-11-06,day,ER,12,12,6,6,,1.5,0
+2026-11-06,day,Casualty,5,5,3,3,,3.4,0
+2026-11-06,day,OPD Medicine,4,4,2,2,,1.4,0
+2026-11-06,day,OPD Surgery,2,2,1,1,,0.4,0
+2026-11-06,day,OPD Pediatrics,3,3,2,2,,0.0,0
+2026-11-06,day,OPD Orthopedics,2,2,1,1,,0.0,0
+2026-11-06,day,OPD Cardiology,2,2,1,1,,0.0,0
+2026-11-06,evening,ICU,5,5,2,2,11,0.0,0
+2026-11-06,evening,HDU/Stepdown,4,4,2,2,16,1.2,0
+2026-11-06,evening,Isolation,2,1,1,1,7,5.7,1
+2026-11-06,evening,Observation,3,3,2,2,11,3.5,0
+2026-11-06,evening,Pediatrics,4,4,2,2,10,3.0,0
+2026-11-06,evening,Cardiology/Telemetry,6,6,3,3,28,1.3,0
+2026-11-06,evening,Orthopedics,5,5,3,3,23,1.1,0
+2026-11-06,evening,Surgical,7,7,3,3,36,1.4,0
+2026-11-06,evening,MedSurg A,9,9,4,4,82,0.8,0
+2026-11-06,evening,MedSurg B,9,9,4,4,82,2.1,0
+2026-11-06,evening,ER,11,10,6,6,,4.0,1
+2026-11-06,evening,Casualty,4,4,3,3,,1.8,0
+2026-11-06,night,ICU,4,4,1,1,11,0.0,0
+2026-11-06,night,HDU/Stepdown,3,3,1,1,14,2.2,0
+2026-11-06,night,Isolation,2,2,1,1,4,0.4,0
+2026-11-06,night,Observation,2,2,1,1,12,0.3,0
+2026-11-06,night,Pediatrics,3,2,1,1,11,4.4,1
+2026-11-06,night,Cardiology/Telemetry,5,5,2,2,28,1.5,0
+2026-11-06,night,Orthopedics,4,4,2,2,22,0.0,0
+2026-11-06,night,Surgical,6,6,2,2,35,0.4,0
+2026-11-06,night,MedSurg A,8,8,3,3,80,0.2,0
+2026-11-06,night,MedSurg B,8,8,3,3,80,0.3,0
+2026-11-06,night,ER,10,10,5,5,,2.5,0
+2026-11-06,night,Casualty,3,3,2,2,,2.7,0
+2026-11-07,day,ICU,6,5,2,2,11,4.5,1
+2026-11-07,day,HDU/Stepdown,5,5,2,2,14,1.3,0
+2026-11-07,day,Isolation,3,3,1,1,6,0.6,0
+2026-11-07,day,Observation,4,4,2,2,12,1.5,0
+2026-11-07,day,Pediatrics,5,5,2,2,7,0.5,0
+2026-11-07,day,Cardiology/Telemetry,7,7,3,3,31,0.9,0
+2026-11-07,day,Orthopedics,6,6,3,3,20,2.0,0
+2026-11-07,day,Surgical,8,8,3,3,35,1.2,0
+2026-11-07,day,MedSurg A,10,10,4,4,81,0.1,0
+2026-11-07,day,MedSurg B,10,10,4,4,82,0.0,0
+2026-11-07,day,ER,12,12,6,6,,1.3,0
+2026-11-07,day,Casualty,5,5,3,3,,0.4,0

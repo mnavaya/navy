@@ -1,0 +1,40 @@
+/// measure folder stubs — full expressions in ../MEASURES.dax
+
+measureFolder Constants
+  measure BoardingContributionPerHour
+  measure LwbsContributionEach
+
+measureFolder Ops
+  measure StaffedBeds
+  measure OccupiedBeds
+  measure AvailableBeds
+  measure OccupancyPct
+  measure Boarders
+  measure LongestBoardingHours
+  measure MedianDoorToProvider
+  measure LwbsCount
+  measure Arrivals
+  measure RnGap
+  measure OtHours
+  measure AllocationsApproved
+  measure AllocationsProposed
+  measure AllocationsAlertNoBed
+
+measureFolder Finance
+  measure GrossCharges
+  measure NetRevenue
+  measure TotalExpense
+  measure OperatingMarginPct
+  measure OtDollars
+  measure AgencySpend
+  measure CashCollections
+  measure Denials
+  measure DaysInAR
+  measure BudgetNetRevenueMTD
+  measure VarianceNetRevenueMTD
+
+measureFolder FlowToMoney
+  measure BoardingHours
+  measure BoardingContributionAtRisk  /// EXAMPLE not billed
+  measure LwbsLostContribution        /// EXAMPLE not billed
+  measure FlowToMoneyAtRiskExample    /// EXAMPLE not billed

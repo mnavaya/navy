@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Finance · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Finance</h2>
+    <div class="meta">CFO / analyst · synthetic ledger</div>
+  </div>
+</div>
+{% if latest %}
+<div class="grid kpi" style="margin-bottom:16px">
+  <div class="card kpi"><div class="label">Date</div><div class="value" style="font-size:20px">{{ latest.date }}</div></div>
+  <div class="card kpi"><div class="label">Net revenue</div><div class="value">${{ '%.2f'|format(latest.net_revenue / 1e6) }}M</div></div>
+  <div class="card kpi"><div class="label">Expense</div><div class="value">${{ '%.2f'|format(latest.total_expense / 1e6) }}M</div></div>
+  <div class="card kpi"><div class="label">Margin</div><div class="value">{{ '%.1f'|format(latest.operating_margin_pct) }}%</div></div>
+</div>
+{% endif %}
+{% for c in charts %}
+<div class="card" style="margin-bottom:16px">{{ c|safe }}</div>
+{% endfor %}
+{% if proc_fin %}
+<div class="card" style="margin-bottom:16px">
+  <h3>Procurement (synthetic ledger)</h3>
+  <p class="muted">{{ proc_fin.disclaimer }}</p>
+  <div class="grid kpi">
+    <div class="card kpi"><div class="label">Month committed</div><div class="value" style="font-size:20px">${{ '%.0f'|format(proc_fin.month_committed_usd) }}</div></div>
+    <div class="card kpi"><div class="label">Month budget</div><div class="value" style="font-size:20px">${{ '%.0f'|format(proc_fin.month_budget_usd) }}</div></div>
+    <div class="card kpi"><div class="label">Open POs</div><div class="value" style="font-size:20px">{{ proc_fin.open_po_count }}</div><div class="sub">${{ '%.0f'|format(proc_fin.open_po_usd) }}</div></div>
+  </div>
+  <p><a href="/procurement">Open procurement →</a></p>
+</div>
+{% endif %}
+{% if brief_html %}
+<div class="card">
+  <h3>Latest CFO brief {% if brief_name %}<span class="muted">{{ brief_name }}</span>{% endif %}</h3>
+  <div class="prose">{{ brief_html|safe }}</div>
+</div>
+{% endif %}
+{% endblock %}

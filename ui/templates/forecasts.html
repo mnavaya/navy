@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Forecasts · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Forecasts</h2>
+    <div class="meta">Synthetic predictive outputs · decision support only</div>
+  </div>
+</div>
+{% for c in charts %}
+<div class="card" style="margin-bottom:16px">{{ c|safe }}</div>
+{% endfor %}
+{% if staff_rows %}
+<div class="card" style="margin-bottom:16px">
+  <h3>Staffing shortfall risk</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Unit</th><th>Shift</th><th>Prob</th><th>Band</th><th>Next7 expected short</th></tr></thead>
+      <tbody>
+      {% for r in staff_rows %}
+        <tr>
+          <td>{{ r.unit }}</td><td>{{ r.shift }}</td>
+          <td>{{ '%.0f'|format(r.shortfall_prob_per_shift * 100) }}%</td>
+          <td><span class="badge {% if r.risk_band == 'high' %}high{% endif %}">{{ r.risk_band }}</span></td>
+          <td>{{ r.next7_expected_short_shifts }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+{% if fin_rows %}
+<div class="card" style="margin-bottom:16px">
+  <h3>Finance month-end projection</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Metric</th><th>MTD</th><th>Month-end proj</th><th>80% PI low</th><th>80% PI high</th></tr></thead>
+      <tbody>
+      {% for r in fin_rows %}
+        <tr>
+          <td>{{ r.metric }}</td>
+          <td>{{ '%.0f'|format(r.mtd_actual) }}</td>
+          <td>{{ '%.0f'|format(r.month_end_projection) }}</td>
+          <td>{{ '%.0f'|format(r.pi80_low) }}</td>
+          <td>{{ '%.0f'|format(r.pi80_high) }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+{% if brief_html %}
+<div class="card">
+  <h3>Forecast summary {% if brief_name %}<span class="muted">{{ brief_name }}</span>{% endif %}</h3>
+  <div class="prose">{{ brief_html|safe }}</div>
+</div>
+{% endif %}
+{% endblock %}

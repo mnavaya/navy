@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% block title %}Command Center · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Command Center</h2>
+    <div class="meta">Capacity snapshot · as of {{ as_of }} (America/Chicago)</div>
+  </div>
+</div>
+<div class="grid kpi">
+  <div class="card kpi {% if occ >= 90 %}warn{% endif %}">
+    <div class="label">Hospital occupancy</div>
+    <div class="value">{{ occ }}%</div>
+  </div>
+  <div class="card kpi {% if waiting >= 8 %}warn{% endif %}">
+    <div class="label">Waiting for bed</div>
+    <div class="value">{{ waiting }}</div>
+  </div>
+  <div class="card kpi">
+    <div class="label">Bottlenecks</div>
+    <div class="value">{{ bottlenecks|length }}</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:16px;border-color:#e76f51;padding:12px 16px">
+  <form method="post" action="/security/panic" style="display:flex;gap:10px;flex-wrap:wrap;align-items:end">
+    <div style="flex:1;min-width:140px"><label>Ward panic</label>
+      <select name="ward_id" required>
+        <option value="W-ER">ER</option><option value="W-ICU">ICU</option><option value="W-HDU">HDU</option>
+        <option value="W-MSA">MedSurg A</option><option value="W-MSB">MedSurg B</option>
+        <option value="W-PED">Pediatrics</option><option value="LOBBY">Lobby</option>
+      </select></div>
+    <div style="flex:1.5;min-width:180px"><label>Code</label>
+      <select name="code_type" required>
+        <option value="code_grey">Code Grey</option>
+        <option value="code_silver">Code Silver</option>
+        <option value="code_red">Code Red</option>
+        <option value="code_pink">Code Pink</option>
+        <option value="code_orange">Code Orange</option>
+        <option value="code_blue">Code Blue (routing only)</option>
+      </select></div>
+    <div style="flex:1;min-width:120px"><label>Location</label><input name="location" placeholder="bay / desk" /></div>
+    <input type="hidden" name="severity" value="" />
+    <button class="btn danger" type="submit" data-confirm="Raise ward emergency alert?">Panic</button>
+  </form>
+  <p class="muted" style="margin:8px 0 0">Security codes — operational only. Code Blue is medical response routing, not clinical advice. <a href="/security">Security board</a></p>
+</div>
+
+<div class="card" style="margin-top:16px">{{ ward_chart|safe }}</div>
+<div class="grid two" style="margin-top:16px">
+  <div class="card">
+    <h3>Ward board</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Ward</th><th>Occ%</th><th>Occ</th><th>Free</th><th>Clean</th><th>Pending DC 24h</th></tr></thead>
+      <tbody>
+      {% for w in wards %}
+        <tr>
+          <td>{{ w.ward_name }}</td>
+          <td>{% if w.occupancy_pct >= 95 %}<span class="badge high">{{ w.occupancy_pct }}%</span>{% else %}{{ w.occupancy_pct }}%{% endif %}</td>
+          <td>{{ w.occupied }}</td><td>{{ w.available }}</td><td>{{ w.cleaning }}</td>
+          <td>{{ w.pending_discharges_24h }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table></div>
+  </div>
+  <div class="card">
+    <h3>Bottlenecks</h3>
+    {% if bottlenecks %}
+    <div class="table-wrap"><table>
+      <thead><tr><th>Type</th><th>Where</th><th>Detail</th></tr></thead>
+      <tbody>{% for b in bottlenecks %}<tr><td><span class="badge high">{{ b.type }}</span></td><td>{{ b.where }}</td><td>{{ b.detail }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+    {% else %}<p class="muted">None flagged.</p>{% endif %}
+    <h3 style="margin-top:18px">Transfers (24h)</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Encounter</th><th>From</th><th>To</th><th>Time (CT)</th></tr></thead>
+      <tbody>{% for t in transfers %}<tr><td>{{ t.encounter_id }}</td><td>{{ t.from_ward }}</td><td>{{ t.to_ward }}</td><td>{{ t.t }}</td></tr>{% else %}<tr><td colspan="4" class="muted">None</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </div>
+</div>
+
+{% if can_simulate %}
+<div class="card" style="margin-top:16px">
+  <h3>Surge what-if simulator</h3>
+  <p class="muted">Deterministic flow model (not a forecast). Results stay in session until you run again.</p>
+  <form method="post" action="/command/simulate" class="filters" style="border:none;box-shadow:none;padding:0">
+    <div><label>ER+casualty arrival Δ%</label><input type="number" name="er_arrival_pct" value="20" step="1" /></div>
+    <div><label>Staffing loss %</label><input type="number" name="staffing_loss_pct" value="0" step="1" min="0" max="50" /></div>
+    <div><label>Horizon (hours)</label><input type="number" name="hours" value="72" min="1" max="168" /></div>
+    <div style="min-width:220px">
+      <label>Close wards</label>
+      <select name="closed_wards" multiple size="4">
+        {% for w in ward_ids %}<option value="{{ w }}">{{ w }}</option>{% endfor %}
+      </select>
+    </div>
+    <div style="flex:0"><label>&nbsp;</label><button class="btn" type="submit">Simulate</button></div>
+  </form>
+  {% if sim %}
+    <div class="grid kpi" style="margin-top:14px">
+      <div class="card kpi warn"><div class="label">Peak boarders</div><div class="value">{{ '%.1f'|format(sim.peak_boarders) }}</div></div>
+      <div class="card kpi warn"><div class="label">Peak occupancy</div><div class="value">{{ '%.1f'|format(sim.peak_occupancy_pct) }}%</div></div>
+    </div>
+    {% if sim_chart %}<div style="margin-top:12px">{{ sim_chart|safe }}</div>{% endif %}
+    <h3 style="margin-top:14px">Assumptions</h3>
+    <ul class="muted">{% for a in sim.assumptions %}<li>{{ a }}</li>{% endfor %}</ul>
+    <p class="muted">Params: {{ sim.params }}</p>
+  {% endif %}
+</div>
+{% else %}
+<div class="card" style="margin-top:16px"><p class="muted">Surge simulator requires <code>capacity.simulate</code> (ops_manager / analyst).</p></div>
+{% endif %}
+{% endblock %}

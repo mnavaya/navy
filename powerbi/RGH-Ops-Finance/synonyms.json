@@ -1,0 +1,258 @@
+{
+  "tables": {
+    "DimDate": [
+      "date",
+      "calendar",
+      "day"
+    ],
+    "DimWard": [
+      "ward",
+      "unit",
+      "floor",
+      "nursing unit"
+    ],
+    "DimCostCenter": [
+      "cost center",
+      "department finance",
+      "CC"
+    ],
+    "DimBed": [
+      "bed",
+      "hospital bed"
+    ],
+    "DimSource": [
+      "intake",
+      "arrival source",
+      "channel"
+    ],
+    "DimPayer": [
+      "payer",
+      "insurance",
+      "payer class"
+    ],
+    "DimShift": [
+      "shift",
+      "tour"
+    ],
+    "FactEncounter": [
+      "encounter",
+      "visit",
+      "admission"
+    ],
+    "FactBedEvent": [
+      "bed event",
+      "occupancy event"
+    ],
+    "FactWaitHour": [
+      "wait times",
+      "ED wait",
+      "queue"
+    ],
+    "FactStaffing": [
+      "staffing",
+      "nursing roster",
+      "RN staffing"
+    ],
+    "FactMedsWardDay": [
+      "medications ops",
+      "pharmacy ward day"
+    ],
+    "FactAllocation": [
+      "bed allocation",
+      "bed assignment proposal"
+    ],
+    "FactRevenueDaily": [
+      "revenue",
+      "charges",
+      "net revenue daily"
+    ],
+    "FactExpenseDaily": [
+      "expenses",
+      "costs",
+      "spend"
+    ],
+    "FactBudgetMonthly": [
+      "budget",
+      "monthly budget"
+    ],
+    "FactARAging": [
+      "AR",
+      "accounts receivable",
+      "aging"
+    ],
+    "FactFinanceKPI": [
+      "finance KPI",
+      "hospital KPI"
+    ]
+  },
+  "columns": {
+    "DimBed.Status": [
+      "bed status",
+      "availability status"
+    ],
+    "DimWard.WardName": [
+      "ward name",
+      "unit name"
+    ],
+    "FactEncounter.CurrentStatus": [
+      "encounter status",
+      "patient flow status"
+    ],
+    "FactEncounter.BoardingHours": [
+      "boarding hours",
+      "hours boarding"
+    ],
+    "FactWaitHour.Area": [
+      "care area",
+      "ED area",
+      "OPD area"
+    ],
+    "FactStaffing.WardName": [
+      "staffed unit"
+    ],
+    "FactAllocation.Status": [
+      "allocation status",
+      "proposal status"
+    ],
+    "FactRevenueDaily.PayerClass": [
+      "payer",
+      "insurance class"
+    ],
+    "FactExpenseDaily.ExpenseCategory": [
+      "expense category",
+      "cost category"
+    ],
+    "DimCostCenter.CostCenterName": [
+      "cost center name"
+    ]
+  },
+  "measures": {
+    "StaffedBeds": [
+      "staffed beds",
+      "open beds capacity"
+    ],
+    "OccupiedBeds": [
+      "occupied beds",
+      "beds in use"
+    ],
+    "OccupancyPct": [
+      "occupancy",
+      "occupancy rate",
+      "bed occupancy %"
+    ],
+    "AvailableBeds": [
+      "available beds",
+      "open beds",
+      "empty beds"
+    ],
+    "Boarders": [
+      "boarders",
+      "boarding patients",
+      "ED boarders"
+    ],
+    "LongestBoardingHours": [
+      "longest boarder",
+      "max boarding hours"
+    ],
+    "MedianDoorToProvider": [
+      "door to provider",
+      "DTP",
+      "median DTP"
+    ],
+    "LwbsCount": [
+      "LWBS",
+      "left without being seen",
+      "walkouts"
+    ],
+    "RnGap": [
+      "RN gap",
+      "nurse shortfall",
+      "RN variance"
+    ],
+    "OtHours": [
+      "overtime hours",
+      "OT hours"
+    ],
+    "AllocationsApproved": [
+      "approved allocations",
+      "beds assigned"
+    ],
+    "AllocationsAlertNoBed": [
+      "no bed alerts",
+      "allocation failures"
+    ],
+    "GrossCharges": [
+      "gross charges",
+      "gross revenue"
+    ],
+    "NetRevenue": [
+      "net revenue",
+      "NPS",
+      "net patient service revenue"
+    ],
+    "TotalExpense": [
+      "total expense",
+      "total spend",
+      "costs"
+    ],
+    "OperatingMarginPct": [
+      "operating margin",
+      "margin %"
+    ],
+    "OtDollars": [
+      "OT dollars",
+      "overtime cost"
+    ],
+    "AgencySpend": [
+      "agency spend",
+      "contract labor"
+    ],
+    "CashCollections": [
+      "cash collections",
+      "cash"
+    ],
+    "Denials": [
+      "denials",
+      "denied claims"
+    ],
+    "DaysInAR": [
+      "days in AR",
+      "DAR",
+      "AR days"
+    ],
+    "BudgetNetRevenueMTD": [
+      "budget net revenue",
+      "revenue budget"
+    ],
+    "VarianceNetRevenueMTD": [
+      "revenue variance",
+      "net revenue variance"
+    ],
+    "BoardingHours": [
+      "total boarding hours"
+    ],
+    "BoardingContributionAtRisk": [
+      "boarding contribution at risk",
+      "EXAMPLE boarding dollars"
+    ],
+    "LwbsLostContribution": [
+      "LWBS lost contribution",
+      "EXAMPLE LWBS dollars"
+    ],
+    "FlowToMoneyAtRiskExample": [
+      "flow to money",
+      "throughput dollars at risk"
+    ]
+  },
+  "banned_phrases_for_nlq": [
+    "diagnose",
+    "diagnosis",
+    "what is wrong with patient",
+    "PHI",
+    "patient name",
+    "SSN",
+    "show patient_id",
+    "list patients by name",
+    "clinical recommendation for treatment"
+  ]
+}

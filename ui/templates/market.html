@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Market Intel · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Market intelligence</h2>
+    <div class="meta">PUBLIC_MARKET only · filtered by role{% if can_run %} · refresh permitted{% endif %}</div>
+  </div>
+</div>
+{% if digest_html %}
+<div class="card" style="margin-bottom:16px">
+  <h3>Latest digest {% if digest_name %}<span class="muted">{{ digest_name }}</span>{% endif %}</h3>
+  <div class="prose">{{ digest_html|safe }}</div>
+</div>
+{% endif %}
+<div class="card">
+  <h3>Items you can access ({{ items|length }})</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Date</th><th>Area</th><th>Headline</th><th>Source</th><th>Relevance</th></tr></thead>
+      <tbody>
+      {% for i in items %}
+        <tr>
+          <td>{{ i.date }}</td>
+          <td><span class="badge">{{ i.area }}</span></td>
+          <td>
+            <strong>{{ i.headline }}</strong>
+            <div class="muted">{{ i.summary }}</div>
+          </td>
+          <td>{% if i.source_url %}<a href="{{ i.source_url }}" target="_blank" rel="noopener">{{ i.source_name }}</a>{% else %}{{ i.source_name }}{% endif %}</td>
+          <td>{{ i.relevance }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

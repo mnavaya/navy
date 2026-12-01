@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ po.po_number }} · PO{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Purchase order {{ po.po_number }}</h2>
+    <div class="meta">Printable / export only · <span class="badge">{{ po.status }}</span></div>
+  </div>
+  <button class="btn secondary" onclick="window.print()">Print</button>
+</div>
+<div class="error">STUB: {{ po.integration_stub.note }} — not transmitted to {{ po.supplier.name }}.</div>
+<div class="card" id="po-print">
+  <p><strong>Morut Hospital</strong> (synthetic) · Department {{ po.department_id }}</p>
+  <p>Supplier: {{ po.supplier.name }} · Issued {{ to_chicago(po.issued_at) }} by {{ po.issued_by }}</p>
+  <p>Requisition: {{ po.requisition_id }} · Total <strong>${{ '%.2f'|format(po.total_usd) }}</strong></p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>SKU</th><th>Description</th><th>Qty</th><th>Received</th><th>Unit $</th><th>Line $</th></tr></thead>
+    <tbody>
+    {% for ln in po.lines %}
+      <tr>
+        <td>{{ ln.sku }}</td><td>{{ ln.description }}</td><td>{{ ln.qty }}</td>
+        <td>{{ ln.qty_received }}</td><td>{{ '%.2f'|format(ln.unit_price) }}</td><td>{{ '%.2f'|format(ln.line_total) }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  <p class="muted">{{ po.notes }}</p>
+</div>
+{% if can_receive %}
+<div class="card" style="margin-top:16px">
+  <h3>Receive goods</h3>
+  <form method="post" action="/procurement/po/{{ po.po_number }}/receive">
+    {% for ln in po.lines %}
+      <label>{{ ln.sku }} — remaining {{ '%.2f'|format(ln.qty - ln.qty_received) }}</label>
+      <input type="number" name="qty_{{ ln.id }}" min="0" step="0.01" placeholder="qty to receive" />
+    {% endfor %}
+    <label>Note</label>
+    <input type="text" name="note" />
+    <button class="btn" type="submit" style="margin-top:10px">Record receipt</button>
+  </form>
+</div>
+{% endif %}
+{% endblock %}

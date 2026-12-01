@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Overview · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Overview</h2>
+    <div class="meta">Snapshot {{ kpis.snapshot }} · 350-bed synthetic hospital</div>
+  </div>
+</div>
+<div class="grid kpi">
+  <div class="card kpi {% if kpis.occupancy_pct >= 90 %}warn{% endif %}">
+    <div class="label">Occupancy</div>
+    <div class="value">{{ kpis.occupancy_pct }}%</div>
+    <div class="sub">{{ kpis.occupied }} / {{ kpis.total_beds }} occupied · {{ kpis.available }} free</div>
+  </div>
+  <div class="card kpi {% if kpis.boarders >= 8 %}warn{% endif %}">
+    <div class="label">Boarders</div>
+    <div class="value">{{ kpis.boarders }}</div>
+    <div class="sub">Waiting for inpatient bed</div>
+  </div>
+  <div class="card kpi">
+    <div class="label">ER visits (prior day)</div>
+    <div class="value">{{ kpis.er_visits }}</div>
+    <div class="sub">From wait-time feed</div>
+  </div>
+  <div class="card kpi {% if kpis.dtp_min and kpis.dtp_min >= 30 %}warn{% endif %}">
+    <div class="label">Door-to-provider</div>
+    <div class="value">{% if kpis.dtp_min is not none %}{{ '%.0f'|format(kpis.dtp_min) }}{% else %}—{% endif %}<span style="font-size:16px"> min</span></div>
+    <div class="sub">Latest ER hour</div>
+  </div>
+  <div class="card kpi">
+    <div class="label">LWBS (prior day)</div>
+    <div class="value">{{ kpis.lwbs }}</div>
+    <div class="sub">Left without being seen</div>
+  </div>
+  {% if can('finance.read') and kpis.net_revenue is not none %}
+  <div class="card kpi ok">
+    <div class="label">Net revenue</div>
+    <div class="value">${{ '%.2f'|format(kpis.net_revenue / 1e6) }}M</div>
+    <div class="sub">Margin {{ '%.1f'|format(kpis.margin_pct or 0) }}% · last full day</div>
+  </div>
+  {% endif %}
+</div>
+<div class="grid two" style="margin-top:16px">
+  <div class="card">{{ ward_chart|safe }}</div>
+  <div class="card">
+    {% if finance_chart %}{{ finance_chart|safe }}
+    {% else %}<h3>Finance trend</h3><p class="muted">Finance chart visible to CFO / analyst roles.</p>{% endif %}
+  </div>
+</div>
+{% endblock %}

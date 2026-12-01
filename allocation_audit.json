@@ -1,0 +1,329 @@
+{
+  "hospital": "Morut",
+  "synthetic": true,
+  "snapshot_ts": "2026-11-07T07:00:00-06:00",
+  "engine": "allocate_beds.py",
+  "n_waiting": 10,
+  "n_results": 10,
+  "counts": {
+    "proposed": 4,
+    "alert_no_bed": 2,
+    "approved": 4
+  },
+  "decisions": [
+    {
+      "encounter_id": "ENC-A1D1BE",
+      "proposed_bed_id": "BED-ICU-12",
+      "score": 165.0,
+      "risk": "high",
+      "risk_why": "icu_or_hdu_level",
+      "notes": [],
+      "status": "proposed",
+      "alternatives_top": [],
+      "n_rejected": 34
+    },
+    {
+      "encounter_id": "ENC-DFD860",
+      "decision": "alert_no_bed",
+      "rejected_sample": [
+        {
+          "bed_id": "BED-HDU-16",
+          "reasons": [
+            "equipment_missing:ventilator"
+          ]
+        },
+        {
+          "bed_id": "BED-ISO-04",
+          "reasons": [
+            "equipment_missing:ventilator",
+            "step_down_too_far"
+          ]
+        },
+        {
+          "bed_id": "BED-ISO-08",
+          "reasons": [
+            "equipment_missing:telemetry,ventilator",
+            "step_down_too_far"
+          ]
+        },
+        {
+          "bed_id": "BED-OBS-15",
+          "reasons": [
+            "equipment_missing:ventilator",
+            "step_down_too_far"
+          ]
+        },
+        {
+          "bed_id": "BED-OBS-16",
+          "reasons": [
+            "equipment_missing:ventilator",
+            "step_down_too_far"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-09",
+          "reasons": [
+            "equipment_missing:telemetry,ventilator",
+            "adult_on_peds_ward",
+            "step_down_too_far"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-10",
+          "reasons": [
+            "equipment_missing:telemetry,ventilator",
+            "adult_on_peds_ward",
+            "step_down_too_far"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-11",
+          "reasons": [
+            "equipment_missing:telemetry,ventilator",
+            "adult_on_peds_ward",
+            "step_down_too_far"
+          ]
+        }
+      ],
+      "n_rejected": 34
+    },
+    {
+      "encounter_id": "ENC-5E79A4",
+      "proposed_bed_id": "BED-HDU-16",
+      "score": 140.5,
+      "risk": "high",
+      "risk_why": "icu_or_hdu_level",
+      "notes": [],
+      "status": "proposed",
+      "alternatives_top": [
+        {
+          "bed_id": "BED-MSA-17",
+          "score": 40.5,
+          "risk": true
+        },
+        {
+          "bed_id": "BED-ISO-04",
+          "score": 28.5,
+          "risk": true
+        }
+      ],
+      "n_rejected": 31
+    },
+    {
+      "encounter_id": "ENC-EA4D17",
+      "proposed_bed_id": "BED-SUR-35",
+      "score": 136.0,
+      "risk": "low",
+      "risk_why": "home_ward_match",
+      "notes": [],
+      "status": "approved",
+      "alternatives_top": [
+        {
+          "bed_id": "BED-SUR-39",
+          "score": 136.0,
+          "risk": false
+        },
+        {
+          "bed_id": "BED-SUR-40",
+          "score": 136.0,
+          "risk": false
+        },
+        {
+          "bed_id": "BED-ORT-23",
+          "score": 71.0,
+          "risk": true
+        }
+      ],
+      "n_rejected": 16
+    },
+    {
+      "encounter_id": "ENC-BC8064",
+      "proposed_bed_id": "BED-MSA-17",
+      "score": 81.0,
+      "risk": "high",
+      "risk_why": "overflow_off_service",
+      "notes": [],
+      "status": "proposed",
+      "alternatives_top": [
+        {
+          "bed_id": "BED-ISO-04",
+          "score": 69.0,
+          "risk": true
+        },
+        {
+          "bed_id": "BED-OBS-15",
+          "score": 46.0,
+          "risk": true
+        },
+        {
+          "bed_id": "BED-OBS-16",
+          "score": 46.0,
+          "risk": true
+        }
+      ],
+      "n_rejected": 28
+    },
+    {
+      "encounter_id": "ENC-A3BF5F",
+      "proposed_bed_id": "BED-ISO-04",
+      "score": 77.5,
+      "risk": "high",
+      "risk_why": "isolation_required",
+      "notes": [],
+      "status": "proposed",
+      "alternatives_top": [],
+      "n_rejected": 30
+    },
+    {
+      "encounter_id": "ENC-8CDBCF",
+      "decision": "alert_no_bed",
+      "rejected_sample": [
+        {
+          "bed_id": "BED-ISO-08",
+          "reasons": [
+            "equipment_missing:telemetry"
+          ]
+        },
+        {
+          "bed_id": "BED-OBS-15",
+          "reasons": [
+            "isolation_mismatch"
+          ]
+        },
+        {
+          "bed_id": "BED-OBS-16",
+          "reasons": [
+            "isolation_mismatch"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-09",
+          "reasons": [
+            "isolation_mismatch",
+            "equipment_missing:telemetry",
+            "adult_on_peds_ward"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-10",
+          "reasons": [
+            "isolation_mismatch",
+            "equipment_missing:telemetry",
+            "adult_on_peds_ward"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-11",
+          "reasons": [
+            "isolation_mismatch",
+            "equipment_missing:telemetry",
+            "adult_on_peds_ward"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-12",
+          "reasons": [
+            "isolation_mismatch",
+            "equipment_missing:telemetry",
+            "adult_on_peds_ward"
+          ]
+        },
+        {
+          "bed_id": "BED-PED-13",
+          "reasons": [
+            "isolation_mismatch",
+            "equipment_missing:telemetry",
+            "adult_on_peds_ward"
+          ]
+        }
+      ],
+      "n_rejected": 30
+    },
+    {
+      "encounter_id": "ENC-037A93",
+      "proposed_bed_id": "BED-MSA-40",
+      "score": 132.0,
+      "risk": "low",
+      "risk_why": "home_ward_match",
+      "notes": [],
+      "status": "approved",
+      "alternatives_top": [
+        {
+          "bed_id": "BED-MSB-40",
+          "score": 132.0,
+          "risk": false
+        },
+        {
+          "bed_id": "BED-MSB-55",
+          "score": 132.0,
+          "risk": false
+        },
+        {
+          "bed_id": "BED-ORT-23",
+          "score": 67.0,
+          "risk": true
+        }
+      ],
+      "n_rejected": 16
+    },
+    {
+      "encounter_id": "ENC-DD506E",
+      "proposed_bed_id": "BED-MSB-40",
+      "score": 128.0,
+      "risk": "low",
+      "risk_why": "home_ward_match",
+      "notes": [],
+      "status": "approved",
+      "alternatives_top": [
+        {
+          "bed_id": "BED-MSB-55",
+          "score": 128.0,
+          "risk": false
+        },
+        {
+          "bed_id": "BED-ORT-23",
+          "score": 63.0,
+          "risk": true
+        },
+        {
+          "bed_id": "BED-ORT-24",
+          "score": 63.0,
+          "risk": true
+        }
+      ],
+      "n_rejected": 16
+    },
+    {
+      "encounter_id": "ENC-C2BA3C",
+      "proposed_bed_id": "BED-MSB-55",
+      "score": 122.5,
+      "risk": "low",
+      "risk_why": "home_ward_match",
+      "notes": [],
+      "status": "approved",
+      "alternatives_top": [
+        {
+          "bed_id": "BED-ORT-23",
+          "score": 57.5,
+          "risk": true
+        },
+        {
+          "bed_id": "BED-ORT-24",
+          "score": 57.5,
+          "risk": true
+        },
+        {
+          "bed_id": "BED-ORT-25",
+          "score": 57.5,
+          "risk": true
+        }
+      ],
+      "n_rejected": 16
+    }
+  ],
+  "note": "SYNTHETIC data. Engine does not diagnose or replace clinical judgment. High-risk allocations require authorized staff approval.",
+  "risk_counts": {
+    "high": 6,
+    "low": 4
+  }
+}

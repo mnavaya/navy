@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}Badge Access · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Badge Access</h2>
+    <div class="meta">Physical places · badge registry · access log (synthetic demo)</div>
+  </div>
+  {% if can_log %}<a class="btn secondary" href="/badges/log">Full access log</a>{% endif %}
+</div>
+
+{% if flash %}<div class="card" style="border-color:#2a9d8f;margin-bottom:12px"><strong>{{ flash }}</strong></div>{% endif %}
+{% if err %}<div class="error" style="margin-bottom:12px">{{ err }}</div>{% endif %}
+
+<div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+  <div class="card">
+    <h3>Places</h3>
+    <table class="data">
+      <thead><tr><th>Place</th><th>Zone</th><th>Min clr</th><th>Roles</th><th>Active</th>{% if can_places %}<th></th>{% endif %}</tr></thead>
+      <tbody>
+      {% for p in places %}
+        <tr>
+          <td><strong>{{ p.name }}</strong><br/><span class="muted">{{ p.id }}</span></td>
+          <td>{{ p.zone_level }}</td>
+          <td>{{ p.min_clearance }} ({{ clearance_labels.get(p.min_clearance, "?") }})</td>
+          <td class="muted">{% if p.required_roles %}{{ p.required_roles|join(", ") }}{% else %}—{% endif %}</td>
+          <td>{% if p.active %}yes{% else %}no{% endif %}</td>
+          {% if can_places %}
+          <td>
+            <details>
+              <summary>Edit</summary>
+              <form method="post" action="/badges/places/{{ p.id }}/update" style="margin-top:8px">
+                <label>Name</label>
+                <input name="name" value="{{ p.name }}" />
+                <label>Zone</label>
+                <select name="zone_level">
+                  {% for z in zone_levels %}<option value="{{ z }}" {% if z==p.zone_level %}selected{% endif %}>{{ z }}</option>{% endfor %}
+                </select>
+                <label>Min clearance</label>
+                <select name="min_clearance">
+                  {% for k,v in clearance_labels.items() %}<option value="{{ k }}" {% if k==p.min_clearance %}selected{% endif %}>{{ k }} — {{ v }}</option>{% endfor %}
+                </select>
+                <label>Required roles (comma)</label>
+                <input name="required_roles" value="{{ p.required_roles|join(', ') }}" />
+                <label>Active</label>
+                <select name="active"><option value="1" {% if p.active %}selected{% endif %}>yes</option><option value="0" {% if not p.active %}selected{% endif %}>no</option></select>
+                <button class="btn sm" type="submit">Save</button>
+              </form>
+            </details>
+          </td>
+          {% endif %}
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>Badge registry</h3>
+    {% if can_manage %}
+    <form method="post" action="/badges/issue" class="filters" style="border:none;padding:0;margin-bottom:12px">
+      <div><label>Badge ID</label><input name="badge_id" placeholder="BADGE-XXXX" required /></div>
+      <div><label>Username</label><input name="username" placeholder="ops_demo" required /></div>
+      <div><label>Clearance</label>
+        <select name="clearance">{% for k,v in clearance_labels.items() %}<option value="{{ k }}">{{ k }} — {{ v }}</option>{% endfor %}</select>
+      </div>
+      <div><label>PIN (optional)</label><input name="pin" type="password" autocomplete="new-password" /></div>
+      <div style="flex:0"><label>&nbsp;</label><button class="btn" type="submit">Issue</button></div>
+    </form>
+    {% endif %}
+    <table class="data">
+      <thead><tr><th>Badge</th><th>User</th><th>Clr</th><th>Status</th><th>Last seen</th>{% if can_manage %}<th></th>{% endif %}</tr></thead>
+      <tbody>
+      {% for b in registry %}
+        <tr>
+          <td><code>{{ b.badge_id }}</code>{% if b.has_pin %} <span class="badge">PIN</span>{% endif %}</td>
+          <td>{{ b.username }}</td>
+          <td>{{ b.clearance }}</td>
+          <td>{{ b.status }}</td>
+          <td class="muted">{% if b.last_seen %}{{ to_chicago(b.last_seen) }}{% else %}—{% endif %}</td>
+          {% if can_manage %}
+          <td style="white-space:nowrap">
+            {% if b.status == 'active' %}
+            <form method="post" action="/badges/{{ b.badge_id }}/lost" style="display:inline"><button class="btn secondary sm" type="submit">Lost</button></form>
+            <form method="post" action="/badges/{{ b.badge_id }}/revoke" style="display:inline"><button class="btn danger sm" type="submit">Revoke</button></form>
+            {% else %}
+            <form method="post" action="/badges/{{ b.badge_id }}/reactivate" style="display:inline"><button class="btn sm" type="submit">Reactivate</button></form>
+            {% endif %}
+          </td>
+          {% endif %}
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% if can_simulate %}
+<div class="card" style="margin-top:16px">
+  <h3>Simulate badge tap (demo)</h3>
+  <form method="post" action="/badges/simulate" class="filters" style="border:none;padding:0">
+    <div><label>Badge ID</label>
+      <select name="badge_id">{% for b in registry %}<option value="{{ b.badge_id }}">{{ b.badge_id }} ({{ b.username }})</option>{% endfor %}</select>
+    </div>
+    <div><label>Place</label>
+      <select name="place_id">{% for p in places %}<option value="{{ p.id }}">{{ p.name }} ({{ p.zone_level }})</option>{% endfor %}</select>
+    </div>
+    <div style="flex:0"><label>&nbsp;</label><button class="btn" type="submit">Tap</button></div>
+  </form>
+</div>
+{% endif %}
+
+{% if can_log %}
+<div class="card" style="margin-top:16px">
+  <h3>Recent access log <span class="muted">(poll 8s)</span></h3>
+  <div id="badge-events"
+       hx-get="/badges/log/partial"
+       hx-trigger="load, every 8s"
+       hx-swap="innerHTML">
+    {% include "partials/badge_events.html" %}
+  </div>
+</div>
+{% endif %}
+{% endblock %}

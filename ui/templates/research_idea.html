@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{{ idea.id }} · Research &amp; Innovation · Morut{% endblock %}
+{% block content %}
+{% include "_research_head.html" %}
+<p><a href="/research">← Idea board</a></p>
+<div class="card"><h3>{{ idea.id }} · {{ idea.title }}{% if idea.example %}<span class="rs-example">EXAMPLE</span>{% endif %}</h3>
+<p>{{ idea.description }}</p>
+<p class="rs-small">{{ idea.division }} · {{ idea.category }} · <span class="badge">{{ idea.status }}</span> · Owner: {{ idea.owner or 'Unassigned' }} · Submitted by {{ idea.created_by }} · Impact {{ idea.impact or '—' }} · Effort {{ idea.effort or '—' }} · {{ idea.votes }} vote(s) · Priority {{ idea.priority if idea.priority is not none else '—' }}</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+{% if can_contribute %}<form method="post" action="/research/ideas/{{ idea.id }}/vote"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="btn {{ 'secondary' if idea.voted else '' }} sm">{{ '▲ Remove my vote' if idea.voted else '▲ Vote' }}</button></form>{% endif %}
+<a class="btn secondary sm" href="/research/ideas/{{ idea.id }}/brief">Generate innovation brief</a></div></div>
+<div class="grid two" style="margin-top:16px">
+<div class="card"><h3>Comments</h3>{% for c in comments %}<div class="rs-item"><strong>{{ c.author }}</strong> <span class="rs-small">{{ to_chicago(c.ts) }}</span><p style="margin:6px 0 0">{{ c.body }}</p></div>{% else %}<p>No comments yet.</p>{% endfor %}
+{% if can_contribute %}<form class="rs-form" method="post" action="/research/ideas/{{ idea.id }}/comment"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><label for="c-body">Add a comment</label><textarea id="c-body" name="body" maxlength="1000" required></textarea><button class="btn sm" style="margin-top:10px">Post comment</button></form>{% endif %}</div>
+<div class="card"><h3>Status history</h3>{% for h in history %}<div class="rs-item"><span class="badge">{{ h.to_status }}</span> <span class="rs-small">{{ 'from '~h.from_status~' · ' if h.from_status }}{{ h.actor }} · {{ to_chicago(h.ts) }}</span>{% if h.note %}<p class="rs-small" style="margin:4px 0 0">{{ h.note }}</p>{% endif %}</div>{% endfor %}</div></div>
+<div class="card" style="margin-top:16px"><h3>Linked research</h3>{% for w in watch %}<div class="rs-item"><strong>{{ w.title }}</strong> <span class="rs-ev {{ w.evidence|replace(' ','-') }}">{{ w.evidence }}</span><div class="rs-small">{{ w.evidence_note }}</div></div>{% else %}<p>None linked yet. <a href="/research/watchlist">Add one in the watchlist.</a></p>{% endfor %}</div>
+{% if can_manage %}<div class="rs-forms">
+<form class="card rs-form" method="post" action="/research/ideas/{{ idea.id }}/score"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><h3>Score &amp; owner</h3>
+<label for="s-i">Impact (1–5)</label><input id="s-i" name="impact" type="number" min="1" max="5" value="{{ idea.impact or '' }}" required>
+<label for="s-e">Effort (1–5)</label><input id="s-e" name="effort" type="number" min="1" max="5" value="{{ idea.effort or '' }}" required>
+<label for="s-o">Owner (role or team, not a person's contact details)</label><input id="s-o" name="owner" maxlength="60" value="{{ idea.owner or '' }}"><button class="btn" style="margin-top:12px">Save score</button></form>
+<form class="card rs-form" method="post" action="/research/ideas/{{ idea.id }}/status"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><h3>Move status</h3>
+{% if idea.allowed_next %}<label for="t-s">Next status</label><select id="t-s" name="status">{% for s in idea.allowed_next %}<option>{{ s }}</option>{% endfor %}</select>
+<label for="t-n">Reason (optional)</label><textarea id="t-n" name="note" maxlength="400"></textarea><p class="rs-small">Status is a planning label. Adopting an idea never approves clinical use; that needs qualified review.</p><button class="btn" style="margin-top:8px">Update status</button>{% else %}<p>Adopted ideas are final. Raise a new idea for follow-on work.</p>{% endif %}</form></div>{% endif %}
+{% endblock %}

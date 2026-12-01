@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}{{ req.id }} · Procurement{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>{{ req.id }} — {{ req.title }}</h2>
+    <div class="meta">{{ req.department_id }} · requester {{ req.requester }} ·
+      <span class="badge">{{ req.status }}</span>
+      {% if req.needs_admin %}<span class="badge high">needs admin (&gt;${{ threshold|int }})</span>{% endif %}
+    </div>
+  </div>
+  <a class="btn secondary" href="/procurement">Back</a>
+</div>
+{% if req.rejection_reason %}
+<div class="error">Rejected: {{ req.rejection_reason }} — edit lines and resubmit.</div>
+{% endif %}
+<div class="grid two">
+  <div class="card">
+    <h3>Lines · total ${{ '%.2f'|format(req.total_usd) }}</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>SKU</th><th>Description</th><th>Supplier</th><th>Qty</th><th>Price</th><th>Total</th>{% if can_edit %}<th></th>{% endif %}</tr></thead>
+      <tbody>
+      {% for ln in req.lines %}
+        <tr>
+          <td>{{ ln.sku }}</td><td>{{ ln.description }}</td><td>{{ ln.supplier_id }}</td>
+          <td>{{ ln.qty }}</td><td>${{ '%.2f'|format(ln.unit_price) }}</td><td>${{ '%.2f'|format(ln.line_total) }}</td>
+          {% if can_edit %}
+          <td>
+            <form method="post" action="/procurement/req/{{ req.id }}/remove_line">
+              <input type="hidden" name="line_id" value="{{ ln.id }}" />
+              <button class="btn danger sm" type="submit">Remove</button>
+            </form>
+          </td>
+          {% endif %}
+        </tr>
+      {% else %}<tr><td colspan="6" class="muted">No lines</td></tr>{% endfor %}
+      </tbody>
+    </table></div>
+    {% if can_edit %}
+    <form method="post" action="/procurement/req/{{ req.id }}/add_line" class="filters" style="margin-top:12px;border:none;box-shadow:none;padding:0">
+      <div style="flex:2"><label>EXAMPLE catalog item</label>
+        <select name="sku" required>
+          {% for c in catalog %}<option value="{{ c.sku }}">{{ c.label }}</option>{% endfor %}
+        </select>
+      </div>
+      <div><label>Qty</label><input type="number" name="qty" value="1" min="0.01" step="0.01" required /></div>
+      <div style="flex:0"><label>&nbsp;</label><button class="btn" type="submit">Add line</button></div>
+    </form>
+    {% endif %}
+    {% if can_submit %}
+    <form method="post" action="/procurement/req/{{ req.id }}/submit" style="margin-top:12px">
+      <button class="btn success" type="submit" data-confirm="Submit for department approval?">Submit</button>
+    </form>
+    {% endif %}
+  </div>
+  <div class="card">
+    <h3>Budget ({{ budget.year_month }})</h3>
+    <p>Budget ${{ '%.0f'|format(budget.budget_usd) }} · spent ${{ '%.0f'|format(budget.spent_usd) }} · remaining <strong>${{ '%.0f'|format(budget.remaining_usd) }}</strong></p>
+    <h3>Approvals</h3>
+    <ul class="muted">
+      <li>Dept: {{ req.dept_approved_by or '—' }} {% if req.dept_approved_at %}· {{ to_chicago(req.dept_approved_at) }}{% endif %}</li>
+      <li>Finance: {{ req.finance_approved_by or '—' }} {% if req.finance_approved_at %}· {{ to_chicago(req.finance_approved_at) }}{% endif %}</li>
+      <li>Admin: {{ req.admin_approved_by or '—' }} {% if req.admin_approved_at %}· {{ to_chicago(req.admin_approved_at) }}{% endif %}</li>
+    </ul>
+    {% if req.po_number %}<p>PO: <a href="/procurement/po/{{ req.po_number }}">{{ req.po_number }}</a></p>{% endif %}
+    <div class="actions" style="margin-top:12px">
+      {% if can_dept %}
+      <form method="post" action="/procurement/req/{{ req.id }}/approve"><input type="hidden" name="level" value="dept" />
+        <button class="btn success" type="submit">Dept approve</button></form>
+      {% endif %}
+      {% if can_fin %}
+      <form method="post" action="/procurement/req/{{ req.id }}/approve"><input type="hidden" name="level" value="finance" />
+        <button class="btn success" type="submit">Finance approve</button></form>
+      {% endif %}
+      {% if can_adm %}
+      <form method="post" action="/procurement/req/{{ req.id }}/approve"><input type="hidden" name="level" value="admin" />
+        <button class="btn success" type="submit">Admin approve → PO</button></form>
+      {% endif %}
+    </div>
+    {% if can_reject %}
+    <form method="post" action="/procurement/req/{{ req.id }}/reject" style="margin-top:14px">
+      <label>Reject reason</label>
+      <input type="text" name="reason" required />
+      <button class="btn danger" type="submit" style="margin-top:8px">Reject / return</button>
+    </form>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

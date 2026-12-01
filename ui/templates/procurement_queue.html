@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Approval queue · Morut{% endblock %}
+{% block content %}
+<div class="topbar"><div><h2>Procurement approval queue</h2><div class="meta">Segregation of duties: you cannot approve your own request</div></div></div>
+<div class="card">
+  <div class="table-wrap"><table>
+    <thead><tr><th>ID</th><th>Dept</th><th>Title</th><th>Requester</th><th>Total</th><th>Stage</th><th></th></tr></thead>
+    <tbody>
+    {% for r in queue %}
+      <tr>
+        <td>{{ r.id }}</td><td>{{ r.department_id }}</td><td>{{ r.title }}</td><td>{{ r.requester }}</td>
+        <td>${{ '%.2f'|format(r.total_usd) }}{% if r.needs_admin %} <span class="badge high">admin</span>{% endif %}</td>
+        <td><span class="badge pending">{{ r.queue }}</span></td>
+        <td><a class="btn sm" href="/procurement/req/{{ r.id }}">Open</a></td>
+      </tr>
+    {% else %}<tr><td colspan="7" class="muted">Queue empty</td></tr>{% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endblock %}

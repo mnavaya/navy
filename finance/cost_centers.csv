@@ -1,0 +1,16 @@
+cost_center_id,name,type,maps_to_ward
+CC-ER,Emergency Department,clinical,ER
+CC-CAS,Casualty,clinical,Casualty
+CC-OPD,OPD Medicine,clinical,OPD Medicine
+CC-ICU,ICU,clinical,ICU
+CC-HDU,HDU/Stepdown,clinical,HDU/Stepdown
+CC-MSA,MedSurg A,clinical,MedSurg A
+CC-MSB,MedSurg B,clinical,MedSurg B
+CC-SUR,Surgical,clinical,Surgical
+CC-CAR,Cardiology/Telemetry,clinical,Cardiology/Telemetry
+CC-ISO,Isolation,clinical,Isolation
+CC-OBS,Observation,clinical,Observation
+CC-ORT,Orthopedics,clinical,Orthopedics
+CC-PED,Pediatrics,clinical,Pediatrics
+CC-PHARM,Pharmacy,ancillary,
+CC-ADM,Admin/Overhead,overhead,

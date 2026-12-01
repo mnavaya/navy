@@ -1,0 +1,25 @@
+{
+  "_comment": "PUBLIC/MARKET data config. Morut is synthetic; fill market/region and competitors when a real market is chosen.",
+  "market": {"region": "US (national)", "state": "", "metro_cbsa": "", "counties": []},
+  "competitors": [],
+  "service_lines_of_interest": ["cardiology", "orthopedics", "oncology", "emergency", "behavioral health"],
+  "keywords": {
+    "competitor": ["merger", "acquisition", "affiliation", "service line", "hospital closure"],
+    "payer": ["OPPS", "IPPS", "Physician Fee Schedule", "Medicaid", "Medicare Advantage", "340B"],
+    "regulatory": ["price transparency", "EMTALA", "site-neutral", "conditions of participation"]
+  },
+  "live_sources": {
+    "federal_register_api": "https://www.federalregister.gov/api/v1/documents.json",
+    "federal_register_agencies": ["centers-for-medicare-medicaid-services", "food-and-drug-administration"],
+    "openfda_shortages_api": "https://api.fda.gov/drug/shortages.json",
+    "fda_shortage_page": "https://dsp.accessdata.fda.gov/scripts/drugshortages/default.cfm"
+  },
+  "reference_urls": {
+    "cms_newsroom": "https://www.cms.gov/about-cms/contact/newsroom",
+    "census_popest": "https://www.census.gov/programs-surveys/popest.html",
+    "ashp_shortages": "https://www.ashp.org/drug-shortages/current-shortages",
+    "hhs_press": "https://www.hhs.gov/press-room/index.html"
+  },
+  "lookback_days": 14,
+  "max_live_items_per_source": 5
+}

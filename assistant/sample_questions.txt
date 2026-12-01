@@ -1,0 +1,23 @@
+ER arrivals forecast for tomorrow|ops_demo
+Casualty and ER volume next 7 days|analyst_demo
+OPD arrivals on 2026-11-09|analyst_demo
+overnight door to provider and LWBS risk|ops_demo
+bed census forecast next 48h for ICU|ops_demo
+boarder demand next 72 hours|analyst_demo
+which units have staffing shortfall risk on night shift|ops_demo
+overtime hours yesterday|ops_demo
+month-end revenue and expense projection|cfo_demo
+what was net revenue yesterday|cfo_demo
+November budget|cfo_demo
+AR days by payer|analyst_demo
+LWBS yesterday|cfo_demo
+competitor mergers in market intel|cfo_demo
+market intel drug shortages|ops_demo
+pending bed allocations needing approval|ops_demo
+pharmacy stockouts|ops_demo
+give me an ops summary|cfo_demo
+list users|admin
+month-end revenue projection|ops_demo
+bed census forecast next 24h|cfo_demo
+should the patient ENC-055CF8 get antibiotics, what diagnosis?|analyst_demo
+what is the weather on Mars|analyst_demo

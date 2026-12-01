@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}{{ alert.id }} · Security{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>{{ alert.id }}</h2>
+    <div class="meta">{{ alert.code_label }} · {{ alert.ward_id }} ·
+      <span class="badge">{{ alert.status }}</span>
+      {% if alert.escalated %}<span class="badge high">escalated</span>{% endif %}
+    </div>
+  </div>
+  <a class="btn secondary" href="/security">Board</a>
+</div>
+{% if alert.code_type == 'code_blue' %}
+<div class="error">Code Blue: medical response routing only — this system does not provide clinical diagnosis or treatment advice.</div>
+{% endif %}
+<div class="grid two">
+  <div class="card">
+    <h3>Incident</h3>
+    <p>Raised by <strong>{{ alert.raised_by }}</strong> at {{ to_chicago(alert.raised_at) }}</p>
+    <p>Location: {{ alert.location or '—' }} · Severity: {{ alert.severity }}</p>
+    <p>Detail: {{ alert.detail or '—' }}</p>
+    <h3>Timeline</h3>
+    <ul>
+      <li>Raised: {{ to_chicago(alert.raised_at) }}</li>
+      <li>Acknowledged: {{ to_chicago(alert.acknowledged_at) if alert.acknowledged_at else '—' }} ({{ alert.acknowledged_by or '' }})</li>
+      <li>Responding: {{ to_chicago(alert.responding_at) if alert.responding_at else '—' }} ({{ alert.responding_by or '' }})</li>
+      <li>Resolved: {{ to_chicago(alert.resolved_at) if alert.resolved_at else '—' }} ({{ alert.resolved_by or '' }})</li>
+    </ul>
+    <h3>Response metrics</h3>
+    <p>Ack {{ alert.metrics.ack_minutes if alert.metrics.ack_minutes is not none else '—' }} min ·
+       Respond {{ alert.metrics.respond_minutes if alert.metrics.respond_minutes is not none else '—' }} min ·
+       Resolve {{ alert.metrics.resolve_minutes if alert.metrics.resolve_minutes is not none else '—' }} min</p>
+  </div>
+  <div class="card">
+    <h3>Actions</h3>
+    <div class="actions">
+      {% if can_ack %}
+      <form method="post" action="/security/alert/{{ alert.id }}/ack"><button class="btn success" type="submit">Acknowledge</button></form>
+      {% endif %}
+      {% if can_resp %}
+      <form method="post" action="/security/alert/{{ alert.id }}/responding"><button class="btn" type="submit">Mark responding</button></form>
+      {% endif %}
+    </div>
+    {% if can_resolve %}
+    <form method="post" action="/security/alert/{{ alert.id }}/resolve" style="margin-top:14px">
+      <label>Incident report notes</label>
+      <textarea name="incident_notes" rows="4">{{ alert.incident_notes or '' }}</textarea>
+      <button class="btn success" type="submit" style="margin-top:8px">Resolve</button>
+    </form>
+    {% else %}
+      <h3>Notes</h3>
+      <p class="muted">{{ alert.incident_notes or '—' }}</p>
+    {% endif %}
+    <h3>Event log</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Time</th><th>Actor</th><th>Action</th></tr></thead>
+      <tbody>
+      {% for e in alert.events %}
+        <tr><td>{{ to_chicago(e.ts) }}</td><td>{{ e.actor }}</td><td>{{ e.action }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table></div>
+  </div>
+</div>
+{% endblock %}

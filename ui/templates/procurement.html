@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block title %}Procurement · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Procurement</h2>
+    <div class="meta">{{ disclaimer }}</div>
+  </div>
+  <div class="actions">
+    {% if can('procurement.request') %}
+    <a class="btn" href="/procurement/new">New requisition</a>
+    {% endif %}
+    <a class="btn secondary" href="/procurement/queue">Approval queue</a>
+  </div>
+</div>
+{% if queue %}
+<div class="card" style="margin-bottom:16px">
+  <h3>Your approval queue ({{ queue|length }})</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>ID</th><th>Dept</th><th>Title</th><th>Total</th><th>Queue</th><th></th></tr></thead>
+    <tbody>
+    {% for r in queue %}
+      <tr>
+        <td><a href="/procurement/req/{{ r.id }}">{{ r.id }}</a></td>
+        <td>{{ r.department_id }}</td><td>{{ r.title }}</td>
+        <td>${{ '%.2f'|format(r.total_usd) }}{% if r.needs_admin %} <span class="badge high">&gt;${{ threshold|int }}</span>{% endif %}</td>
+        <td><span class="badge pending">{{ r.queue }}</span></td>
+        <td><a class="btn sm" href="/procurement/req/{{ r.id }}">Review</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endif %}
+{% if dash %}
+<div class="grid kpi" style="margin-bottom:16px">
+  <div class="card kpi"><div class="label">Open POs</div><div class="value">{{ dash.open_pos|length }}</div></div>
+  <div class="card kpi"><div class="label">Pending submitted</div><div class="value">{{ dash.pending_counts.get('submitted', 0) }}</div></div>
+  <div class="card kpi"><div class="label">Awaiting finance</div><div class="value">{{ dash.pending_counts.get('dept_approved', 0) }}</div></div>
+  <div class="card kpi"><div class="label">Awaiting admin</div><div class="value">{{ dash.pending_counts.get('finance_approved', 0) }}</div></div>
+</div>
+<div class="grid two" style="margin-bottom:16px">
+  <div class="card">
+    <h3>Spend vs budget (month)</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Dept</th><th>Budget</th><th>Spent</th><th>Left</th><th>%</th></tr></thead>
+      <tbody>
+      {% for b in dash.budgets %}
+        <tr>
+          <td>{{ b.department_id }}</td>
+          <td>${{ '%.0f'|format(b.budget_usd) }}</td>
+          <td>${{ '%.0f'|format(b.spent_usd) }}</td>
+          <td>${{ '%.0f'|format(b.remaining_usd) }}</td>
+          <td>{% if b.pct_used is not none %}{{ b.pct_used }}%{% else %}—{% endif %}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table></div>
+  </div>
+  <div class="card">
+    <h3>Supplier spend (EXAMPLE POs)</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Supplier</th><th>POs</th><th>Spend</th></tr></thead>
+      <tbody>
+      {% for s in dash.supplier_spend %}
+        <tr><td>{{ s.supplier_id }}</td><td>{{ s.n }}</td><td>${{ '%.0f'|format(s.spend or 0) }}</td></tr>
+      {% else %}<tr><td colspan="3" class="muted">No POs yet</td></tr>{% endfor %}
+      </tbody>
+    </table></div>
+    <p class="muted">Integration stub: {{ dash.integration_stub }}</p>
+  </div>
+</div>
+{% if dash.open_pos %}
+<div class="card" style="margin-bottom:16px">
+  <h3>Open purchase orders</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>PO</th><th>Dept</th><th>Supplier</th><th>Total</th><th>Status</th></tr></thead>
+    <tbody>
+    {% for p in dash.open_pos %}
+      <tr>
+        <td><a href="/procurement/po/{{ p.po_number }}">{{ p.po_number }}</a></td>
+        <td>{{ p.department_id }}</td><td>{{ p.supplier_id }}</td>
+        <td>${{ '%.2f'|format(p.total_usd) }}</td>
+        <td><span class="badge">{{ p.status }}</span></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endif %}
+{% endif %}
+<div class="card">
+  <h3>Requisitions</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>ID</th><th>Dept</th><th>Title</th><th>Requester</th><th>Total</th><th>Status</th><th>PO</th></tr></thead>
+    <tbody>
+    {% for r in my_reqs %}
+      <tr>
+        <td><a href="/procurement/req/{{ r.id }}">{{ r.id }}</a></td>
+        <td>{{ r.department_id }}</td><td>{{ r.title }}</td><td>{{ r.requester }}</td>
+        <td>${{ '%.2f'|format(r.total_usd) }}</td>
+        <td><span class="badge">{{ r.status }}</span></td>
+        <td>{% if r.po_number %}<a href="/procurement/po/{{ r.po_number }}">{{ r.po_number }}</a>{% else %}—{% endif %}</td>
+      </tr>
+    {% else %}<tr><td colspan="7" class="muted">None yet</td></tr>{% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endblock %}

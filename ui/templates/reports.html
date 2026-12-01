@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}Reports · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Report library</h2>
+    <div class="meta">Ops &amp; CFO briefs, charts, market digests, forecasts — filtered by your role</div>
+  </div>
+</div>
+<form class="filters card" method="get" action="/reports">
+  <div>
+    <label>Search</label>
+    <input type="search" name="q" value="{{ q }}" placeholder="headline, filename…" />
+  </div>
+  <div>
+    <label>Type</label>
+    <select name="kind">
+      <option value="">All types</option>
+      {% for k in kinds %}
+        <option value="{{ k }}" {% if kind == k %}selected{% endif %}>{{ k }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div>
+    <label>Date (YYYY-MM-DD)</label>
+    <input type="text" name="date" value="{{ date }}" placeholder="2026-11-04" />
+  </div>
+  <div style="flex:0">
+    <label>&nbsp;</label>
+    <button class="btn" type="submit">Filter</button>
+  </div>
+</form>
+
+<div class="grid two" style="margin-top:16px">
+  <div class="card">
+    <h3>{{ items|length }} reports</h3>
+    <div class="report-list">
+      {% for i in items %}
+        <div class="report-item {% if selected and selected.path == i.path %}active{% endif %}">
+          <div>
+            <a href="/reports/view?path={{ i.path }}"><strong>{{ i.title }}</strong></a>
+            <div class="muted"><span class="badge">{{ i.kind }}</span> {{ i.name }}{% if i.date %} · {{ i.date }}{% endif %}</div>
+          </div>
+          <div class="actions">
+            <a class="btn ghost sm" href="/reports/download?path={{ i.path }}">Download</a>
+          </div>
+        </div>
+      {% else %}
+        <p class="muted">No reports match your filters / role.</p>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="card">
+    {% if selected %}
+      <h3>{{ selected.title }}
+        <a class="btn ghost sm" href="/reports/download?path={{ selected.path }}" style="float:right">Download</a>
+      </h3>
+      <p class="muted">{{ selected.path }}</p>
+      {% if selected.image or selected.ext == '.png' or selected.ext == '.jpg' %}
+        <img class="img-preview" src="/reports/image?path={{ selected.path }}" alt="{{ selected.title }}" />
+      {% elif body_html %}
+        <div class="prose">{{ body_html|safe }}</div>
+      {% else %}
+        <p class="muted">Preview not available for this file type. Use Download.</p>
+      {% endif %}
+    {% else %}
+      <h3>Preview</h3>
+      <p class="muted">Select a report to preview markdown, CSV tables, or charts.</p>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

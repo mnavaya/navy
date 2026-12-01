@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Brief {{ b.id }} · Morut{% endblock %}
+{% block content %}
+<style>.brief{max-width:820px}.brief h2{margin:0 0 4px}.brief h3{margin:18px 0 6px;border-bottom:1px solid #d9e1ef;padding-bottom:4px}.brief li{margin:4px 0}.brief .meta{font-size:12px;color:#66738c}@media print{.sidebar,.banner,.noprint{display:none!important}}</style>
+<p class="noprint"><a href="/research/ideas/{{ b.id }}">← {{ b.id }}</a> · <a href="/research/ideas/{{ b.id }}/brief?format=md">Download Markdown</a> · <a href="#" onclick="window.print();return false">Print</a></p>
+<div class="card brief">
+<div class="meta">Morut · Innovation brief · generated {{ b.generated }} (America/Chicago)</div>
+<h2>{{ b.title }}{% if b.example %}<span class="rs-example" style="background:#fff4d6;border-radius:6px;padding:1px 7px;font-size:10px;margin-left:6px">EXAMPLE</span>{% endif %}</h2>
+<div class="meta">{{ b.id }} · {{ b.division }} · {{ b.category }} · Status: {{ b.status }} · Owner: {{ b.owner }} · {{ b.score }}</div>
+<h3>1. Problem</h3><p>{{ b.problem }}</p>
+<h3>2. Proposed approach</h3><p>{{ b.approach }}</p>
+<h3>3. Data needed</h3><ul>{% for x in b.data %}<li>{{ x }}</li>{% endfor %}</ul>
+<h3>4. Risks (privacy and clinical safety first)</h3><ul>{% for x in b.risks %}<li>{{ x }}</li>{% endfor %}</ul>
+<h3>5. Success metrics</h3><ul>{% for x in b.metrics %}<li>{{ x }}</li>{% endfor %}</ul>
+<h3>6. Next steps</h3><ul>{% for x in b.next_steps %}<li>{{ x }}</li>{% endfor %}</ul>
+<h3>Linked research</h3><ul>{% for s in b.sources %}<li>{{ s.id }} · {{ s.title }} ({{ s.evidence }})</li>{% else %}<li>None yet</li>{% endfor %}</ul>
+<p class="meta">{{ b.disclaimer }}</p></div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}New requisition · Morut{% endblock %}
+{% block content %}
+<div class="topbar"><div><h2>New requisition</h2><div class="meta">{{ disclaimer }}</div></div></div>
+<div class="card">
+  <form method="post" action="/procurement/new">
+    <label>Title</label>
+    <input type="text" name="title" required placeholder="e.g. Weekly produce &amp; protein" />
+    <label>Department</label>
+    <select name="department_id" required>
+      {% for d in departments %}
+        <option value="{{ d.id }}" {% if dept==d.id %}selected{% endif %}>{{ d.name }}</option>
+      {% endfor %}
+    </select>
+    <label>Notes</label>
+    <textarea name="notes" rows="3"></textarea>
+    <div style="margin-top:14px"><button class="btn" type="submit">Create draft</button>
+      <a class="btn ghost" href="/procurement">Cancel</a></div>
+  </form>
+  {% if user.department %}
+  <p class="muted" style="margin-top:12px">Your department: <strong>{{ user.department }}</strong>. Catalog is restricted by department category (e.g. Kitchen → food via Sysco EXAMPLE).</p>
+  {% endif %}
+</div>
+{% endblock %}

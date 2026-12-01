@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Assistant · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Ops assistant</h2>
+    <div class="meta">Role enforced via assistant/ask.py --user {{ user.username }}</div>
+  </div>
+</div>
+<div class="card">
+  <div class="chat">
+    {% for turn in history %}
+      <div class="bubble q"><strong>You</strong><div>{{ turn.q }}</div></div>
+      <div class="bubble a"><strong>Assistant</strong><div class="prose" style="white-space:pre-wrap">{{ turn.a }}</div></div>
+    {% else %}
+      <p class="muted">Ask an operational or finance question appropriate to your role.</p>
+    {% endfor %}
+  </div>
+  <form method="post" action="/assistant/ask" style="margin-top:16px; display:flex; gap:10px">
+    <input type="text" name="question" placeholder="e.g. How many boarders today?" required style="flex:1" />
+    <button class="btn" type="submit">Ask</button>
+  </form>
+</div>
+{% endblock %}

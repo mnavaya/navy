@@ -1,0 +1,135 @@
+{
+ "log": {
+  "2026-11-06": {
+   "tmpl": "2026-10-30",
+   "edc": [
+    139,
+    125
+   ],
+   "opd": [
+    249,
+    235
+   ],
+   "scale": 1.112,
+   "scale_opd": 1.06,
+   "den": 231364,
+   "ot_by_cc": {
+    "CC-PED": 897,
+    "CC-ISO": 640,
+    "CC-ER": 624,
+    "CC-CAS": 616
+   },
+   "ph": {
+    "CC-MSB": 14992.0,
+    "CC-MSA": 13268.0,
+    "CC-SUR": 8082.0
+   }
+  }
+ },
+ "partial": {
+  "date": "2026-11-07",
+  "is_partial_day": 1,
+  "net_revenue": 769875.99,
+  "total_expense": 740782.8,
+  "operating_margin_pct": 3.8,
+  "labor_as_pct_of_nps": 13.48,
+  "ot_dollars": 2277.6,
+  "boarding_hours": 41.2,
+  "boarding_contribution_impact": 7622.0,
+  "boarding_rate_note": "EXAMPLE planning rate $185/boarded-hour \u2014 not billed revenue",
+  "lwbs_count": 0,
+  "lwbs_estimated_lost_contribution": 0.0,
+  "lwbs_rate_note": "EXAMPLE planning rate $420/LWBS \u2014 not billed revenue",
+  "cash_collections": 309376.28
+ },
+ "frac": 0.30708661417322836,
+ "boarders": 10,
+ "longest": 8.0,
+ "ot_partial_by_cc": {
+  "CC-PED": 382,
+  "CC-ICU": 351,
+  "CC-ER": 296,
+  "CC-HDU": 273,
+  "CC-CAS": 242,
+  "CC-CAR": 187,
+  "CC-ORT": 156,
+  "CC-OBS": 140,
+  "CC-SUR": 125,
+  "CC-ISO": 78,
+  "CC-MSA": 23,
+  "CC-MSB": 23
+ },
+ "mtd": {
+  "net": 66524024.099999994,
+  "exp": 64401019.470000006,
+  "margin": 3.2,
+  "ot": 146335.80000000002,
+  "cash": 23799502.970000003,
+  "board_imp": 573500.0,
+  "lwbs": 83,
+  "lwbs_imp": 34860.0,
+  "den": 5884424.5200000005,
+  "bud_net": 42180200.15,
+  "bud_exp": 38320345.17,
+  "bud_margin": 9.2
+ },
+ "gaps": {
+  "CC-ADM": -20624575,
+  "CC-HDU": -332265,
+  "CC-PHARM": -68644,
+  "CC-ORT": 290166,
+  "CC-OPD": 342818,
+  "CC-ICU": 576866,
+  "CC-PED": 840537,
+  "CC-CAS": 885109,
+  "CC-SUR": 1123521,
+  "CC-ER": 1476029,
+  "CC-ISO": 1483197,
+  "CC-OBS": 2069597,
+  "CC-CAR": 2936001,
+  "CC-MSA": 2998828,
+  "CC-MSB": 4265964
+ },
+ "gaps13": {
+  "CC-ER": 603305,
+  "CC-CAS": 389507,
+  "CC-OPD": 133243,
+  "CC-ICU": 237219,
+  "CC-HDU": -139233,
+  "CC-MSA": 1284958,
+  "CC-MSB": 1800002,
+  "CC-SUR": 496003,
+  "CC-CAR": 1239488,
+  "CC-ISO": 628150,
+  "CC-OBS": 809037,
+  "CC-ORT": 149452,
+  "CC-PED": 376272,
+  "CC-PHARM": -29321,
+  "CC-ADM": -8770115
+ },
+ "den_by_payer_22": {
+  "commercial": 50354.0,
+  "medicaid": 64094.0,
+  "medicare": 71190.0,
+  "other": 12362.0,
+  "self_pay": 33364.0
+ },
+ "den_15_22": 3181397.25,
+ "ph_mtd_by_cc": {
+  "CC-MSB": 376541.0,
+  "CC-MSA": 349915.0,
+  "CC-SUR": 229513.0,
+  "CC-PHARM": 172651.0
+ },
+ "agency_mtd": 0.0,
+ "nov_mtd": {
+  "net": 11723798.24,
+  "exp": 11294858.58,
+  "ot": 30037.8,
+  "cash": 4073305.69,
+  "lwbs": 14,
+  "board": 111000.0,
+  "den": 1034841.3400000001,
+  "margin": 3.7
+ }
+}

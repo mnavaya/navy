@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}Morut Ops Console{% endblock %}</title>
+  <link rel="stylesheet" href="/static/css/app.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+  <script src="https://unpkg.com/htmx.org@2.0.3"></script>
+  {% if csrf_token %}<meta name="csrf-token" content="{{ csrf_token }}" />{% endif %}
+</head>
+<body>
+  <div class="banner">{{ banner }}</div>
+  {% if user %}
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <div>
+          <h1>Morut</h1>
+          <p>Ops &amp; Finance Console</p>
+        </div>
+      </div>
+      <nav class="nav">
+        {% for key, label in nav %}
+          <a href="/{{ key }}" class="{% if page == key %}active{% endif %}">{{ label }}</a>
+        {% endfor %}
+      </nav>
+      <div class="userbox">
+        <strong>{{ user.username }}</strong>
+        <span class="badge">{{ user.role }}</span>
+        <form action="/logout" method="post" style="margin-top:10px">
+          <button class="btn secondary sm" type="submit">Sign out</button>
+        </form>
+      </div>
+    </aside>
+    <main class="main">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+  {% else %}
+    {% block anon %}{% endblock %}
+  {% endif %}
+  <script>
+    window.MORUT_CSRF = {{ csrf_token|tojson if csrf_token else 'null' }};
+    window.RGH_CSRF = window.MORUT_CSRF; // backward-compatible alias
+    document.addEventListener('DOMContentLoaded', () => {
+      if (!window.MORUT_CSRF) return;
+      document.querySelectorAll('form[method="post"], form[method="POST"]').forEach(f => {
+        if (!f.querySelector('input[name="csrf_token"]')) {
+          const i = document.createElement('input');
+          i.type = 'hidden'; i.name = 'csrf_token'; i.value = window.MORUT_CSRF;
+          f.prepend(i);
+        }
+      });
+      if (window.htmx) {
+        document.body.addEventListener('htmx:configRequest', (e) => {
+          e.detail.headers['X-CSRF-Token'] = window.MORUT_CSRF;
+        });
+      }
+    });
+  </script>
+  <script src="/static/js/app.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

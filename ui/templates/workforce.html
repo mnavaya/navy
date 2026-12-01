@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Workforce · Morut{% endblock %}
+{% block content %}
+<div class="topbar"><div><h2>Workforce</h2><div class="meta">Unit ratios vs Title-22-style reference · workload signals only</div></div></div>
+{% if chart %}<div class="card" style="margin-bottom:16px">{{ chart|safe }}</div>{% endif %}
+<div class="card">
+  <h3>Patients per RN vs reference</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Unit</th><th>Shift</th><th>PPR</th><th>Acuity-adj</th><th>Reference</th><th>Shifts below</th><th>OT h</th><th>Sick</th></tr></thead>
+    <tbody>
+    {% for r in ratios %}
+      <tr>
+        <td>{{ r.unit }}</td><td>{{ r.shift }}</td>
+        <td>{{ r.patients_per_rn }}</td><td>{{ r.acuity_adj_patients_per_rn }}</td>
+        <td>{{ r.reference_ppr }}</td><td>{{ r.shifts_below_reference }}</td>
+        <td>{{ r.ot_hours }}</td><td>{{ r.sick_calls }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% if flags is not none %}
+<div class="card" style="margin-top:16px">
+  <h3>Fatigue flags <span class="badge high">ops_manager only</span></h3>
+  <p class="error">{{ flags_label }}</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Staff ID</th><th>Shifts 14d</th><th>Max consec</th><th>Doubles</th><th>OT 14d</th><th>Flag</th><th>Reasons</th></tr></thead>
+    <tbody>
+    {% for f in flags %}
+      <tr>
+        <td>{{ f.staff_id }}</td><td>{{ f.shifts_14d }}</td><td>{{ f.max_consecutive_days }}</td>
+        <td>{{ f.double_shifts }}</td><td>{{ f.ot_hours_14d }}</td>
+        <td><span class="badge {% if f.flag %}high{% endif %}">{{ f.flag }}</span></td>
+        <td>{{ f.reasons }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% else %}
+<div class="card" style="margin-top:16px"><p class="muted">Staff-level fatigue flags require <code>workforce.flags.read</code> (ops_manager).</p></div>
+{% endif %}
+{% endblock %}

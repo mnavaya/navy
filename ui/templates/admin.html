@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Admin · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>User administration</h2>
+    <div class="meta">Least privilege: admin manages accounts only (no ops/finance data views)</div>
+  </div>
+</div>
+<div class="card">
+  <h3>Accounts</h3>
+  <p class="muted">Mutations via <code>scripts/users.py</code> (create / disable / reset). This page is read-only inventory.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Username</th><th>Role</th><th>Status</th><th>Created</th><th>Demo</th></tr></thead>
+      <tbody>
+      {% for u in users %}
+        <tr>
+          <td>{{ u.username }}</td>
+          <td><span class="badge">{{ u.role }}</span></td>
+          <td>{% if u.disabled %}<span class="badge high">disabled</span>{% else %}<span class="badge approved">active</span>{% endif %}</td>
+          <td>{{ u.created }}</td>
+          <td>{{ u.demo }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

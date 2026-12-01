@@ -1,0 +1,272 @@
+// =============================================================================
+// Morut Ops + Finance — MEASURES.dax
+// Paste into Tabular Editor / DAX Script, or create measures manually in PBI.
+// Folders: Ops / Finance / FlowToMoney / Constants
+// Partial-day rule: finance day-over-day totals exclude IsPartialDay = 1 via
+//   filter on Fact* [IsCompleteDay] = TRUE (rows remain in tables).
+// Contribution constants are EXAMPLE planning rates — NOT billed revenue.
+// =============================================================================
+
+// -------------------- Constants (EXAMPLE — not billed) --------------------
+// Folder: Constants
+
+BoardingContributionPerHour =
+// EXAMPLE planning rate USD/boarded-hour — NOT billed revenue
+185
+
+LwbsContributionEach =
+// EXAMPLE planning rate USD per LWBS — NOT billed revenue
+420
+
+// -------------------- Ops --------------------
+// Folder: Ops
+
+StaffedBeds =
+// Beds that are not blocked for maintenance (current DimBed snapshot)
+CALCULATE(
+    COUNTROWS( DimBed ),
+    DimBed[Status] <> "blocked_maintenance"
+)
+
+OccupiedBeds =
+CALCULATE(
+    COUNTROWS( DimBed ),
+    DimBed[Status] = "occupied"
+)
+
+AvailableBeds =
+CALCULATE(
+    COUNTROWS( DimBed ),
+    DimBed[Status] = "available"
+)
+
+OccupancyPct =
+DIVIDE( [OccupiedBeds], [StaffedBeds] )
+
+Boarders =
+// Encounters currently waiting for a bed
+CALCULATE(
+    COUNTROWS( FactEncounter ),
+    FactEncounter[CurrentStatus] = "waiting_for_bed"
+)
+
+LongestBoardingHours =
+// Max open/closed boarding hours in filter context
+MAX( FactEncounter[BoardingHours] )
+
+MedianDoorToProvider =
+// Weighted median approximation: average of hourly medians (use latest day for ops)
+AVERAGE( FactWaitHour[MedianDoorToProviderMin] )
+
+LwbsCount =
+SUM( FactWaitHour[Lwbs] )
+
+Arrivals =
+SUM( FactWaitHour[Arrivals] )
+
+RnGap =
+// Positive = understaffed vs budget
+SUM( FactStaffing[RnGap] )
+
+OtHours =
+SUM( FactStaffing[HoursOvertime] )
+
+SickCalls =
+SUM( FactStaffing[SickCalls] )
+
+AllocationsApproved =
+CALCULATE(
+    COUNTROWS( FactAllocation ),
+    FactAllocation[Status] = "approved"
+)
+
+AllocationsProposed =
+CALCULATE(
+    COUNTROWS( FactAllocation ),
+    FactAllocation[Status] = "proposed"
+)
+
+AllocationsAlertNoBed =
+CALCULATE(
+    COUNTROWS( FactAllocation ),
+    FactAllocation[Status] = "alert_no_bed"
+)
+
+AllocationsTotal =
+COUNTROWS( FactAllocation )
+
+CleaningBeds =
+CALCULATE(
+    COUNTROWS( DimBed ),
+    DimBed[Status] = "cleaning"
+)
+
+PatientsInQueue =
+SUM( FactWaitHour[PatientsInQueue] )
+
+PatientsBoardingHourly =
+SUM( FactWaitHour[PatientsBoarding] )
+
+MedianBoardingMinutes =
+AVERAGE( FactWaitHour[MedianBoardingMin] )
+
+// -------------------- Finance --------------------
+// Folder: Finance
+// Day-over-day / MTD totals use complete days only (IsCompleteDay).
+
+GrossCharges =
+CALCULATE(
+    SUM( FactRevenueDaily[GrossCharges] ),
+    FactRevenueDaily[IsCompleteDay] = TRUE
+)
+
+NetRevenue =
+CALCULATE(
+    SUM( FactRevenueDaily[NetRevenue] ),
+    FactRevenueDaily[IsCompleteDay] = TRUE
+)
+
+ContractualAdjustments =
+CALCULATE(
+    SUM( FactRevenueDaily[ContractualAdjustments] ),
+    FactRevenueDaily[IsCompleteDay] = TRUE
+)
+
+CharityCare =
+CALCULATE(
+    SUM( FactRevenueDaily[CharityCare] ),
+    FactRevenueDaily[IsCompleteDay] = TRUE
+)
+
+Denials =
+CALCULATE(
+    SUM( FactRevenueDaily[Denials] ),
+    FactRevenueDaily[IsCompleteDay] = TRUE
+)
+
+CashCollections =
+CALCULATE(
+    SUM( FactRevenueDaily[CashCollections] ),
+    FactRevenueDaily[IsCompleteDay] = TRUE
+)
+
+TotalExpense =
+CALCULATE(
+    SUM( FactExpenseDaily[Amount] ),
+    FactExpenseDaily[IsCompleteDay] = TRUE
+)
+
+OperatingMarginPct =
+// (NetRevenue - TotalExpense) / NetRevenue
+DIVIDE( [NetRevenue] - [TotalExpense], [NetRevenue] )
+
+OtDollars =
+CALCULATE(
+    SUM( FactExpenseDaily[Amount] ),
+    FactExpenseDaily[IsCompleteDay] = TRUE,
+    FactExpenseDaily[ExpenseCategory] = "ot_premium"
+)
+
+AgencySpend =
+CALCULATE(
+    SUM( FactExpenseDaily[Amount] ),
+    FactExpenseDaily[IsCompleteDay] = TRUE,
+    FactExpenseDaily[ExpenseCategory] = "agency"
+)
+
+LaborSpend =
+CALCULATE(
+    SUM( FactExpenseDaily[Amount] ),
+    FactExpenseDaily[IsCompleteDay] = TRUE,
+    FactExpenseDaily[ExpenseCategory] IN { "labor_rn", "labor_tech", "ot_premium", "agency" }
+)
+
+PharmacySpend =
+CALCULATE(
+    SUM( FactExpenseDaily[Amount] ),
+    FactExpenseDaily[IsCompleteDay] = TRUE,
+    FactExpenseDaily[ExpenseCategory] = "pharmacy"
+)
+
+DaysInAR =
+// From latest AR aging snapshot in filter context (weighted by TotalAR)
+DIVIDE(
+    SUMX( FactARAging, FactARAging[DaysInAR] * FactARAging[TotalAR] ),
+    SUM( FactARAging[TotalAR] )
+)
+
+TotalAR =
+SUM( FactARAging[TotalAR] )
+
+AR90Plus =
+SUM( FactARAging[D90Plus] )
+
+BudgetNetRevenueMTD =
+// Budget for months intersecting filter; prorate not applied — full month budget
+SUM( FactBudgetMonthly[BudgetNetRevenue] )
+
+BudgetTotalExpenseMTD =
+SUM( FactBudgetMonthly[BudgetTotalExpense] )
+
+VarianceNetRevenueMTD =
+[NetRevenue] - [BudgetNetRevenueMTD]
+
+VarianceExpenseMTD =
+[TotalExpense] - [BudgetTotalExpenseMTD]
+
+LaborAsPctOfNetRevenue =
+DIVIDE( [LaborSpend], [NetRevenue] )
+
+RevenueEncounterCount =
+CALCULATE(
+    SUM( FactRevenueDaily[EncounterCount] ),
+    FactRevenueDaily[IsCompleteDay] = TRUE
+)
+
+// KPI table helpers (hospital rollup; complete days)
+KpiNetRevenue =
+CALCULATE(
+    SUM( FactFinanceKPI[NetRevenue] ),
+    FactFinanceKPI[IsCompleteDay] = TRUE
+)
+
+KpiOtDollars =
+CALCULATE(
+    SUM( FactFinanceKPI[OtDollars] ),
+    FactFinanceKPI[IsCompleteDay] = TRUE
+)
+
+// -------------------- FlowToMoney --------------------
+// Folder: FlowToMoney
+// EXAMPLE contribution measures — label visuals "EXAMPLE — not billed"
+
+BoardingHours =
+// Prefer encounter calc column sum; falls back to KPI table if used alone
+VAR FromEncounters = SUM( FactEncounter[BoardingHours] )
+RETURN
+IF(
+    NOT ISBLANK( FromEncounters ),
+    FromEncounters,
+    CALCULATE(
+        SUM( FactFinanceKPI[BoardingHours] ),
+        FactFinanceKPI[IsCompleteDay] = TRUE
+    )
+)
+
+BoardingContributionAtRisk =
+// EXAMPLE: BoardingHours × $185/hr — NOT billed revenue
+[BoardingHours] * [BoardingContributionPerHour]
+
+LwbsLostContribution =
+// EXAMPLE: LwbsCount × $420 — NOT billed revenue
+[LwbsCount] * [LwbsContributionEach]
+
+FlowToMoneyAtRiskExample =
+// EXAMPLE combined boarding + LWBS contribution at risk — NOT billed
+[BoardingContributionAtRisk] + [LwbsLostContribution]
+
+NetRevenuePerStaffedBed =
+DIVIDE( [NetRevenue], [StaffedBeds] )
+
+LwbsRatePct =
+DIVIDE( [LwbsCount], [Arrivals] )

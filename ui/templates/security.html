@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Security &amp; Safety · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Security &amp; Safety</h2>
+    <div class="meta">{{ banner_extra }} · Escalation if unacked &gt; {{ escalation_min }} min · Notify stub NOT WIRED</div>
+  </div>
+  {% if has_cctv %}<a class="btn secondary" href="/security/cctv">CCTV panel</a>{% endif %}
+</div>
+
+<div class="card" style="margin-bottom:16px; border-color:#e76f51">
+  <h3 style="color:#9b341f">Panic / emergency code</h3>
+  <p class="muted">Any logged-in staff. Does not replace overhead paging or 911. Code Blue routes medical response only — no diagnosis or treatment advice.</p>
+  <form method="post" action="/security/panic" class="filters" style="border:none;box-shadow:none;padding:0">
+    <div>
+      <label>Ward / area</label>
+      <select name="ward_id" required>
+        {% for w in wards %}<option value="{{ w.id }}">{{ w.name }} ({{ w.id }})</option>{% endfor %}
+      </select>
+    </div>
+    <div style="flex:1.4">
+      <label>Code type</label>
+      <select name="code_type" required>
+        {% for c in codes %}<option value="{{ c.id }}">{{ c.label }}</option>{% endfor %}
+      </select>
+    </div>
+    <div>
+      <label>Severity</label>
+      <select name="severity">
+        <option value="">(default for code)</option>
+        <option>low</option><option>medium</option><option>high</option><option>critical</option>
+      </select>
+    </div>
+    <div>
+      <label>Location detail</label>
+      <input type="text" name="location" placeholder="e.g. room 3 bay B / lobby desk" />
+    </div>
+    <div style="flex:0"><label>&nbsp;</label>
+      <button class="btn danger" type="submit" data-confirm="Raise emergency alert for this ward?">Raise alert</button>
+    </div>
+  </form>
+</div>
+
+{% if has_board %}
+<div class="card">
+  <h3>Live alert board <span class="muted">(poll 5s)</span></h3>
+  <div id="alert-board"
+       hx-get="/security/board/partial"
+       hx-trigger="load, every 5s"
+       hx-swap="innerHTML">
+    <p class="muted">Loading…</p>
+  </div>
+</div>
+{% else %}
+<p class="muted">Alert board is visible to security / house supervisor (ops_manager) / admin. You can still raise alerts.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Audit · Morut{% endblock %}
+{% block content %}
+<div class="topbar"><div><h2>Audit log</h2><div class="meta">Hash-chained JSONL · HIPAA Security Rule aligned (45 CFR 164.312(b))</div></div></div>
+<div class="card" style="margin-bottom:16px">
+  <h3>Chain verification</h3>
+  {% if verify.ok %}
+    <p><span class="badge approved">OK</span> {{ verify.records }} records
+      {% if verify.head_hash %}<span class="muted">· head {{ verify.head_hash[:16] }}…</span>{% endif %}
+    </p>
+  {% else %}
+    <p class="error">FAIL at seq {{ verify.first_bad_seq }}: {{ verify.error }}</p>
+  {% endif %}
+</div>
+<div class="card">
+  <h3>Recent events (timestamps America/Chicago)</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Seq</th><th>Time (CT)</th><th>User</th><th>Role</th><th>Action</th><th>Resource</th><th>Outcome</th></tr></thead>
+    <tbody>
+    {% for e in events %}
+      <tr>
+        <td>{{ e.seq }}</td><td>{{ e.ts }}</td><td>{{ e.user }}</td><td>{{ e.role }}</td>
+        <td>{{ e.action }}</td><td>{{ e.resource }}</td>
+        <td><span class="badge {% if e.outcome == 'denied' %}high{% else %}approved{% endif %}">{{ e.outcome }}</span></td>
+      </tr>
+    {% else %}<tr><td colspan="7" class="muted">No events</td></tr>{% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endblock %}

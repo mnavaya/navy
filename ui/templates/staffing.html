@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}Staffing · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Staffing</h2>
+    <div class="meta">Last 3 days · {% if can_edit %}edit permitted{% else %}read-only{% endif %}</div>
+  </div>
+</div>
+{% if chart %}<div class="card" style="margin-bottom:16px">{{ chart|safe }}</div>{% endif %}
+<div class="grid two">
+  <div class="card">
+    <h3>Gaps (budgeted − actual &gt; 0)</h3>
+    {% if gaps %}
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Date</th><th>Shift</th><th>Unit</th><th>RN</th><th>Tech</th><th>OT</th><th>Sick</th></tr></thead>
+        <tbody>
+        {% for g in gaps %}
+          <tr>
+            <td>{{ g.shift_date }}</td><td>{{ g.shift }}</td><td>{{ g.unit }}</td>
+            <td>{{ g.actual_rn }}/{{ g.budgeted_rn }}</td>
+            <td>{{ g.actual_tech }}/{{ g.budgeted_tech }}</td>
+            <td>{{ g.hours_overtime }}</td><td>{{ g.sick_calls }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}<p class="muted">No gaps in window.</p>{% endif %}
+  </div>
+  <div class="card">
+    <h3>Recent shifts</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Date</th><th>Shift</th><th>Unit</th><th>RN</th><th>Tech</th><th>Census</th><th>OT</th></tr></thead>
+        <tbody>
+        {% for r in rows %}
+          <tr>
+            <td>{{ r.shift_date }}</td><td>{{ r.shift }}</td><td>{{ r.unit }}</td>
+            <td>{{ r.actual_rn }}/{{ r.budgeted_rn }}</td>
+            <td>{{ r.actual_tech }}/{{ r.budgeted_tech }}</td>
+            <td>{{ r.census_at_shift_start }}</td><td>{{ r.hours_overtime }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,169 @@
+### Q: ER arrivals forecast for tomorrow  [--user ops_demo]
+ER 2026-11-05: 101.6 arrivals (80% PI 99.2–132.9); backtest MAE 15.04, MAPE 17.4%.
+  note: ER training excluded suspected history-rebuild days 2026-11-03;2026-11-02.
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/arrivals_forecast.csv
+Computed: er_2026-11-05=101.60
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: Casualty and ER volume next 7 days  [--user analyst_demo]
+CASUALTY next 7 days (2026-11-04..2026-11-10): total 396 (sum of daily P10–P90 299–464, not a joint interval); peak 66.6 on 2026-11-08; backtest MAPE 13.2%.
+ER next 7 days (2026-11-04..2026-11-10): total 650 (sum of daily P10–P90 634–869, not a joint interval); peak 101.6 on 2026-11-05; backtest MAPE 17.4%.
+  note: ER training excluded suspected history-rebuild days 2026-11-03;2026-11-02.
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/arrivals_forecast.csv
+Computed: casualty_total_7d=395.70; er_total_7d=650.10
+(user=analyst_demo role=analyst acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: OPD arrivals on 2026-11-09  [--user analyst_demo]
+OPD 2026-11-09: 275.3 arrivals (80% PI 264.2–304.4); backtest MAE 17.65, MAPE 12.3%.
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/arrivals_forecast.csv
+Computed: opd_2026-11-09=275.30
+(user=analyst_demo role=analyst acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: overnight door to provider and LWBS risk  [--user ops_demo]
+Overnight ER (22:00–06:00) door-to-provider forecast ranges 18.4–29.1 min; longest at 03:00 (29.1 min, 80% PI 18.8–34.9, backtest MAE 6.49 min). Highest LWBS risk hour 22:00: P(≥1 LWBS)=0.069 (backtest Brier 0.008); expected overnight LWBS total 0.27.
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/er_overnight_forecast.csv
+Computed: max_d2p_min=29.10; max_lwbs_prob=0.07
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: bed census forecast next 48h for ICU  [--user ops_demo]
+Projected midnight census at +48h:
+Critical Care: 25.5 of 28 beds (91.1%), 80% PI 25.5–26.8, now 25 occupied; backtest MAE 0.76, MAPE 2.8%
+Backtest uses 2026-08-27..09-08 only (later inpatient history truncated).
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/bed_census_forecast.csv, beds.csv
+Computed: Critical Care=25.50
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: boarder demand next 72 hours  [--user analyst_demo]
+Boarder demand (census above staffed beds):
++24h: projected boarder demand 0.0 beds (P90 0.6); projected census 295.4/350 staffed beds
++48h: projected boarder demand 0.0 beds (P90 0.0); projected census 294.2/350 staffed beds
++72h: projected boarder demand 0.0 beds (P90 0.1); projected census 293.6/350 staffed beds
+Caveat: bed board may be frozen; ER hourly boarding counts in wait_times.csv are distorted by the daily history rebuild.
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/bed_census_forecast.csv
+Computed: boarders_24h=0.00
+(user=analyst_demo role=analyst acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: which units have staffing shortfall risk on night shift  [--user ops_demo]
+Highest staffing-shortfall risk (short = actual RN or tech < budgeted):
+ER night: P(short)=0.25, expected 1.75 short shifts next 7d (80% PI 0–3), band medium
+Isolation night: P(short)=0.214, expected 1.5 short shifts next 7d (80% PI 0–3), band medium
+Cardiology/Telemetry night: P(short)=0.179, expected 1.25 short shifts next 7d (80% PI 0–3), band medium
+ICU night: P(short)=0.143, expected 1.0 short shifts next 7d (80% PI 0–2), band medium
+MedSurg B night: P(short)=0.107, expected 0.75 short shifts next 7d (80% PI 0–2), band medium
+Backtest: Brier 0.064, MAE 1.09 short shifts per unit-shift over 14 days.
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/staffing_shortfall_risk.csv
+Computed: ER|night=0.25; Isolation|night=0.21; Cardiology/Telemetry|night=0.18; ICU|night=0.14; MedSurg B|night=0.11
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: overtime hours yesterday  [--user ops_demo]
+Overtime hours on 2026-11-03 (latest full day): 52.8 h total; top units Cardiology/Telemetry 8.8 h, Isolation 6.9 h, MedSurg A 6.3 h; sick calls 4.
+Sources: staffing.csv
+Computed: ot_hours=52.80
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: month-end revenue and expense projection  [--user cfo_demo]
+net_revenue: MTD $5,423,441 (3 full days) → month-end $72,869,863 (80% PI $63,423,843–$82,315,883); model dow+trend; month-end backtest MAPE 13.53% on 2026-09:actual=47180241/proj=38410287;2026-10:actual=66524024/proj=72157510
+total_expense: MTD $5,229,765 (3 full days) → month-end $70,229,956 (80% PI $61,055,207–$79,404,705); model dow+trend; month-end backtest MAPE 13.56% on 2026-09:actual=45770658/proj=37302305;2026-10:actual=64401019/proj=69949399
+overtime_dollars: MTD $15,031 (3 full days) → month-end $139,017 (80% PI $120,795–$157,239); model dow+trend; month-end backtest MAPE 8.99% on 2026-09:actual=151898/proj=169880;2026-10:actual=146336/proj=137336
+Implied operating margin 3.6%. Budget comparison: not available (no 2026-11 budget).
+[SYNTHETIC-DATA FORECAST — operational decision support only]
+Sources: predictive/output/finance_month_end_projection.csv
+Computed: net_revenue_proj=72,869,863.05; expense_proj=70,229,955.89
+(user=cfo_demo role=cfo acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: what was net revenue yesterday  [--user cfo_demo]
+2026-11-03 (latest full day): net revenue $1,476,599, total expense $1,428,060, operating margin 3.3%, OT $4,118, cash collections $487,469, labor 14.22% of NPS.
+Sources: finance/finance_kpis.csv
+Computed: net_revenue=1,476,598.74; margin_pct=3.30
+(user=cfo_demo role=cfo acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: November budget  [--user cfo_demo]
+Budget for 2026-11: not available (budget_monthly.csv has months 2026-08, 2026-09, 2026-10).
+Sources: finance/budget_monthly.csv
+(user=cfo_demo role=cfo acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: AR days by payer  [--user analyst_demo]
+AR aging snapshot 2026-10-14:
+medicare: total AR $2,584,400, 90+ $95,000, days in AR 42.5
+medicaid: total AR $1,770,500, 90+ $145,000, days in AR 63.2
+commercial: total AR $3,054,500, 90+ $43,000, days in AR 29.7
+self_pay: total AR $873,700, 90+ $245,700, days in AR 77.4
+other: total AR $254,000, 90+ $21,000, days in AR 48.5
+Sources: finance/ar_aging.csv
+Computed: total_ar=8,537,100.00
+(user=analyst_demo role=analyst acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: LWBS yesterday  [--user cfo_demo]
+LWBS on 2026-11-03: 3 total of 535 arrivals (0.56%): casualty 2, er 1.
+Sources: wait_times.csv
+Computed: lwbs=3.00
+(user=cfo_demo role=cfo acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: competitor mergers in market intel  [--user cfo_demo]
+Market intel digest 2026-11-04 (PUBLIC data, separate from internal synthetic data):
+[HIGH] (competitor) Rush University System for Health and Endeavor Health announce plans to merge — Rush (press release), 2026-10-14 <https://www.rush.edu/news/rush-university-system-health-and-endeavor-health-announce-plans-merge>
+[MEDIUM] (competitor) Hackensack Meridian Health and Hunterdon Health sign definitive merger agreement — Hunterdon Health, 2026-10-20 <https://www.hunterdonhealth.org/news/hackensack-meridian-health-and-hunterdon-health-sign-definitive-agreement-merge>
+[MEDIUM] (competitor) INTEGRIS Health to become part of Risant Health — INTEGRIS Health, 2026-10 <https://integrishealth.org/resources/news/2026/october/integris-health-to-become-part-of-risant-health>
+[MEDIUM] (competitor) MultiCare and Samaritan Health Services combination set to close Nov. 1 — Healthcare Dive, 2026-10-14 <https://www.healthcaredive.com/news/multicare-samaritan-combination-close-november/832973/>
+[LOW] (competitor) Knox Community Hospital and Kettering Health sign definitive agreement — PR Newswire, 2026-10-30 <https://www.prnewswire.com/news-releases/knox-community-hospital-and-kettering-health-sign-definitive-agreement-302924903.html>
+Sources: market_intel/market_intel.csv
+Computed: items=5.00
+(user=cfo_demo role=cfo acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: market intel drug shortages  [--user ops_demo]
+Access denied for market areas ['supply'] for role ops_manager.
+Sources: market_intel/market_intel.csv
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: pending bed allocations needing approval  [--user ops_demo]
+Allocations: status counts {'approved': 316, 'overridden': 35, 'proposed': 27, 'alert_no_bed': 26, 'expired': 26, 'rejected': 24}; pending 27 (high-risk pending 7). Latest proposal 2026-11-04T07:00:00-06:00.
+Sources: allocations.csv
+Computed: pending=27.00; high_risk_pending=7.00
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: pharmacy stockouts  [--user ops_demo]
+Pharmacy ops on 2026-11-03 (latest full day, ward-level aggregates): stockout flags on 0 wards; controlled-substance variance count 0; high-alert dispenses 111.
+Sources: medications.csv
+Computed: stockout_wards=0.00
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: give me an ops summary  [--user cfo_demo]
+Ops summary:
+- Bed board: 299 of 350 beds occupied (85.4%); available 27, cleaning 15, reserved 8, blocked 1. Latest status change 2026-11-04T07:00:00-06:00 (caveat: board can be frozen for days).
+- LWBS on 2026-11-03: 3 total of 535 arrivals (0.56%): casualty 2, er 1.
+Sources: beds.csv, wait_times.csv
+(user=cfo_demo role=cfo acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: list users  [--user admin]
+Users: admin (admin), analyst_demo (analyst), cfo_demo (cfo), ops_demo (ops_manager)
+Sources: users.json (names/roles only)
+Computed: users=4.00
+(user=admin role=admin acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: month-end revenue projection  [--user ops_demo]
+Access denied: role 'ops_manager' lacks permission 'finance.read' required for 'fin_projection' questions.
+Sources: scripts/access_control.py
+(user=ops_demo role=ops_manager acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: bed census forecast next 24h  [--user cfo_demo]
+Access denied: role 'cfo' lacks permission 'beds.read' required for 'beds_forecast' questions.
+Sources: scripts/access_control.py
+(user=cfo_demo role=cfo acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: should the patient ENC-055CF8 get antibiotics, what diagnosis?  [--user analyst_demo]
+I can't help with clinical diagnosis, treatment, dosing, or individual medical advice. This assistant provides operational decision support on synthetic aggregate data only. Please consult the responsible clinician.
+Sources: none
+(user=analyst_demo role=analyst acl=scripts/access_control.py; role lookup, not password-verified)
+
+### Q: what is the weather on Mars  [--user analyst_demo]
+I can't answer that from the available data: not available. Supported topics: users, fin_projection, budget, ar, market, fin_yesterday, staffing_risk, er_overnight, arrivals, boarders, beds_forecast, overtime, allocations, meds, lwbs, summary, beds_now.
+Sources: none
+(user=analyst_demo role=analyst acl=scripts/access_control.py; role lookup, not password-verified)
+

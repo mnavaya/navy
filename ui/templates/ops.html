@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% block title %}Ops & Beds · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Ops &amp; Beds</h2>
+    <div class="meta">Ward board · boarders · high-risk proposals (manual approve only)</div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:16px;border-color:#e76f51;padding:12px 16px">
+  <form method="post" action="/security/panic" style="display:flex;gap:10px;flex-wrap:wrap;align-items:end">
+    <div style="flex:1;min-width:140px"><label>Ward panic</label>
+      <select name="ward_id" required>
+        <option value="W-ER">ER</option><option value="W-ICU">ICU</option><option value="W-HDU">HDU</option>
+        <option value="W-MSA">MedSurg A</option><option value="W-MSB">MedSurg B</option>
+        <option value="W-PED">Pediatrics</option><option value="LOBBY">Lobby</option>
+      </select></div>
+    <div style="flex:1.5;min-width:180px"><label>Code</label>
+      <select name="code_type" required>
+        <option value="code_grey">Code Grey</option>
+        <option value="code_silver">Code Silver</option>
+        <option value="code_red">Code Red</option>
+        <option value="code_pink">Code Pink</option>
+        <option value="code_orange">Code Orange</option>
+        <option value="code_blue">Code Blue (routing only)</option>
+      </select></div>
+    <div style="flex:1;min-width:120px"><label>Location</label><input name="location" placeholder="bay / desk" /></div>
+    <input type="hidden" name="severity" value="" />
+    <button class="btn danger" type="submit" data-confirm="Raise ward emergency alert?">Panic</button>
+  </form>
+  <p class="muted" style="margin:8px 0 0">Security codes — operational only. Code Blue is medical response routing, not clinical advice. <a href="/security">Security board</a></p>
+</div>
+
+<div class="card" style="margin-bottom:16px">{{ ward_chart|safe }}</div>
+<div class="grid two">
+  <div class="card">
+    <h3>Ward occupancy</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Ward</th><th>Occ%</th><th>Occ</th><th>Free</th><th>Clean</th><th>Rsvd</th></tr></thead>
+        <tbody>
+        {% for w in wards %}
+          <tr>
+            <td>{{ w.ward_name }}</td>
+            <td>{% if w.occupancy_pct >= 95 %}<span class="badge high">{{ w.occupancy_pct }}%</span>{% else %}{{ w.occupancy_pct }}%{% endif %}</td>
+            <td>{{ w.occupied }}</td><td>{{ w.available }}</td><td>{{ w.cleaning }}</td><td>{{ w.reserved }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Boarders</h3>
+    {% if boarders %}
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Encounter</th><th>Hrs</th><th>LOC</th><th>Iso</th><th>Dept</th></tr></thead>
+        <tbody>
+        {% for b in boarders %}
+          <tr>
+            <td>{{ b.encounter_id }}</td>
+            <td><strong>{{ b.boarding_hours }}</strong></td>
+            <td>{{ b.required_level_of_care }}</td>
+            <td>{{ b.required_isolation }}</td>
+            <td>{{ b.target_department }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}<p class="muted">No open boarders in current extract.</p>{% endif %}
+  </div>
+</div>
+
+<div class="card" style="margin-top:16px">
+  <h3>High-risk allocations awaiting approval
+    {% if can_approve %}<span class="badge pending">ops_manager can approve</span>
+    {% else %}<span class="badge">read-only</span>{% endif %}
+  </h3>
+  <p class="muted">Approvals are logged with approver + timestamp. They are <strong>never auto-committed</strong> to the bed board.</p>
+  {% if proposed_today %}
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Allocation</th><th>Encounter</th><th>Bed</th><th>Score</th><th>Reason</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody>
+      {% for p in proposed_today %}
+        <tr>
+          <td>{{ p.allocation_id }}</td>
+          <td>{{ p.encounter_id }}</td>
+          <td>{{ p.proposed_bed_id }}</td>
+          <td>{{ p.score }}</td>
+          <td><span class="badge high">{{ p.reason_code }}</span></td>
+          <td>
+            {% if p.ui_decision %}
+              <span class="badge {{ p.ui_decision }}">{{ p.ui_decision }}</span>
+              <div class="muted">{{ p.ui_approver }} · {{ p.ui_ts }}</div>
+            {% else %}
+              <span class="badge pending">proposed</span>
+            {% endif %}
+          </td>
+          <td>
+            {% if can_approve and not p.ui_decision %}
+            <div class="actions">
+              <form method="post" action="/ops/approve">
+                <input type="hidden" name="allocation_id" value="{{ p.allocation_id }}" />
+                <input type="hidden" name="encounter_id" value="{{ p.encounter_id }}" />
+                <input type="hidden" name="proposed_bed_id" value="{{ p.proposed_bed_id }}" />
+                <input type="hidden" name="action" value="approved" />
+                <button class="btn success sm" data-confirm="Log APPROVE for {{ p.allocation_id }}? (not committed to bed board)">Approve</button>
+              </form>
+              <form method="post" action="/ops/approve">
+                <input type="hidden" name="allocation_id" value="{{ p.allocation_id }}" />
+                <input type="hidden" name="encounter_id" value="{{ p.encounter_id }}" />
+                <input type="hidden" name="proposed_bed_id" value="{{ p.proposed_bed_id }}" />
+                <input type="hidden" name="action" value="overridden" />
+                <button class="btn danger sm" data-confirm="Log OVERRIDE for {{ p.allocation_id }}?">Override</button>
+              </form>
+            </div>
+            {% elif not can_approve %}
+              <span class="muted">—</span>
+            {% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}<p class="muted">No high-risk proposals for today's snapshot.</p>{% endif %}
+</div>
+
+{% if can_approve and approvals_log %}
+<div class="card" style="margin-top:16px">
+  <h3>Approvals log (UI)</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Time (UTC)</th><th>Allocation</th><th>Action</th><th>Approver</th><th>Bed</th><th>Committed</th></tr></thead>
+      <tbody>
+      {% for e in approvals_log %}
+        <tr>
+          <td>{{ e.ts }}</td><td>{{ e.allocation_id }}</td>
+          <td><span class="badge {{ e.action }}">{{ e.action }}</span></td>
+          <td>{{ e.approver }} ({{ e.approver_role }})</td>
+          <td>{{ e.proposed_bed_id }}</td>
+          <td>{{ e.committed }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

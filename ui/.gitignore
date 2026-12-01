@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/approvals_log.jsonl
+data/allocation_decisions.json
+data/*.tmp

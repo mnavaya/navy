@@ -1,0 +1,351 @@
+bed_id,ward_id,ward_name,department,level_of_care,isolation_capable,equipment_flags,sex_cohorting,status,last_status_change_ts
+BED-ICU-01,W-ICU,ICU,Critical Care,icu,airborne,ventilator;telemetry;dialysis,any,occupied,2026-11-04T16:29:50.032626-06:00
+BED-ICU-02,W-ICU,ICU,Critical Care,icu,airborne,ventilator;telemetry;dialysis,any,occupied,2026-11-05T19:11:09.472610-06:00
+BED-ICU-03,W-ICU,ICU,Critical Care,icu,airborne,ventilator;telemetry;dialysis,any,occupied,2026-11-04T11:14:30.435372-06:00
+BED-ICU-04,W-ICU,ICU,Critical Care,icu,droplet,ventilator;telemetry,any,occupied,2026-11-02T18:50:56.408927-06:00
+BED-ICU-05,W-ICU,ICU,Critical Care,icu,droplet,ventilator;telemetry,any,occupied,2026-11-05T02:08:11.277313-06:00
+BED-ICU-06,W-ICU,ICU,Critical Care,icu,none,ventilator;telemetry,any,occupied,2026-11-04T18:59:04.780233-06:00
+BED-ICU-07,W-ICU,ICU,Critical Care,icu,none,ventilator;telemetry,any,occupied,2026-11-04T17:07:19.579973-06:00
+BED-ICU-08,W-ICU,ICU,Critical Care,icu,none,ventilator;telemetry,any,occupied,2026-11-03T01:33:42.962647-06:00
+BED-ICU-09,W-ICU,ICU,Critical Care,icu,none,ventilator;telemetry,any,occupied,2026-11-06T05:33:49.716317-06:00
+BED-ICU-10,W-ICU,ICU,Critical Care,icu,none,ventilator;telemetry,any,occupied,2026-11-06T19:36:47.132250-06:00
+BED-ICU-11,W-ICU,ICU,Critical Care,icu,none,ventilator;telemetry,any,occupied,2026-11-05T19:02:58.379849-06:00
+BED-ICU-12,W-ICU,ICU,Critical Care,icu,none,ventilator;telemetry,any,reserved,2026-11-07T07:00:00-06:00
+BED-HDU-01,W-HDU,HDU/Stepdown,Critical Care,hdu,droplet,ventilator;telemetry,any,occupied,2026-11-06T14:50:32.953258-06:00
+BED-HDU-02,W-HDU,HDU/Stepdown,Critical Care,hdu,droplet,ventilator;telemetry,any,occupied,2026-11-06T16:51:21.163069-06:00
+BED-HDU-03,W-HDU,HDU/Stepdown,Critical Care,hdu,droplet,telemetry,any,occupied,2026-11-06T10:50:31.371789-06:00
+BED-HDU-04,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-06T10:33:47.199682-06:00
+BED-HDU-05,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-06T16:31:54.963115-06:00
+BED-HDU-06,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-06T20:12:29.369933-06:00
+BED-HDU-07,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-04T10:30:07.101414-06:00
+BED-HDU-08,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-06T03:35:00.479467-06:00
+BED-HDU-09,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-06T10:54:06.218266-06:00
+BED-HDU-10,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-05T16:45:39.846671-06:00
+BED-HDU-11,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-04T06:58:34.957479-06:00
+BED-HDU-12,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-05T07:41:22.547593-06:00
+BED-HDU-13,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-06T16:18:10.420968-06:00
+BED-HDU-14,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,occupied,2026-11-05T14:17:52.507390-06:00
+BED-HDU-15,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry,any,cleaning,2026-11-07T06:35:00-06:00
+BED-HDU-16,W-HDU,HDU/Stepdown,Critical Care,hdu,none,telemetry;bariatric,any,reserved,2026-11-07T07:00:00-06:00
+BED-ISO-01,W-ISO,Isolation,Isolation,ward,negative_pressure,telemetry;dialysis,any,occupied,2026-11-06T00:45:27.957475-06:00
+BED-ISO-02,W-ISO,Isolation,Isolation,ward,negative_pressure,telemetry,any,occupied,2026-11-06T03:37:59.825327-06:00
+BED-ISO-03,W-ISO,Isolation,Isolation,ward,negative_pressure,telemetry,any,occupied,2026-11-05T08:56:58.899839-06:00
+BED-ISO-04,W-ISO,Isolation,Isolation,ward,negative_pressure,telemetry,any,reserved,2026-11-07T07:00:00-06:00
+BED-ISO-05,W-ISO,Isolation,Isolation,ward,negative_pressure,,any,occupied,2026-11-03T16:33:15.548555-06:00
+BED-ISO-06,W-ISO,Isolation,Isolation,ward,negative_pressure,,any,occupied,2026-11-06T14:53:16.788412-06:00
+BED-ISO-07,W-ISO,Isolation,Isolation,ward,negative_pressure,,any,occupied,2026-11-05T23:13:08.165135-06:00
+BED-ISO-08,W-ISO,Isolation,Isolation,ward,negative_pressure,,any,available,2026-11-07T01:48:00-06:00
+BED-OBS-01,W-OBS,Observation,Emergency,observation,contact,telemetry,any,occupied,2026-11-06T13:14:23.509297-06:00
+BED-OBS-02,W-OBS,Observation,Emergency,observation,contact,telemetry,any,occupied,2026-11-07T00:19:19.494559-06:00
+BED-OBS-03,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T15:03:58.201346-06:00
+BED-OBS-04,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T16:31:24.554755-06:00
+BED-OBS-05,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T03:07:27.885424-06:00
+BED-OBS-06,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T15:24:50.177700-06:00
+BED-OBS-07,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T23:47:18.925506-06:00
+BED-OBS-08,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T10:37:31.053593-06:00
+BED-OBS-09,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T16:00:25.516445-06:00
+BED-OBS-10,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T06:21:11.231271-06:00
+BED-OBS-11,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T05:02:38.732706-06:00
+BED-OBS-12,W-OBS,Observation,Emergency,observation,none,telemetry,any,occupied,2026-11-06T20:18:50.879315-06:00
+BED-OBS-13,W-OBS,Observation,Emergency,observation,none,telemetry,any,cleaning,2026-11-07T06:25:00-06:00
+BED-OBS-14,W-OBS,Observation,Emergency,observation,none,telemetry,any,cleaning,2026-11-07T06:55:00-06:00
+BED-OBS-15,W-OBS,Observation,Emergency,observation,none,telemetry,any,available,2026-11-07T00:09:00-06:00
+BED-OBS-16,W-OBS,Observation,Emergency,observation,none,telemetry,any,available,2026-11-07T06:04:00-06:00
+BED-PED-01,W-PED,Pediatrics,Pediatrics,ward,droplet,peds_crib;telemetry,any,occupied,2026-11-06T00:21:03.402290-06:00
+BED-PED-02,W-PED,Pediatrics,Pediatrics,ward,droplet,peds_crib;telemetry,any,occupied,2026-11-06T04:37:14.341800-06:00
+BED-PED-03,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib;telemetry,any,occupied,2026-11-06T17:10:14.389636-06:00
+BED-PED-04,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib;telemetry,any,occupied,2026-11-06T19:37:15.538646-06:00
+BED-PED-05,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib;telemetry,any,occupied,2026-11-06T05:46:41.739763-06:00
+BED-PED-06,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib;telemetry,any,occupied,2026-11-06T17:59:38.137810-06:00
+BED-PED-07,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib;telemetry,any,occupied,2026-11-05T14:13:58.754080-06:00
+BED-PED-08,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib;telemetry,any,cleaning,2026-11-07T06:47:00-06:00
+BED-PED-09,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T01:11:00-06:00
+BED-PED-10,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T02:34:00-06:00
+BED-PED-11,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T03:56:00-06:00
+BED-PED-12,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T02:58:00-06:00
+BED-PED-13,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T06:15:00-06:00
+BED-PED-14,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T00:18:00-06:00
+BED-PED-15,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T05:31:00-06:00
+BED-PED-16,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T00:11:00-06:00
+BED-PED-17,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T02:04:00-06:00
+BED-PED-18,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T00:15:00-06:00
+BED-PED-19,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T01:30:00-06:00
+BED-PED-20,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T02:25:00-06:00
+BED-PED-21,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T03:44:00-06:00
+BED-PED-22,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T01:15:00-06:00
+BED-PED-23,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T03:58:00-06:00
+BED-PED-24,W-PED,Pediatrics,Pediatrics,ward,none,peds_crib,any,available,2026-11-07T03:28:00-06:00
+BED-CAR-01,W-CAR,Cardiology/Telemetry,Cardiology,ward,contact,telemetry;bariatric,any,occupied,2026-11-04T02:45:19.582603-06:00
+BED-CAR-02,W-CAR,Cardiology/Telemetry,Cardiology,ward,contact,telemetry;bariatric,any,occupied,2026-11-06T04:04:21.655064-06:00
+BED-CAR-03,W-CAR,Cardiology/Telemetry,Cardiology,ward,contact,telemetry,any,occupied,2026-11-06T04:41:00.231379-06:00
+BED-CAR-04,W-CAR,Cardiology/Telemetry,Cardiology,ward,contact,telemetry,any,occupied,2026-11-06T10:08:07.594002-06:00
+BED-CAR-05,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T07:49:16.246081-06:00
+BED-CAR-06,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T20:00:43.994396-06:00
+BED-CAR-07,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T17:39:45.569040-06:00
+BED-CAR-08,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T07:01:56.817879-06:00
+BED-CAR-09,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T19:24:06.171552-06:00
+BED-CAR-10,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T06:07:53.102026-06:00
+BED-CAR-11,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T12:50:33.016793-06:00
+BED-CAR-12,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T14:39:33.279366-06:00
+BED-CAR-13,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-04T15:31:54.435230-06:00
+BED-CAR-14,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T07:16:19.077547-06:00
+BED-CAR-15,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T21:14:46.840037-06:00
+BED-CAR-16,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T09:31:25.596869-06:00
+BED-CAR-17,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T00:52:12.227833-06:00
+BED-CAR-18,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T08:27:32.285864-06:00
+BED-CAR-19,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T05:27:06.059877-06:00
+BED-CAR-20,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T06:31:12.239485-06:00
+BED-CAR-21,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T20:46:43.262018-06:00
+BED-CAR-22,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-04T16:22:28.486038-06:00
+BED-CAR-23,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T19:39:23.984706-06:00
+BED-CAR-24,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T04:01:56.899350-06:00
+BED-CAR-25,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T15:47:00.596376-06:00
+BED-CAR-26,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T17:43:45.861634-06:00
+BED-CAR-27,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T12:49:40.155461-06:00
+BED-CAR-28,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-04T21:05:19.263797-06:00
+BED-CAR-29,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-05T10:36:28.354591-06:00
+BED-CAR-30,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T13:52:25.961302-06:00
+BED-CAR-31,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,occupied,2026-11-06T18:05:39.152858-06:00
+BED-CAR-32,W-CAR,Cardiology/Telemetry,Cardiology,ward,none,telemetry,any,cleaning,2026-11-07T06:34:00-06:00
+BED-ORT-01,W-ORT,Orthopedics,Orthopedics,ward,none,bariatric,any,occupied,2026-11-06T01:51:52.036323-06:00
+BED-ORT-02,W-ORT,Orthopedics,Orthopedics,ward,none,bariatric,any,occupied,2026-11-06T10:28:03.296643-06:00
+BED-ORT-03,W-ORT,Orthopedics,Orthopedics,ward,none,bariatric,any,occupied,2026-11-05T02:53:13.698852-06:00
+BED-ORT-04,W-ORT,Orthopedics,Orthopedics,ward,none,telemetry,any,occupied,2026-11-05T17:29:36.643268-06:00
+BED-ORT-05,W-ORT,Orthopedics,Orthopedics,ward,none,telemetry,any,occupied,2026-11-04T10:04:39.447523-06:00
+BED-ORT-06,W-ORT,Orthopedics,Orthopedics,ward,none,telemetry,any,occupied,2026-11-05T02:42:58.761001-06:00
+BED-ORT-07,W-ORT,Orthopedics,Orthopedics,ward,contact,,any,occupied,2026-11-04T21:30:58.406162-06:00
+BED-ORT-08,W-ORT,Orthopedics,Orthopedics,ward,contact,,any,occupied,2026-11-06T10:19:37.004025-06:00
+BED-ORT-09,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-05T14:18:03.418818-06:00
+BED-ORT-10,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-06T11:34:56.768033-06:00
+BED-ORT-11,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-04T08:08:31.059732-06:00
+BED-ORT-12,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-05T02:49:37.360695-06:00
+BED-ORT-13,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-05T18:03:34.837472-06:00
+BED-ORT-14,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-05T07:58:46.289850-06:00
+BED-ORT-15,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-04T05:15:32.572380-06:00
+BED-ORT-16,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-06T06:56:20.214718-06:00
+BED-ORT-17,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-06T14:30:48.932745-06:00
+BED-ORT-18,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-06T14:24:23.787928-06:00
+BED-ORT-19,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-06T05:49:59.349678-06:00
+BED-ORT-20,W-ORT,Orthopedics,Orthopedics,ward,none,,any,occupied,2026-11-05T10:26:54.883779-06:00
+BED-ORT-21,W-ORT,Orthopedics,Orthopedics,ward,none,,any,cleaning,2026-11-07T06:31:00-06:00
+BED-ORT-22,W-ORT,Orthopedics,Orthopedics,ward,none,,any,cleaning,2026-11-07T05:54:00-06:00
+BED-ORT-23,W-ORT,Orthopedics,Orthopedics,ward,none,,any,available,2026-11-07T04:25:00-06:00
+BED-ORT-24,W-ORT,Orthopedics,Orthopedics,ward,none,,any,available,2026-11-07T02:49:00-06:00
+BED-ORT-25,W-ORT,Orthopedics,Orthopedics,ward,none,,any,available,2026-11-07T02:09:00-06:00
+BED-ORT-26,W-ORT,Orthopedics,Orthopedics,ward,none,,any,available,2026-11-07T05:37:00-06:00
+BED-ORT-27,W-ORT,Orthopedics,Orthopedics,ward,none,,any,available,2026-11-07T04:45:00-06:00
+BED-ORT-28,W-ORT,Orthopedics,Orthopedics,ward,none,,any,available,2026-11-07T05:04:00-06:00
+BED-SUR-01,W-SUR,Surgical,Surgery,ward,contact,telemetry,any,occupied,2026-11-06T11:55:30.115217-06:00
+BED-SUR-02,W-SUR,Surgical,Surgery,ward,contact,telemetry,any,occupied,2026-11-06T04:12:49.159527-06:00
+BED-SUR-03,W-SUR,Surgical,Surgery,ward,none,telemetry,any,occupied,2026-11-05T10:47:00.053269-06:00
+BED-SUR-04,W-SUR,Surgical,Surgery,ward,none,telemetry,any,occupied,2026-11-06T04:22:05.603239-06:00
+BED-SUR-05,W-SUR,Surgical,Surgery,ward,none,telemetry,any,occupied,2026-11-06T07:24:55.823140-06:00
+BED-SUR-06,W-SUR,Surgical,Surgery,ward,none,telemetry,any,occupied,2026-11-06T11:29:15.550528-06:00
+BED-SUR-07,W-SUR,Surgical,Surgery,ward,none,telemetry,any,occupied,2026-11-05T10:45:45.380425-06:00
+BED-SUR-08,W-SUR,Surgical,Surgery,ward,none,telemetry,any,occupied,2026-11-06T15:37:38.045696-06:00
+BED-SUR-09,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T11:33:28.855856-06:00
+BED-SUR-10,W-SUR,Surgical,Surgery,ward,none,bariatric,any,occupied,2026-11-06T08:38:55.407906-06:00
+BED-SUR-11,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-03T16:40:38.011022-06:00
+BED-SUR-12,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T04:29:04.192173-06:00
+BED-SUR-13,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T02:58:27.063808-06:00
+BED-SUR-14,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T18:22:16.738719-06:00
+BED-SUR-15,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T11:30:43.446132-06:00
+BED-SUR-16,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T15:59:04.556050-06:00
+BED-SUR-17,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T04:08:02.570444-06:00
+BED-SUR-18,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T15:08:58.691409-06:00
+BED-SUR-19,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T06:00:46.149933-06:00
+BED-SUR-20,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T12:04:48.870634-06:00
+BED-SUR-21,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T04:02:19.387399-06:00
+BED-SUR-22,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T12:58:47.421838-06:00
+BED-SUR-23,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T15:46:27.795259-06:00
+BED-SUR-24,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T13:12:31.700238-06:00
+BED-SUR-25,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T06:00:29.014975-06:00
+BED-SUR-26,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T23:27:36.580182-06:00
+BED-SUR-27,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T03:50:05.015687-06:00
+BED-SUR-28,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T12:21:11.358954-06:00
+BED-SUR-29,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T02:06:54.485298-06:00
+BED-SUR-30,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T07:35:51.020589-06:00
+BED-SUR-31,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-04T22:12:56.816922-06:00
+BED-SUR-32,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T04:20:51.185815-06:00
+BED-SUR-33,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-05T23:29:07.115315-06:00
+BED-SUR-34,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-06T01:30:36.665631-06:00
+BED-SUR-35,W-SUR,Surgical,Surgery,ward,none,,any,reserved,2026-11-07T07:00:00-06:00
+BED-SUR-36,W-SUR,Surgical,Surgery,ward,none,,any,cleaning,2026-11-07T06:40:00-06:00
+BED-SUR-37,W-SUR,Surgical,Surgery,ward,none,,any,cleaning,2026-11-07T06:50:00-06:00
+BED-SUR-38,W-SUR,Surgical,Surgery,ward,none,,any,occupied,2026-11-04T22:23:01.795081-06:00
+BED-SUR-39,W-SUR,Surgical,Surgery,ward,none,,any,available,2026-11-07T06:06:00-06:00
+BED-SUR-40,W-SUR,Surgical,Surgery,ward,none,,any,available,2026-11-07T04:41:00-06:00
+BED-MSA-01,W-MSA,MedSurg A,Medicine,ward,contact,telemetry;dialysis,any,occupied,2026-11-05T05:57:15.111934-06:00
+BED-MSA-02,W-MSA,MedSurg A,Medicine,ward,contact,telemetry;dialysis,any,occupied,2026-11-06T04:02:02.424081-06:00
+BED-MSA-03,W-MSA,MedSurg A,Medicine,ward,contact,telemetry,any,occupied,2026-11-06T17:48:20.071695-06:00
+BED-MSA-04,W-MSA,MedSurg A,Medicine,ward,contact,telemetry,any,occupied,2026-11-05T21:28:35.139892-06:00
+BED-MSA-05,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-05T23:41:07.184344-06:00
+BED-MSA-06,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T11:30:59.100768-06:00
+BED-MSA-07,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T12:53:48.762851-06:00
+BED-MSA-08,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T18:31:13.929640-06:00
+BED-MSA-09,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T14:17:44.872316-06:00
+BED-MSA-10,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T14:25:14.904345-06:00
+BED-MSA-11,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T10:48:21.284459-06:00
+BED-MSA-12,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T14:09:10.596504-06:00
+BED-MSA-13,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-05T15:04:38.871942-06:00
+BED-MSA-14,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-03T21:11:20.150045-06:00
+BED-MSA-15,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T16:01:26.876457-06:00
+BED-MSA-16,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-04T19:15:48.552315-06:00
+BED-MSA-17,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,reserved,2026-11-07T07:00:00-06:00
+BED-MSA-18,W-MSA,MedSurg A,Medicine,ward,none,telemetry,any,occupied,2026-11-06T19:54:10.637902-06:00
+BED-MSA-19,W-MSA,MedSurg A,Medicine,ward,none,bariatric,any,occupied,2026-11-03T21:24:07.978913-06:00
+BED-MSA-20,W-MSA,MedSurg A,Medicine,ward,none,bariatric,any,occupied,2026-11-06T04:26:53.643983-06:00
+BED-MSA-21,W-MSA,MedSurg A,Medicine,ward,none,bariatric,any,occupied,2026-11-06T22:37:29.013013-06:00
+BED-MSA-22,W-MSA,MedSurg A,Medicine,ward,none,bariatric,any,occupied,2026-11-05T04:54:49.193679-06:00
+BED-MSA-23,W-MSA,MedSurg A,Medicine,ward,droplet,,any,occupied,2026-11-06T11:58:46.972584-06:00
+BED-MSA-24,W-MSA,MedSurg A,Medicine,ward,droplet,,any,occupied,2026-11-06T09:27:11.077731-06:00
+BED-MSA-25,W-MSA,MedSurg A,Medicine,ward,droplet,,any,occupied,2026-11-06T11:50:49.737025-06:00
+BED-MSA-26,W-MSA,MedSurg A,Medicine,ward,droplet,,any,occupied,2026-11-06T11:29:19.741365-06:00
+BED-MSA-27,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T13:17:35.452355-06:00
+BED-MSA-28,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T21:42:09.973323-06:00
+BED-MSA-29,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T17:12:08.151172-06:00
+BED-MSA-30,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T13:09:34.138825-06:00
+BED-MSA-31,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T08:41:29.274693-06:00
+BED-MSA-32,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T03:12:19.592255-06:00
+BED-MSA-33,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T22:26:56.557701-06:00
+BED-MSA-34,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T12:38:56.562420-06:00
+BED-MSA-35,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T10:09:22.056122-06:00
+BED-MSA-36,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T10:46:27.094366-06:00
+BED-MSA-37,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T13:07:35.554172-06:00
+BED-MSA-38,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T01:25:48.339911-06:00
+BED-MSA-39,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T15:36:07.567418-06:00
+BED-MSA-40,W-MSA,MedSurg A,Medicine,ward,none,,any,reserved,2026-11-07T07:00:00-06:00
+BED-MSA-41,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T03:02:49.952339-06:00
+BED-MSA-42,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T20:27:08.126625-06:00
+BED-MSA-43,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T02:36:53.148933-06:00
+BED-MSA-44,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T23:44:00.238789-06:00
+BED-MSA-45,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T15:50:33.474644-06:00
+BED-MSA-46,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T16:16:36.095857-06:00
+BED-MSA-47,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-04T20:01:24.230579-06:00
+BED-MSA-48,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T00:48:04.411015-06:00
+BED-MSA-49,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T13:12:39.343666-06:00
+BED-MSA-50,W-MSA,MedSurg A,Medicine,ward,none,,any,cleaning,2026-11-07T06:37:00-06:00
+BED-MSA-51,W-MSA,MedSurg A,Medicine,ward,none,,any,cleaning,2026-11-07T06:00:00-06:00
+BED-MSA-52,W-MSA,MedSurg A,Medicine,ward,none,,any,cleaning,2026-11-07T06:29:00-06:00
+BED-MSA-53,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T07:09:55.489921-06:00
+BED-MSA-54,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T09:49:09.976129-06:00
+BED-MSA-55,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-04T07:31:26.750078-06:00
+BED-MSA-56,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T17:42:11.635396-06:00
+BED-MSA-57,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T08:48:59.655165-06:00
+BED-MSA-58,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T17:41:23.649572-06:00
+BED-MSA-59,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T17:41:36.958665-06:00
+BED-MSA-60,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T07:36:57.020694-06:00
+BED-MSA-61,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T08:54:54.051917-06:00
+BED-MSA-62,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T13:01:20.955053-06:00
+BED-MSA-63,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T22:24:41.072167-06:00
+BED-MSA-64,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-04T19:42:56.304241-06:00
+BED-MSA-65,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T03:23:39.400290-06:00
+BED-MSA-66,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T04:17:51.029884-06:00
+BED-MSA-67,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-04T22:16:38.586485-06:00
+BED-MSA-68,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T08:02:57.910128-06:00
+BED-MSA-69,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-04T22:02:33.154534-06:00
+BED-MSA-70,W-MSA,MedSurg A,Medicine,ward,none,,any,blocked_maintenance,2026-11-04T23:03:46.142050-06:00
+BED-MSA-71,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-04T06:25:38.439848-06:00
+BED-MSA-72,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T01:46:45.249550-06:00
+BED-MSA-73,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T07:24:19.377717-06:00
+BED-MSA-74,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T09:10:59.752122-06:00
+BED-MSA-75,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T04:35:43.284311-06:00
+BED-MSA-76,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-05T20:53:59.363779-06:00
+BED-MSA-77,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T09:59:50.288087-06:00
+BED-MSA-78,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T00:51:33.652553-06:00
+BED-MSA-79,W-MSA,MedSurg A,Medicine,ward,none,,any,occupied,2026-11-06T10:33:06.862825-06:00
+BED-MSA-80,W-MSA,MedSurg A,Medicine,ward,none,,male,occupied,2026-11-05T18:07:04.686171-06:00
+BED-MSA-81,W-MSA,MedSurg A,Medicine,ward,none,,male,occupied,2026-11-06T00:15:01.640585-06:00
+BED-MSA-82,W-MSA,MedSurg A,Medicine,ward,none,,male,occupied,2026-11-06T13:16:36.118205-06:00
+BED-MSA-83,W-MSA,MedSurg A,Medicine,ward,none,,male,occupied,2026-11-06T04:54:56.644102-06:00
+BED-MSA-84,W-MSA,MedSurg A,Medicine,ward,none,,female,occupied,2026-11-06T04:05:22.989680-06:00
+BED-MSA-85,W-MSA,MedSurg A,Medicine,ward,none,,female,occupied,2026-11-05T01:24:54.801908-06:00
+BED-MSA-86,W-MSA,MedSurg A,Medicine,ward,none,,female,occupied,2026-11-05T12:57:09.145670-06:00
+BED-MSA-87,W-MSA,MedSurg A,Medicine,ward,none,,female,occupied,2026-11-05T08:04:11.512008-06:00
+BED-MSB-01,W-MSB,MedSurg B,Medicine,ward,contact,telemetry;dialysis,any,occupied,2026-11-06T02:34:12.046922-06:00
+BED-MSB-02,W-MSB,MedSurg B,Medicine,ward,contact,telemetry;dialysis,any,occupied,2026-11-06T13:01:02.855999-06:00
+BED-MSB-03,W-MSB,MedSurg B,Medicine,ward,contact,telemetry,any,occupied,2026-11-05T21:43:04.307238-06:00
+BED-MSB-04,W-MSB,MedSurg B,Medicine,ward,contact,telemetry,any,occupied,2026-11-06T05:34:19.393941-06:00
+BED-MSB-05,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-06T07:54:21.578082-06:00
+BED-MSB-06,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-05T16:17:04.496910-06:00
+BED-MSB-07,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-05T22:19:51.229987-06:00
+BED-MSB-08,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-06T21:00:45.302044-06:00
+BED-MSB-09,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-06T01:23:18.288785-06:00
+BED-MSB-10,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-05T23:04:48.219654-06:00
+BED-MSB-11,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-05T16:11:28.304405-06:00
+BED-MSB-12,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-05T15:01:12.819472-06:00
+BED-MSB-13,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-06T09:01:29.086372-06:00
+BED-MSB-14,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-06T16:40:57.128947-06:00
+BED-MSB-15,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-06T03:46:33.881326-06:00
+BED-MSB-16,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-06T08:50:28.347073-06:00
+BED-MSB-17,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-05T06:37:39.758304-06:00
+BED-MSB-18,W-MSB,MedSurg B,Medicine,ward,none,telemetry,any,occupied,2026-11-04T22:23:42.870792-06:00
+BED-MSB-19,W-MSB,MedSurg B,Medicine,ward,none,bariatric,any,occupied,2026-11-06T02:31:37.923988-06:00
+BED-MSB-20,W-MSB,MedSurg B,Medicine,ward,none,bariatric,any,occupied,2026-11-06T06:13:00.808027-06:00
+BED-MSB-21,W-MSB,MedSurg B,Medicine,ward,none,bariatric,any,occupied,2026-11-06T15:13:20.546873-06:00
+BED-MSB-22,W-MSB,MedSurg B,Medicine,ward,none,bariatric,any,occupied,2026-11-06T18:49:55.586016-06:00
+BED-MSB-23,W-MSB,MedSurg B,Medicine,ward,droplet,,any,occupied,2026-11-06T10:22:04.766781-06:00
+BED-MSB-24,W-MSB,MedSurg B,Medicine,ward,droplet,,any,occupied,2026-11-04T15:31:06.013781-06:00
+BED-MSB-25,W-MSB,MedSurg B,Medicine,ward,droplet,,any,occupied,2026-11-04T16:07:40.619247-06:00
+BED-MSB-26,W-MSB,MedSurg B,Medicine,ward,droplet,,any,occupied,2026-11-04T15:17:24.012869-06:00
+BED-MSB-27,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T23:36:47.690424-06:00
+BED-MSB-28,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T15:32:32.458275-06:00
+BED-MSB-29,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T01:58:50.992877-06:00
+BED-MSB-30,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-04T14:49:28.521824-06:00
+BED-MSB-31,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-04T04:19:52.200588-06:00
+BED-MSB-32,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T07:04:50.287067-06:00
+BED-MSB-33,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-03T16:09:11.777936-06:00
+BED-MSB-34,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T23:13:23.864388-06:00
+BED-MSB-35,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-04T15:34:39.514233-06:00
+BED-MSB-36,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T10:15:40.394663-06:00
+BED-MSB-37,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T05:28:40.986196-06:00
+BED-MSB-38,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T19:38:20.761832-06:00
+BED-MSB-39,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T04:16:05.624570-06:00
+BED-MSB-40,W-MSB,MedSurg B,Medicine,ward,none,,any,reserved,2026-11-07T07:00:00-06:00
+BED-MSB-41,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T14:38:34.424469-06:00
+BED-MSB-42,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T13:14:42.596675-06:00
+BED-MSB-43,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T18:56:03.117533-06:00
+BED-MSB-44,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T07:10:04.834706-06:00
+BED-MSB-45,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-04T17:14:56.579351-06:00
+BED-MSB-46,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T19:27:47.638301-06:00
+BED-MSB-47,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T16:46:25.619709-06:00
+BED-MSB-48,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T04:08:03.419104-06:00
+BED-MSB-49,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-04T17:23:47.149111-06:00
+BED-MSB-50,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-03T10:48:09.268573-06:00
+BED-MSB-51,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T00:31:29.922793-06:00
+BED-MSB-52,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T02:22:19.378299-06:00
+BED-MSB-53,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T10:26:47.907695-06:00
+BED-MSB-54,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T19:50:53.908033-06:00
+BED-MSB-55,W-MSB,MedSurg B,Medicine,ward,none,,any,reserved,2026-11-07T07:00:00-06:00
+BED-MSB-56,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T22:07:27.152765-06:00
+BED-MSB-57,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T12:27:48.989761-06:00
+BED-MSB-58,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T06:38:44.084173-06:00
+BED-MSB-59,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-04T20:26:32.989022-06:00
+BED-MSB-60,W-MSB,MedSurg B,Medicine,ward,none,,any,cleaning,2026-11-07T06:39:00-06:00
+BED-MSB-61,W-MSB,MedSurg B,Medicine,ward,none,,any,cleaning,2026-11-07T06:31:00-06:00
+BED-MSB-62,W-MSB,MedSurg B,Medicine,ward,none,,any,cleaning,2026-11-07T06:06:00-06:00
+BED-MSB-63,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T07:46:30.739420-06:00
+BED-MSB-64,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-04T21:34:31.560464-06:00
+BED-MSB-65,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T23:29:03.389476-06:00
+BED-MSB-66,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T11:51:34.271325-06:00
+BED-MSB-67,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-03T02:27:47.394882-06:00
+BED-MSB-68,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T03:22:09.079009-06:00
+BED-MSB-69,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T14:03:36.441664-06:00
+BED-MSB-70,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T13:33:23.651210-06:00
+BED-MSB-71,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T18:35:01.435198-06:00
+BED-MSB-72,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T17:30:26.240544-06:00
+BED-MSB-73,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T06:27:07.072489-06:00
+BED-MSB-74,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T08:11:14.980109-06:00
+BED-MSB-75,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T08:24:09.027532-06:00
+BED-MSB-76,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-05T12:56:16.624145-06:00
+BED-MSB-77,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T05:50:32.453604-06:00
+BED-MSB-78,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T11:01:04.614555-06:00
+BED-MSB-79,W-MSB,MedSurg B,Medicine,ward,none,,any,occupied,2026-11-06T15:54:29.654415-06:00
+BED-MSB-80,W-MSB,MedSurg B,Medicine,ward,none,,male,occupied,2026-11-04T15:13:47.827102-06:00
+BED-MSB-81,W-MSB,MedSurg B,Medicine,ward,none,,male,occupied,2026-11-06T08:24:28.730775-06:00
+BED-MSB-82,W-MSB,MedSurg B,Medicine,ward,none,,male,occupied,2026-11-06T14:05:05.713233-06:00
+BED-MSB-83,W-MSB,MedSurg B,Medicine,ward,none,,male,occupied,2026-11-06T01:24:07.910760-06:00
+BED-MSB-84,W-MSB,MedSurg B,Medicine,ward,none,,female,occupied,2026-11-05T21:43:53.568545-06:00
+BED-MSB-85,W-MSB,MedSurg B,Medicine,ward,none,,female,occupied,2026-11-05T14:51:49.804144-06:00
+BED-MSB-86,W-MSB,MedSurg B,Medicine,ward,none,,female,occupied,2026-11-06T06:21:17.671501-06:00
+BED-MSB-87,W-MSB,MedSurg B,Medicine,ward,none,,female,occupied,2026-11-03T20:23:46.526584-06:00

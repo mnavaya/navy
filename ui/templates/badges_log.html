@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Badge access log · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div><h2>Badge access log</h2><div class="meta">Last 100 events</div></div>
+  <a class="btn secondary" href="/badges">Back</a>
+</div>
+<div class="card">{% include "partials/badge_events.html" %}</div>
+{% endblock %}

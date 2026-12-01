@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Sign in · Morut Ops{% endblock %}
+{% block anon %}
+<div class="login-wrap">
+  <div class="login-card">
+    <div class="brand" style="padding:0 0 8px; color:inherit">
+      <div class="brand-mark">M</div>
+      <div>
+        <h1 style="color:var(--ink)">Morut</h1>
+        <p class="lead" style="margin:0">Hospital ops &amp; finance console</p>
+      </div>
+    </div>
+    <p class="lead">Synthetic demo environment. Sign in with a demo role account or badge.</p>
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+    <form method="post" action="/login">
+      {% if csrf_token %}<input type="hidden" name="csrf_token" value="{{ csrf_token }}" />{% endif %}
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" autocomplete="username" required autofocus />
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required />
+      <div style="margin-top:18px">
+        <button class="btn" type="submit" style="width:100%">Sign in</button>
+      </div>
+    </form>
+    {% if badge_login_enabled %}
+    <hr style="margin:20px 0;border:none;border-top:1px solid var(--line,#d8e0ea)" />
+    <h3 style="margin:0 0 8px;font-size:1rem">Badge login</h3>
+    <form method="post" action="/login/badge">
+      {% if csrf_token %}<input type="hidden" name="csrf_token" value="{{ csrf_token }}" />{% endif %}
+      <label for="badge_id">Badge ID</label>
+      <input id="badge_id" name="badge_id" type="text" autocomplete="off" placeholder="BADGE-OPS-001" required />
+      <label for="badge_pin">PIN <span class="muted">(required for high-privilege roles)</span></label>
+      <input id="badge_pin" name="pin" type="password" autocomplete="off" />
+      <div style="margin-top:18px">
+        <button class="btn secondary" type="submit" style="width:100%">Sign in with badge</button>
+      </div>
+    </form>
+    {% endif %}
+    <p class="muted" style="margin-top:16px">Roles: admin · cfo_demo · ops_demo · analyst_demo · security_demo</p>
+  </div>
+</div>
+<div class="banner" style="position:fixed;bottom:0;left:0;right:0">{{ banner }}</div>
+{% endblock %}

@@ -1,0 +1,95 @@
+/// table stubs — columns summarized; full typing in M
+
+table DimDate
+  column DateKey: int64
+  column Date: date
+  column IsWeekend: boolean
+  column MonthStart: date
+
+table DimWard
+  column WardKey: string
+  column WardId: string
+  column WardName: string
+
+table DimCostCenter
+  column CostCenterId: string
+  column CostCenterName: string
+  column WardName: string
+
+table DimBed
+  column BedId: string
+  column WardId: string
+  column Status: string
+
+table DimSource
+  column SourceKey: string
+
+table DimPayer
+  column PayerClass: string
+
+table DimShift
+  column ShiftKey: string
+
+table FactEncounter
+  column EncounterId: string
+  column PatientId: string  /// hide from NLQ
+  column ArrivalDateKey: int64
+  column BoardingHours: double
+  column CurrentStatus: string
+  column SourceKey: string
+
+table FactBedEvent
+  column EventId: string
+  column BedId: string
+  column EncounterId: string
+  column EventDateKey: int64
+
+table FactWaitHour
+  column WaitDateKey: int64
+  column Area: string
+  column Arrivals: int64
+  column Lwbs: int64
+
+table FactStaffing
+  column ShiftDateKey: int64
+  column ShiftKey: string
+  column WardName: string
+  column RnGap: int64
+
+table FactMedsWardDay
+  column MedDateKey: int64
+  column WardId: string
+
+table FactAllocation
+  column AllocationId: string
+  column AllocationDateKey: int64
+  column Status: string
+  column ProposedBedId: string
+  column EncounterId: string
+
+table FactRevenueDaily
+  column RevDateKey: int64
+  column CostCenterId: string
+  column SourceKey: string
+  column PayerClass: string
+  column IsPartialDay: int64
+  column IsCompleteDay: boolean
+
+table FactExpenseDaily
+  column ExpDateKey: int64
+  column CostCenterId: string
+  column ExpenseCategory: string
+  column IsCompleteDay: boolean
+
+table FactBudgetMonthly
+  column MonthStartDateKey: int64
+  column CostCenterId: string
+
+table FactARAging
+  column SnapshotDateKey: int64
+  column PayerClass: string
+  column DaysInAR: double
+
+table FactFinanceKPI
+  column KpiDateKey: int64
+  column IsCompleteDay: boolean

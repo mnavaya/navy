@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Briefs · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Latest briefs</h2>
+    <div class="meta">Quick view · full library in <a href="/reports">Reports</a></div>
+  </div>
+</div>
+<div class="grid two">
+  {% if ops_html %}
+  <div class="card">
+    <h3>Ops morning brief {% if ops_name %}<span class="muted">{{ ops_name }}</span>{% endif %}</h3>
+    <div class="prose">{{ ops_html|safe }}</div>
+  </div>
+  {% endif %}
+  {% if cfo_html %}
+  <div class="card">
+    <h3>CFO brief {% if cfo_name %}<span class="muted">{{ cfo_name }}</span>{% endif %}</h3>
+    <div class="prose">{{ cfo_html|safe }}</div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

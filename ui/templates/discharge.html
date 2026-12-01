@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Discharge · Morut{% endblock %}
+{% block content %}
+<div class="topbar"><div><h2>Discharge</h2><div class="meta">Operational LOS benchmarks only — not clinical readiness</div></div></div>
+<div class="grid two">
+  <div class="card">
+    <h3>Discharge before noon (DBN)</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Ward</th><th>Discharges</th><th>DBN %</th></tr></thead>
+      <tbody>{% for r in dbn %}<tr><td>{{ r.ward_id }}</td><td>{{ r.discharges }}</td><td>{{ r.dbn_rate }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </div>
+  <div class="card">
+    <h3>Avoidable-day review list (beyond P90)</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Encounter</th><th>Ward</th><th>LOS h</th><th>P90</th><th>Excess d</th></tr></thead>
+      <tbody>
+      {% for r in avoid %}
+        <tr><td>{{ r.encounter_id }}</td><td>{{ r.ward_id }}</td><td>{{ r.los_so_far_h }}</td><td>{{ r.p90_h }}</td><td>{{ r.excess_days }}</td></tr>
+      {% else %}<tr><td colspan="5" class="muted">None</td></tr>{% endfor %}
+      </tbody>
+    </table></div>
+  </div>
+</div>
+<div class="card" style="margin-top:16px">
+  <h3>Expected discharges (current inpatients)</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Encounter</th><th>Ward</th><th>Bed</th><th>LOS h</th><th>Median</th><th>P90</th><th>Expected DC (CT)</th><th>Outlier</th></tr></thead>
+    <tbody>
+    {% for r in expected %}
+      <tr>
+        <td>{{ r.encounter_id }}</td><td>{{ r.ward_id }}</td><td>{{ r.bed_id }}</td>
+        <td>{{ r.los_so_far_h }}</td><td>{{ r.median_h }}</td><td>{{ r.p90_h }}</td>
+        <td>{{ r.expected_discharge_ts }}</td>
+        <td>{% if r.los_outlier %}<span class="badge high">yes</span>{% else %}—{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endblock %}

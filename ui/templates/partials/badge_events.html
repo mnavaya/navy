@@ -1,0 +1,17 @@
+<table class="data">
+  <thead><tr><th>When</th><th>Badge</th><th>User</th><th>Place</th><th>Result</th><th>Reason</th></tr></thead>
+  <tbody>
+  {% for e in events %}
+    <tr>
+      <td>{{ to_chicago(e.ts) }}</td>
+      <td><code>{{ e.badge_id }}</code></td>
+      <td>{{ e.username or "—" }}</td>
+      <td>{{ e.place_id }}</td>
+      <td>{% if e.result == "grant" %}<span style="color:#2a9d8f">grant</span>{% else %}<span style="color:#e76f51">deny</span>{% endif %}</td>
+      <td class="muted">{{ e.reason }}</td>
+    </tr>
+  {% else %}
+    <tr><td colspan="6" class="muted">No events yet.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>

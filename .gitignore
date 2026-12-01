@@ -1,0 +1,43 @@
+# secrets & credentials (never commit)
+.secrets/
+users.json
+users.tmp
+users.json.*
+*demo_passwords*
+*demo_badge_pins*
+*badge_pins*
+.env
+.env.*
+*.pem
+*.key
+*.token
+.config/
+deed-page/
+
+# runtime data (regenerated locally; see README)
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+ui/data/
+modules/data/audit_log.jsonl
+
+# python / tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# binaries, tunnels, backups
+tools/
+cloudflared*
+*.bak
+*.tmp
+*.zip
+*.tar.gz
+*.docx
+.DS_Store

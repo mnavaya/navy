@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Denials &amp; Revenue Integrity · Morut{% endblock %}
+{% block content %}
+<div class="topbar"><div><h2>Denials &amp; revenue integrity</h2><div class="meta">Batch-level synthetic risk · price transparency checklist</div></div></div>
+{% if has_denials and backtest %}
+<div class="card" style="margin-bottom:16px">
+  <h3>Backtest</h3>
+  <div class="grid kpi">
+    <div class="card kpi"><div class="label">AUC</div><div class="value">{{ '%.3f'|format(backtest.auc) }}</div></div>
+    <div class="card kpi"><div class="label">Cutoff date</div><div class="value" style="font-size:18px">{{ backtest.cutoff_date }}</div></div>
+  </div>
+  <p class="error" style="margin-top:12px">{{ auc_caveat }}</p>
+</div>
+<div class="grid two" style="margin-bottom:16px">
+  <div class="card">
+    <h3>Risk by payer</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Payer</th><th>Gross</th><th>Denials</th><th>Rate %</th><th>Mean risk</th></tr></thead>
+      <tbody>{% for r in risk_payer %}<tr><td>{{ r.payer_class }}</td><td>{{ '%.0f'|format(r.gross) }}</td><td>{{ '%.0f'|format(r.denials) }}</td><td>{{ r.denial_rate_pct }}</td><td>{{ r.mean_risk }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </div>
+  <div class="card">
+    <h3>Risk by cost center</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Cost center</th><th>Gross</th><th>Denials</th><th>Rate %</th><th>Mean risk</th></tr></thead>
+      <tbody>{% for r in risk_cc %}<tr><td>{{ r.cost_center_id }}</td><td>{{ '%.0f'|format(r.gross) }}</td><td>{{ '%.0f'|format(r.denials) }}</td><td>{{ r.denial_rate_pct }}</td><td>{{ r.mean_risk }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </div>
+</div>
+{% endif %}
+{% if has_pt and checklist %}
+<div class="card">
+  <h3>CMS Hospital Price Transparency checklist (45 CFR Part 180)</h3>
+  <p class="muted">Status defaults to <code>unknown</code> — no machine-readable file audited in this project.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>ID</th><th>Requirement</th><th>CFR</th><th>Status</th><th>Source</th></tr></thead>
+    <tbody>
+    {% for r in checklist %}
+      <tr>
+        <td>{{ r.id }}</td><td>{{ r.requirement }}</td><td>{{ r.cfr }}</td>
+        <td><span class="badge pending">{{ r.status }}</span></td>
+        <td>{% if r.source %}<a href="{{ r.source }}" target="_blank" rel="noopener">CMS</a>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+{% endif %}
+{% endblock %}

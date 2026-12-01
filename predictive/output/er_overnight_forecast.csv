@@ -1,0 +1,10 @@
+series,hour,next_night,door_to_provider_min_forecast,pi80_low,pi80_high,backtest_mae_min,backtest_mape_pct,lwbs_prob_ge1,lwbs_expected_count,lwbs_backtest_brier,lwbs_backtest_mae_count,backtest_n,label
+er_overnight,22,2026-11-04 overnight,18.4,15.2,20.1,2.19,,0.069,0.07,0.008,0.07,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,23,2026-11-04 overnight,19.6,12.5,22.5,4.2,26.0,0.069,0.07,0.066,0.13,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,0,2026-11-04 overnight,27.2,22.7,37.6,5.53,,0.0,0.0,0.0,0.0,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,1,2026-11-04 overnight,28.2,20.5,33.1,4.85,,0.069,0.07,0.143,0.19,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,2,2026-11-04 overnight,28.4,19.9,33.0,4.6,19.6,0.034,0.03,0.071,0.1,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,3,2026-11-04 overnight,29.1,18.8,34.9,6.49,,0.0,0.0,0.0,0.0,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,4,2026-11-04 overnight,28.6,18.6,33.4,5.58,,0.0,0.0,0.0,0.0,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,5,2026-11-04 overnight,29.0,21.3,37.0,4.77,,0.034,0.03,0.001,0.03,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"
+er_overnight,6,2026-11-04 overnight,27.9,18.9,35.5,5.44,21.4,0.0,0.0,0.001,0.0,14,"SYNTHETIC-DATA FORECAST - operational decision support only; not clinical, not patient-level"

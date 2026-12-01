@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}CCTV · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>CCTV panel</h2>
+    <div class="meta">{{ note }}</div>
+  </div>
+  <a class="btn secondary" href="/security">Security</a>
+</div>
+<div class="error">VMS adapter stub ({{ vms.vendor }}): {{ vms.note }} Notification/paging stub also NOT WIRED.</div>
+<div class="grid three" style="margin-top:16px">
+  {% for cam in cameras %}
+  <div class="card">
+    <h3>{{ cam.id }}</h3>
+    <p class="muted">{{ cam.ward_id }} · {{ cam.zone }} · {{ cam.privacy }} · VMS {{ cam.vms }}</p>
+    <div style="background:#0b1f3a;color:#9bb4d2;border-radius:10px;height:140px;display:grid;place-items:center;font-size:13px;text-align:center;padding:12px">
+      No feed connected<br/><span style="opacity:.7">Configure RTSP/HLS in registry</span>
+    </div>
+    <form method="post" action="/security/cctv/{{ cam.id }}/view" style="margin-top:10px">
+      <button class="btn sm secondary" type="submit">Log view attempt</button>
+    </form>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

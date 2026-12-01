@@ -1,0 +1,22 @@
+<div class="table-wrap"><table>
+  <thead><tr><th>ID</th><th>When (CT)</th><th>Ward</th><th>Code</th><th>Sev</th><th>Status</th><th>Ack min</th><th></th></tr></thead>
+  <tbody>
+  {% for a in alerts %}
+    <tr {% if a.status != 'resolved' and a.escalated %}style="background:#fde8e3"{% endif %}>
+      <td><a href="/security/alert/{{ a.id }}">{{ a.id }}</a></td>
+      <td>{{ to_chicago(a.raised_at) }}</td>
+      <td>{{ a.ward_id }}{% if a.location %} · {{ a.location }}{% endif %}</td>
+      <td>{{ a.code_label }}</td>
+      <td><span class="badge {% if a.severity in ['high','critical'] %}high{% endif %}">{{ a.severity }}</span></td>
+      <td>
+        <span class="badge {% if a.status=='resolved' %}approved{% else %}pending{% endif %}">{{ a.status }}</span>
+        {% if a.escalated and a.status=='raised' %}<span class="badge high">ESCALATED</span>{% endif %}
+      </td>
+      <td>{{ a.metrics.ack_minutes if a.metrics.ack_minutes is not none else '—' }}</td>
+      <td><a class="btn sm" href="/security/alert/{{ a.id }}">Open</a></td>
+    </tr>
+  {% else %}
+    <tr><td colspan="8" class="muted">No alerts</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>

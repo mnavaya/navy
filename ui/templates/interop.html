@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Interop · Morut{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <h2>Interoperability (FHIR R4)</h2>
+    <div class="meta">{{ note }}</div>
+  </div>
+  <a class="btn" href="/interop/download">Download bundle</a>
+</div>
+<div class="card">
+  <h3>Validation</h3>
+  {% if validation.ok %}
+    <p><span class="badge approved">Valid</span> {{ validation.error_count }} errors</p>
+  {% else %}
+    <p class="error">{{ validation.error_count }} errors</p>
+    <ul>{% for e in validation.errors %}<li>{{ e }}</li>{% endfor %}</ul>
+  {% endif %}
+  <h3>Resource counts</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Resource</th><th>Count</th></tr></thead>
+    <tbody>{% for k,v in resource_counts.items() %}<tr><td>{{ k }}</td><td>{{ v }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="muted" style="margin-top:12px">
+    Specs: <a href="https://hl7.org/fhir/R4/encounter.html" target="_blank" rel="noopener">Encounter</a> ·
+    <a href="https://hl7.org/fhir/R4/location.html" target="_blank" rel="noopener">Location</a> ·
+    <a href="https://hl7.org/fhir/R4/patient.html" target="_blank" rel="noopener">Patient</a>
+  </p>
+</div>
+{% endblock %}

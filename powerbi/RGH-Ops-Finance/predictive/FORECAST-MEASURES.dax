@@ -1,0 +1,26 @@
+// RGH predictive layer — SYNTHETIC-DATA FORECASTS. Decision support only; no patient-level/clinical predictions.
+// Load the Fcst*.m queries in this folder. Relate FcstArrivals[date] and FcstBedCensus[date] to DimDate[Date] (many-to-one, single direction)
+// if your DimDate covers the forecast horizon; otherwise keep them disconnected.
+
+Fcst Arrivals = SUM ( FcstArrivals[forecast] )
+Fcst Arrivals PI Low = SUM ( FcstArrivals[pi80_low] )
+Fcst Arrivals PI High = SUM ( FcstArrivals[pi80_high] )
+Fcst Arrivals Backtest MAPE % = AVERAGE ( FcstArrivals[backtest_mape_pct] )   // per series; do not sum
+
+Fcst ER Overnight D2P (min) = AVERAGE ( FcstErOvernight[door_to_provider_min_forecast] )
+Fcst ER Overnight Expected LWBS = SUM ( FcstErOvernight[lwbs_expected_count] )
+Fcst ER Overnight Max LWBS Prob = MAX ( FcstErOvernight[lwbs_prob_ge1] )
+
+Fcst Census = CALCULATE ( SUM ( FcstBedCensus[forecast] ), FcstBedCensus[series] = "census" )
+Fcst Staffed Beds = CALCULATE ( SUM ( FcstBedCensus[staffed_beds] ), FcstBedCensus[series] = "census" )
+Fcst Occupancy % = DIVIDE ( [Fcst Census], [Fcst Staffed Beds] )
+Fcst Boarder Demand P90 = CALCULATE ( SUM ( FcstBedCensus[boarder_demand_pi80_high] ), FcstBedCensus[series] = "census" )
+
+Fcst High-Risk Shifts = CALCULATE ( COUNTROWS ( FcstStaffingRisk ), FcstStaffingRisk[risk_band] = "high" )
+Fcst Expected Short Shifts 7d = SUM ( FcstStaffingRisk[next7_expected_short_shifts] )
+
+Fcst Month-End Net Revenue = CALCULATE ( SUM ( FcstFinanceMonthEnd[month_end_projection] ), FcstFinanceMonthEnd[metric] = "net_revenue" )
+Fcst Month-End Expense = CALCULATE ( SUM ( FcstFinanceMonthEnd[month_end_projection] ), FcstFinanceMonthEnd[metric] = "total_expense" )
+Fcst Month-End OT $ = CALCULATE ( SUM ( FcstFinanceMonthEnd[month_end_projection] ), FcstFinanceMonthEnd[metric] = "overtime_dollars" )
+Fcst Month-End Margin % = DIVIDE ( [Fcst Month-End Net Revenue] - [Fcst Month-End Expense], [Fcst Month-End Net Revenue] )
+// Budget variance for November: NOT AVAILABLE (no November rows in budget_monthly.csv). Do not fabricate.

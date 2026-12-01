@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Enroll MFA · Morut{% endblock %}
+{% block anon %}
+<div class="login-wrap">
+  <div class="login-card">
+    <h1>Enroll authenticator</h1>
+    <p class="lead">MFA is required for your role. Scan this secret with an authenticator app, then enter a code.</p>
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+    {% if secret %}<p class="muted">Secret: <code>{{ secret }}</code></p>{% endif %}
+    {% if uri %}<p class="muted" style="word-break:break-all">URI: {{ uri }}</p>{% endif %}
+    <form method="post" action="/login/mfa/enroll">
+      {% if csrf_token %}<input type="hidden" name="csrf_token" value="{{ csrf_token }}" />{% endif %}
+      <label for="code">Confirm code</label>
+      <input id="code" name="code" type="text" inputmode="numeric" required autofocus />
+      <div style="margin-top:18px"><button class="btn" type="submit" style="width:100%">Enable MFA</button></div>
+    </form>
+  </div>
+</div>
+{% endblock %}

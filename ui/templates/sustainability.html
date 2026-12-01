@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Sustainability · Morut{% endblock %}
+{% block content %}
+<div class="topbar"><div><h2>Sustainability</h2><div class="meta">{{ metrics.label }}</div></div></div>
+<div class="error" style="margin-bottom:14px">SYNTHETIC EXAMPLE DATA — not measured facility meters. Factor: {{ metrics.factor_source }}</div>
+<div class="grid kpi">
+  <div class="card kpi"><div class="label">kWh / bed-day</div><div class="value">{{ metrics.kwh_per_bed_day }}</div></div>
+  <div class="card kpi"><div class="label">Waste kg / patient-day</div><div class="value">{{ metrics.waste_kg_per_patient_day }}</div></div>
+  <div class="card kpi"><div class="label">Electricity CO₂e (t)</div><div class="value">{{ '%.2f'|format(metrics.electricity_co2e_tonnes) }}</div></div>
+  <div class="card kpi"><div class="label">CO₂e kg / patient-day</div><div class="value">{{ metrics.co2e_kg_per_patient_day }}</div></div>
+</div>
+{% if chart %}<div class="card" style="margin-top:16px">{{ chart|safe }}</div>{% endif %}
+{% if daily %}
+<div class="card" style="margin-top:16px">
+  <h3>Recent daily rows</h3>
+  <div class="table-wrap"><table>
+    <thead><tr>{% for k in daily[0].keys() %}<th>{{ k }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in daily %}<tr>{% for v in r.values() %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+</div>
+{% endif %}
+{% endblock %}
