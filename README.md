@@ -14,7 +14,7 @@ FastAPI + Jinja2/HTMX + Plotly, SQLite stores, role-based permissions, CSRF prot
 |---|---|
 | Ops & beds, staffing, finance, market intel, forecasts, assistant | `ui/app`, `scripts/`, `finance/`, `market_intel/`, `predictive/`, `assistant/` |
 | Adult Care Center (residents, staffing, daily life, billing, family, incidents) | `modules/adult_care.py`, `/acc` — see `docs/ADULT_CARE_CENTER.md` |
-| Research & Innovation (idea board, watchlist, innovation briefs) | `modules/research.py`, `/research` — see `docs/RESEARCH_INNOVATION.md` |
+| Research & Innovation (idea board, watchlist, innovation briefs, watchlist CLI) | `modules/research.py`, `scripts/research_add.py`, `/research` — see `docs/RESEARCH_INNOVATION.md` |
 | Badge access (doors + console login) | `modules/badge_access.py` — see `docs/BADGE_ACCESS.md` |
 | Procurement, security/CCTV, quality, workforce, sustainability, interop | `modules/` |
 | Roles & permissions, users | `docs/PERMISSIONS.md`, `docs/USERS.md` |
@@ -60,7 +60,18 @@ Legacy `RGH_*` aliases are still read for backwards compatibility.
 
 ```bash
 export PYTHONPATH=$PWD
-ui/.venv/bin/python -m pytest -q        # 114 tests
+ui/.venv/bin/python -m pytest -q        # 121 tests
+```
+
+To add a research watchlist item from the command line (creates and seeds the database if needed, skips duplicates, JSON on stdout, actor `research-bot`):
+
+```bash
+export PYTHONPATH=$PWD
+ui/.venv/bin/python scripts/research_add.py add --title "..." --source-url "https://..." \
+  --summary "..." --tags "open-model, news" --relevance "..." --evidence "news" --seen-via "..."
+ui/.venv/bin/python scripts/research_add.py list --since 2026-12-01
+ui/.venv/bin/python scripts/research_add.py exists --source-url "https://..."
+# equivalent: python -m modules.research add|list|exists ...
 ```
 
 ## Safety notes

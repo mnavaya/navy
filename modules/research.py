@@ -14,7 +14,7 @@ import uuid
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qsl, urlencode, urlparse
 from zoneinfo import ZoneInfo
 from . import audit
 from .permissions_ext import can
@@ -89,6 +89,7 @@ def _next_id(c, table, prefix):
 
 
 SEED_USER = {'username': 'system_seed', 'role': 'admin'}
+BOT_USER = {'username': 'research-bot', 'role': 'ops_manager'}
 
 
 def init_db():
@@ -115,13 +116,13 @@ def init_db():
         if not c.execute("SELECT 1 FROM metadata WHERE key='seeded'").fetchone():
             _seed(c)
             c.execute("INSERT INTO metadata VALUES ('seeded',?)", (today(),))
+        else:
+            _backfill_examples(c)
 
 
-def _seed(c):
-    """EXAMPLE planning content only. Nothing here is a verified claim or a decision."""
-    now = datetime.now(timezone.utc).isoformat()
-    d = today()
-    ideas = [
+def _seed_idea_specs():
+    """EXAMPLE planning ideas. Nothing here is a verified claim or a decision."""
+    return [
         ('Open-model research sandbox on synthetic data',
          'EXAMPLE. Stand up an isolated sandbox where the team can try openly licensed AI models on synthetic or de-identified data only, inspired by open scientific models such as CellGemma. Research use only; no clinical use.',
          'Cross-division', 'AI/ML', 'Exploring', 'Ops manager', 4, 3, ['example_voter_1', 'example_voter_2', 'example_voter_3']),
@@ -140,23 +141,15 @@ def _seed(c):
         ('Voice-to-text shift handover notes',
          'EXAMPLE. Parked until privacy and consent questions are answered: dictate handover notes for staff to confirm.',
          'Workforce', 'clinical-support', 'Parked', None, 2, 4, []),
+        ('Guideline-checked clinical decision support with staff sign-off',
+         'EXAMPLE. An open model (for example MedGemma 2) evaluated offline to surface relevant protocol or guideline excerpts and score calculations for staff review. It never diagnoses. Every suggestion is logged with the model version, the sources used and the approving clinician. Pilot only after local validation and clinician sign-off.',
+         'Cross-division', 'clinical-support', 'Idea', None, 4, 3, []),
     ]
-    ids = []
-    for title, desc, division, cat, status, owner, impact, effort, voters in ideas:
-        iid = _next_id(c, 'ideas', 'IDEA')
-        ids.append(iid)
-        c.execute('INSERT INTO ideas VALUES (?,?,?,?,?,?,?,?,?,1,?,?,?)',
-                  (iid, title, desc, division, cat, status, owner, impact, effort, 'system_seed', now, now))
-        c.execute('INSERT INTO status_history(idea_id,from_status,to_status,actor,note,ts) VALUES (?,?,?,?,?,?)',
-                  (iid, None, 'Idea', 'system_seed', 'Seeded EXAMPLE idea', now))
-        if status != 'Idea':
-            c.execute('INSERT INTO status_history(idea_id,from_status,to_status,actor,note,ts) VALUES (?,?,?,?,?,?)',
-                      (iid, 'Idea', status, 'system_seed', 'Seeded EXAMPLE status', now))
-        for v in voters:
-            c.execute('INSERT INTO votes VALUES (?,?,?)', (iid, v, now))
-    c.execute('INSERT INTO comments VALUES (?,?,?,?,?)',
-              ('CMT-0001', ids[0], 'system_seed', 'EXAMPLE comment: first question to settle is which synthetic datasets are safe to use.', now))
-    watch = [
+
+
+def _seed_watch_specs():
+    """EXAMPLE watchlist rows. idea_title links to a seeded idea, or None."""
+    return [
         ('CellGemma: open model for predicting cell response (EXAMPLE entry)',
          'LinkedIn post seen by Morgan (original link not captured)', '',
          'Reported in a LinkedIn post as an open model from Google (Apache 2.0 license), built on Gemma 4 E4B and able to run on a single GPU. '
@@ -165,27 +158,107 @@ def _seed(c):
          'EARLY PRECLINICAL findings only: not a clinical treatment, not for clinical use. Details not independently verified by Morut.',
          'ai, open-model, preclinical, drug-discovery, crispr, gemma, apache-2.0',
          'Shows how small open models can run on modest hardware and support research prioritization. Idea source for a Morut research sandbox on synthetic data only; no clinical application.',
-         'preclinical', ids[0]),
+         'preclinical', 'Open-model research sandbox on synthetic data'),
         ('EXAMPLE topic: AI-drafted reports for department heads',
          'Internal placeholder', '',
          'Placeholder topic to research: tools and patterns for generating role-specific operational reports with human review before sending. No claims verified.',
          'ai, reporting, operations',
-         'Supports the role-specific report email design for department heads.', 'internal note', ids[1]),
+         'Supports the role-specific report email design for department heads.', 'internal note',
+         'Role-specific morning reports emailed to department heads'),
         ('EXAMPLE topic: privacy-preserving use of open models',
          'Internal placeholder', '',
          'Placeholder topic to research: running open models locally so no resident or patient data leaves Morut systems; evaluation, licensing and governance checklists. No claims verified.',
          'privacy, open-model, governance, security',
-         'Needed before any AI pilot touches de-identified operational data.', 'internal note', ids[0]),
+         'Needed before any AI pilot touches de-identified operational data.', 'internal note',
+         'Open-model research sandbox on synthetic data'),
         ('EXAMPLE topic: non-camera fall-detection approaches for residential homes',
          'Internal placeholder', '',
          'Placeholder topic to research: sensing approaches that respect residents\' dignity and privacy, and what evidence exists. No claims verified; any clinical safety claim needs qualified review.',
          'adult-care, safety, sensors, privacy',
          'Possible Adult Care Center safety innovation; staff and family consultation required.', 'internal note', None),
+        ('MedGemma 2: open model trained on clinical knowledge (EXAMPLE entry)',
+         'LinkedIn post by James Manyika',
+         'https://lnkd.in/p/gAUNq5ex',
+         'Reported in a LinkedIn post by James Manyika as Google\'s open model trained on clinical knowledge, released in the same week as CellGemma. '
+         'Foundational research is published in Nature Medicine under the title "An open vision-language model for diverse medical applications". '
+         'The post describes developers using it to build tools that help clinicians access the right patient information or history at the right time, verify responses by searching medical literature or a health system\'s own guidelines, and evaluate clinical scores with established guidelines. '
+         'The post states that MedGemma (since 2025) has been downloaded more than 10 million times and that more than 1,000 specialized models have been built on it; those usage figures are company claims and are not independently verified by Morut. '
+         'Filed as vendor claim: the foundational paper is peer-reviewed, but the usage statistics are a vendor claim. '
+         'Not for clinical use without local validation and clinician sign-off. Details not independently verified by Morut.',
+         'open-model, clinical-knowledge, decision-support, google',
+         'Relevant to guideline-checked decision support and to audit and governance (logging model version, sources and the approving clinician). Clinical use requires local validation and clinician sign-off; this entry is not approval for any clinical use.',
+         'vendor claim', 'Guideline-checked clinical decision support with staff sign-off'),
     ]
-    for title, source, url, summary, tags, rel, ev, idea_id in watch:
-        c.execute('INSERT INTO watch_items VALUES (?,?,?,?,?,?,?,?,?,1,?,?)',
-                  (_next_id(c, 'watch_items', 'RES'), title, source, url, summary, tags, rel, ev, idea_id, 'system_seed', d))
-    _event(c, SEED_USER, 'seed', 'research', {'ideas': len(ideas), 'watch_items': len(watch)})
+
+
+def _insert_seed_idea(c, spec, now):
+    title, desc, division, cat, status, owner, impact, effort, voters = spec
+    iid = _next_id(c, 'ideas', 'IDEA')
+    c.execute('INSERT INTO ideas VALUES (?,?,?,?,?,?,?,?,?,1,?,?,?)',
+              (iid, title, desc, division, cat, status, owner, impact, effort, 'system_seed', now, now))
+    c.execute('INSERT INTO status_history(idea_id,from_status,to_status,actor,note,ts) VALUES (?,?,?,?,?,?)',
+              (iid, None, 'Idea', 'system_seed', 'Seeded EXAMPLE idea', now))
+    if status != 'Idea':
+        c.execute('INSERT INTO status_history(idea_id,from_status,to_status,actor,note,ts) VALUES (?,?,?,?,?,?)',
+                  (iid, 'Idea', status, 'system_seed', 'Seeded EXAMPLE status', now))
+    for v in voters:
+        c.execute('INSERT INTO votes VALUES (?,?,?)', (iid, v, now))
+    return iid
+
+
+def _insert_seed_watch(c, spec, idea_ids, d):
+    title, source, url, summary, tags, rel, ev, idea_title = spec
+    idea_id = idea_ids.get(idea_title) if idea_title else None
+    wid = _next_id(c, 'watch_items', 'RES')
+    c.execute('INSERT INTO watch_items VALUES (?,?,?,?,?,?,?,?,?,1,?,?)',
+              (wid, title, source, url, summary, tags, rel, ev, idea_id, 'system_seed', d))
+    return wid
+
+
+def _seed(c):
+    """EXAMPLE planning content only. Nothing here is a verified claim or a decision."""
+    now = datetime.now(timezone.utc).isoformat()
+    d = today()
+    idea_ids = {}
+    for spec in _seed_idea_specs():
+        idea_ids[spec[0]] = _insert_seed_idea(c, spec, now)
+    c.execute('INSERT INTO comments VALUES (?,?,?,?,?)',
+              ('CMT-0001', idea_ids['Open-model research sandbox on synthetic data'], 'system_seed',
+               'EXAMPLE comment: first question to settle is which synthetic datasets are safe to use.', now))
+    for spec in _seed_watch_specs():
+        _insert_seed_watch(c, spec, idea_ids, d)
+    _event(c, SEED_USER, 'seed', 'research', {'ideas': len(idea_ids), 'watch_items': len(_seed_watch_specs())})
+
+
+def _backfill_examples(c):
+    """Add catalog EXAMPLE rows that are missing from a database seeded before they existed."""
+    now = datetime.now(timezone.utc).isoformat()
+    d = today()
+    idea_ids = {r['title']: r['id'] for r in c.execute('SELECT id, title FROM ideas')}
+    added_ideas, added_watch = [], []
+    for spec in _seed_idea_specs():
+        if any(normalize_title(t) == normalize_title(spec[0]) for t in idea_ids):
+            continue
+        iid = _insert_seed_idea(c, spec, now)
+        idea_ids[spec[0]] = iid
+        added_ideas.append(iid)
+    # Refresh map with normalized titles too so watch links resolve if titles match after normalize.
+    by_norm = {normalize_title(t): i for t, i in idea_ids.items()}
+    resolved = {t: idea_ids.get(t) or by_norm.get(normalize_title(t)) for t in idea_ids}
+    resolved.update({spec[0]: (idea_ids.get(spec[0]) or by_norm.get(normalize_title(spec[0]))) for spec in _seed_idea_specs()})
+    existing = list(c.execute('SELECT id, title, source_url FROM watch_items'))
+    for spec in _seed_watch_specs():
+        if _match_watch(existing, spec[0], spec[2]):
+            continue
+        wid = _insert_seed_watch(c, spec, resolved, d)
+        existing.append({'id': wid, 'title': spec[0], 'source_url': spec[2]})
+        added_watch.append(wid)
+    if added_ideas or added_watch:
+        _event(c, SEED_USER, 'seed-backfill', 'research',
+               {'ideas': added_ideas, 'watch_items': added_watch})
+        audit.log_event(SEED_USER, 'research:seed-backfill', 'research', 'success',
+                        detail={'ideas': added_ideas, 'watch_items': added_watch})
+
 
 
 # ---------- validation ----------
@@ -350,6 +423,200 @@ def verify_journal(user):
     return {'ok': True, 'records': n, 'first_bad_seq': None}
 
 
+# ---------- watchlist CLI helpers (dedupe, add, list, exists) ----------
+def normalize_url(url):
+    """Canonical form for dedupe. Empty URLs do not match each other."""
+    v = str(url or '').strip()
+    if not v:
+        return ''
+    p = urlparse(v)
+    scheme = (p.scheme or '').lower()
+    netloc = (p.netloc or '').lower()
+    if netloc.startswith('www.'):
+        netloc = netloc[4:]
+    host, _, port = netloc.rpartition(':')
+    if host and ((scheme == 'http' and port == '80') or (scheme == 'https' and port == '443')):
+        netloc = host
+    path = (p.path or '').rstrip('/')
+    q = []
+    if p.query:
+        drop = {'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id', 'fbclid', 'gclid'}
+        kept = [(k, val) for k, val in parse_qsl(p.query, keep_blank_values=True) if k.lower() not in drop]
+        if kept:
+            q = [urlencode(kept)]
+    out = f'{scheme}://{netloc}{path}'
+    if q:
+        out += '?' + q[0]
+    return out
+
+
+def normalize_title(title):
+    t = str(title or '').strip().lower()
+    t = re.sub(r'\s*\(example entry\)\s*$', '', t)
+    t = re.sub(r'[^a-z0-9]+', ' ', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def _match_watch(rows, title=None, source_url=None):
+    """Return the first matching row (URL first, then title). Empty URLs are ignored."""
+    nu, nt = normalize_url(source_url or ''), normalize_title(title or '')
+    if nu:
+        for r in rows:
+            if normalize_url(r['source_url'] if not isinstance(r, dict) else r.get('source_url', '')) == nu:
+                return dict(r) if not isinstance(r, dict) else r, 'url'
+    if nt:
+        for r in rows:
+            existing = r['title'] if not isinstance(r, dict) else r.get('title', '')
+            if normalize_title(existing) == nt:
+                return dict(r) if not isinstance(r, dict) else r, 'title'
+    return None
+
+
+def find_watch_duplicate(title=None, source_url=None):
+    """Return {'item', 'match'} if a watchlist row already has this URL or title."""
+    init_db()
+    with _conn() as c:
+        rows = c.execute('SELECT * FROM watch_items').fetchall()
+    hit = _match_watch(rows, title, source_url)
+    if not hit:
+        return None
+    item, match = hit
+    return {'item': dict(item), 'match': match}
+
+
+def watch_exists(title=None, source_url=None):
+    """JSON-ready existence check used by the CLI."""
+    init_db()
+    found = find_watch_duplicate(title, source_url)
+    if not found:
+        return {'status': 'ok', 'exists': False}
+    item = found['item']
+    return {'status': 'ok', 'exists': True, 'match': found['match'],
+            'existing_id': item['id'], 'existing_title': item['title'],
+            'existing_url': item['source_url'], 'added_on': item['added_on']}
+
+
+def list_watch_since(since, user=None):
+    """Watch items with added_on on or after YYYY-MM-DD (America/Chicago calendar date)."""
+    user = user or BOT_USER
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(since or '')):
+        raise ValueError('since must be a date in YYYY-MM-DD format')
+    items = list_watch(user)
+    return [w for w in items if w['added_on'] >= since]
+
+
+def add_watchlist_item(data, user=None, example=False):
+    """Validate and insert a watchlist item, or skip if the URL or title already exists.
+
+    Uses the same field rules as mutate(..., 'watch', ...). Actor defaults to research-bot.
+    Writes the local hash-chained journal and the shared audit log. Returns a JSON-ready dict.
+    """
+    user = user or BOT_USER
+    audit.guarded(user, ACTION_PERMS['watch'], 'research:watch')
+    init_db()
+    title = _text(data, 'title', 140)
+    source = _text(data, 'source', 140) if str(data.get('source', '') or '').strip() else (
+        urlparse(str(data.get('source_url', '') or '')).netloc or 'Unspecified source')
+    source = _text({'source': source}, 'source', 140)
+    url = _url(data)
+    summary = _text(data, 'summary', 1500)
+    tags = _tags(data)
+    relevance = _text(data, 'relevance', 600)
+    evidence = _choice(data, 'evidence', EVIDENCE)
+    idea_id = str(data.get('idea_id', '') or '').strip() or None
+    found = find_watch_duplicate(title, url)
+    if found:
+        item = found['item']
+        return {'status': 'skipped', 'reason': 'duplicate', 'match': found['match'],
+                'existing_id': item['id'], 'existing_title': item['title'],
+                'existing_url': item['source_url']}
+    now_day = today()
+    with _conn() as c:
+        c.execute('BEGIN IMMEDIATE')
+        # Re-check inside the lock in case of a race with another writer.
+        rows = c.execute('SELECT * FROM watch_items').fetchall()
+        hit = _match_watch(rows, title, url)
+        if hit:
+            item, match = hit
+            return {'status': 'skipped', 'reason': 'duplicate', 'match': match,
+                    'existing_id': item['id'], 'existing_title': item['title'],
+                    'existing_url': item['source_url']}
+        if idea_id and not c.execute('SELECT 1 FROM ideas WHERE id=?', (idea_id,)).fetchone():
+            raise ValueError('Unknown idea to link')
+        wid = _next_id(c, 'watch_items', 'RES')
+        c.execute('INSERT INTO watch_items VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+                  (wid, title, source, url, summary, tags, relevance, evidence,
+                   idea_id, 1 if example else 0, user['username'], now_day))
+        detail = {'evidence': evidence, 'linked_idea': idea_id, 'example': bool(example)}
+        _event(c, user, 'watch', wid, detail)
+    audit.log_event(user, 'research:watch', wid, 'success', detail=detail)
+    return {'status': 'added', 'id': wid, 'title': title, 'source_url': url,
+            'evidence': evidence, 'example': bool(example), 'added_by': user['username'],
+            'added_on': now_day, 'idea_id': idea_id}
+
+
+def cli_main(argv=None):
+    """python -m modules.research add|list|exists ...  (JSON on stdout)."""
+    import argparse
+
+    class _JsonParser(argparse.ArgumentParser):
+        def error(self, message):
+            print(json.dumps({'status': 'error', 'error': message}))
+            raise SystemExit(2)
+
+    parser = _JsonParser(
+        prog='modules.research',
+        description='Add or query Morut Research watchlist items. Prints JSON. Never diagnoses.')
+    sub = parser.add_subparsers(dest='cmd', required=True, parser_class=_JsonParser)
+
+    add_p = sub.add_parser('add', help='Insert a watchlist item (skips duplicates)')
+    add_p.add_argument('--title', required=True)
+    add_p.add_argument('--source-url', default='', dest='source_url')
+    add_p.add_argument('--summary', required=True)
+    add_p.add_argument('--tags', default='')
+    add_p.add_argument('--relevance', required=True)
+    add_p.add_argument('--evidence', required=True,
+                       help='One of: ' + ', '.join(EVIDENCE))
+    add_p.add_argument('--seen-via', default='', dest='seen_via',
+                       help='Source label (for example a publication or "LinkedIn post"). Optional.')
+    add_p.add_argument('--idea-id', default='', dest='idea_id')
+    add_p.add_argument('--example', action='store_true', help='Label the row EXAMPLE')
+
+    list_p = sub.add_parser('list', help='List watchlist items added on or after a date')
+    list_p.add_argument('--since', required=True, help='Inclusive date YYYY-MM-DD (America/Chicago)')
+
+    ex_p = sub.add_parser('exists', help='Check whether a title or URL is already on the watchlist')
+    ex_p.add_argument('--title', default='')
+    ex_p.add_argument('--source-url', default='', dest='source_url')
+
+    args = parser.parse_args(argv)
+
+    def _out(obj, code=0):
+        print(json.dumps(obj, ensure_ascii=False, indent=2, default=str))
+        return code
+
+    try:
+        if args.cmd == 'add':
+            data = {'title': args.title, 'source_url': args.source_url, 'summary': args.summary,
+                    'tags': args.tags, 'relevance': args.relevance, 'evidence': args.evidence,
+                    'source': args.seen_via, 'idea_id': args.idea_id}
+            return _out(add_watchlist_item(data, user=BOT_USER, example=args.example))
+        if args.cmd == 'list':
+            items = list_watch_since(args.since, user=BOT_USER)
+            slim = [{'id': w['id'], 'title': w['title'], 'source': w['source'], 'source_url': w['source_url'],
+                     'evidence': w['evidence'], 'tags': w['tags'], 'added_on': w['added_on'],
+                     'added_by': w['added_by'], 'idea_id': w['idea_id'], 'example': bool(w['example'])}
+                    for w in items]
+            return _out({'status': 'ok', 'since': args.since, 'count': len(slim), 'items': slim})
+        if args.cmd == 'exists':
+            if not (args.title or args.source_url):
+                raise ValueError('exists requires --title and/or --source-url')
+            return _out(watch_exists(args.title, args.source_url))
+    except (ValueError, PermissionError, KeyError) as e:
+        return _out({'status': 'error', 'error': str(e)}, 2)
+    return _out({'status': 'error', 'error': 'unknown command'}, 2)
+
+
 # ---------- innovation brief (template fill, no external AI) ----------
 _CAT = {
     'AI/ML': {
@@ -510,3 +777,7 @@ def mutate(user, action, data):
         _event(c, user, action, resource, detail)
     audit.log_event(user, 'research:' + action, resource, 'success', detail=detail)
     return resource
+
+
+if __name__ == "__main__":
+    raise SystemExit(cli_main())

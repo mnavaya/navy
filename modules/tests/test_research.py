@@ -30,15 +30,24 @@ def idea(user=REQ, **over):
 def test_seed_is_idempotent_labelled_and_includes_cellgemma():
     rs.init_db()
     ideas = rs.list_ideas(ADMIN)
-    assert len(ideas) == 6 and all(i['example'] for i in ideas)
+    assert len(ideas) == 7 and all(i['example'] for i in ideas)
     watch = rs.list_watch(ADMIN)
-    assert len(watch) == 4 and all(w['example'] for w in watch)
+    assert len(watch) == 5 and all(w['example'] for w in watch)
     cell = [w for w in watch if 'CellGemma' in w['title']][0]
     txt = cell['summary']
     assert cell['evidence'] == 'preclinical' and 'LinkedIn' in cell['source']
     for needle in ('Apache 2.0', 'Gemma 4 E4B', 'single GPU', 'CRISPR', 'CAR-T', 'not for clinical use', 'PRECLINICAL'):
         assert needle in txt
     assert {i['division'] for i in ideas} & {'Adult Care Center'}
+    assert cell['source_url'] == ''
+    med = [w for w in watch if 'MedGemma 2' in w['title']][0]
+    assert med['evidence'] == 'vendor claim' and med['source_url'] == 'https://lnkd.in/p/gAUNq5ex'
+    for needle in ('Nature Medicine', 'clinical knowledge', '10 million', '1,000', 'vendor claim', 'clinician sign-off'):
+        assert needle in med['summary'] or needle in med['relevance']
+    cds = [i for i in ideas if i['title'].startswith('Guideline-checked')][0]
+    assert cds['category'] == 'clinical-support' and cds['division'] == 'Cross-division'
+    assert 'never diagnoses' in cds['description'] and cds['example']
+    assert med['idea_id'] == cds['id']
     blob = json.dumps(ideas) + json.dumps(watch)
     assert 'Riverside' not in blob and 'RGH' not in blob
 
@@ -142,9 +151,11 @@ def test_watchlist_add_validation_search_filter():
                 {'idea_id': 'IDEA-9999'}, {'tags': '<script>'}, {'title': ''}, {'summary': 'mail a@b.co'}):
         with pytest.raises(ValueError): rs.mutate(REQ, 'watch', {**base, **bad})
     assert [x['id'] for x in rs.list_watch(REQ, q='open model x')] == [w]
-    assert [x['id'] for x in rs.list_watch(REQ, evidence='vendor claim')] == [w]
+    claimed = rs.list_watch(REQ, evidence='vendor claim')
+    assert w in [x['id'] for x in claimed] and all(x['evidence'] == 'vendor claim' for x in claimed)
+    assert any('MedGemma 2' in x['title'] for x in claimed)
     assert w in [x['id'] for x in rs.list_watch(REQ, tag='open-model')]
-    assert len(rs.list_watch(REQ, tag='open-model')) == 3
+    assert len(rs.list_watch(REQ, tag='open-model')) == 4
     assert all('CellGemma' in x['title'] for x in rs.list_watch(REQ, evidence='preclinical'))
     assert 'ai' in rs.all_tags(REQ)
 
@@ -189,7 +200,7 @@ def test_denied_mutation_is_audited_and_unknown_action():
 
 def test_summary_aggregate():
     s = rs.summary(REQ)
-    assert s['ideas'] == 6 and s['watch_items'] == 4 and sum(s['by_status'].values()) == 6 and len(s['top']) == 3
+    assert s['ideas'] == 7 and s['watch_items'] == 5 and sum(s['by_status'].values()) == 7 and len(s['top']) == 3
 
 
 # ----- full app -----

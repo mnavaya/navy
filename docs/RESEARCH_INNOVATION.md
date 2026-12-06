@@ -36,10 +36,11 @@ Fields: title, source label, optional source URL (http/https only), summary, tag
 
 Seeded entries are all labelled **EXAMPLE**:
 
-- **CellGemma**: seen on LinkedIn (original link not captured). Recorded only from the post: open model from Google, Apache 2.0, built on Gemma 4 E4B, runs on a single GPU, predicts cell response to perturbations (drugs, cytokines, CRISPR) to help researchers prioritize drugs or CRISPR targets, and a reported finding in lab-grown cells that a CAR-T sensitization effect could be predicted. Evidence level `preclinical`: early findings only, not for clinical use, not independently verified by Morut.
+- **CellGemma**: seen on LinkedIn (original link not captured; source URL left blank). Recorded only from the post: open model from Google, Apache 2.0, built on Gemma 4 E4B, runs on a single GPU, predicts cell response to perturbations (drugs, cytokines, CRISPR) to help researchers prioritize drugs or CRISPR targets, and a reported finding in lab-grown cells that a CAR-T sensitization effect could be predicted. Evidence level `preclinical`: early findings only, not for clinical use, not independently verified by Morut.
+- **MedGemma 2**: recorded only from James Manyika's LinkedIn post (`https://lnkd.in/p/gAUNq5ex`). Google's open model trained on clinical knowledge, released in the same week as CellGemma. Foundational research published in Nature Medicine ("An open vision-language model for diverse medical applications"). Use cases described in the post: apps that help clinicians access the right patient information or history at the right time, verify responses against medical literature or a health system's own guidelines, and evaluate clinical scores with established guidelines. The post states that MedGemma (since 2025) has been downloaded more than 10 million times and that more than 1,000 specialized models have been built on it; those usage figures are company claims. Evidence level `vendor claim` (the paper is peer-reviewed; the usage statistics are a vendor claim). Clinical use requires local validation and clinician sign-off; this entry is not approval for any clinical use. Linked to the guideline-checked decision-support idea below.
 - Three placeholder topics (AI-drafted department-head reports, privacy-preserving use of open models, non-camera fall-detection for residential homes) at evidence level `internal note`; no external claims are made.
 
-Six EXAMPLE ideas are also seeded across divisions, including Adult Care Center. Replace or archive them as real ideas arrive; do not delete the database to reset the demo.
+Seven EXAMPLE ideas are also seeded across divisions, including Adult Care Center and a hospital-wide (Cross-division) idea, **Guideline-checked clinical decision support with staff sign-off**: an open model (for example MedGemma 2) evaluated offline to surface protocol or guideline excerpts and score calculations for staff review; it never diagnoses; every suggestion is logged with the model version, the sources used and the approving clinician; pilot only after local validation. Replace or archive seeded rows as real ideas arrive; do not delete the database to reset the demo. `init_db()` backfills these catalog rows into databases that were seeded before they existed.
 
 ## Innovation brief generator
 
@@ -60,12 +61,33 @@ Questions such as "Research and innovation summary", "research watchlist" or "id
 
 ## Store and audit
 
-`modules/data/research.sqlite`, created and seeded on first access (idempotent), contains `ideas`, `votes`, `comments`, `status_history`, `watch_items`, `metadata` and `events`. Every create, vote, comment, status change, score change and watchlist add:
+`modules/data/research.sqlite`, created and seeded on first access (idempotent), contains `ideas`, `votes`, `comments`, `status_history`, `watch_items`, `metadata` and `events`. Every create, vote, comment, status change, score change and watchlist add (including CLI adds):
 
 1. commits with a row in `events` (append-only, hash-chained: sequence, previous hash, SHA-256) in the same SQLite transaction, and
 2. writes an entry to the shared hash-chained audit log (`modules.audit`).
 
 `verify_journal(user)` (managers) detects changed, removed or reordered journal rows; the board shows its result to managers. This detects tampering; it is not an externally anchored ledger. Free text is limited in length and rejects email addresses, phone-like numbers and resident/family/staff/record identifiers; output is HTML-escaped by Jinja.
+
+## Watchlist CLI
+
+Use this to add items spotted on the web (news, papers, vendor posts) without opening the UI. It creates and seeds the database if needed, validates with the same rules as the form, and skips a row whose normalized URL or title is already present (empty URLs are not treated as duplicates of each other). The actor on the hash-chained journal and the shared audit log is `research-bot`. Output is JSON.
+
+```sh
+export PYTHONPATH=$PWD
+# add (optional --seen-via, --idea-id, --example)
+ui/.venv/bin/python scripts/research_add.py add \
+  --title "MedGemma 2: open model trained on clinical knowledge (EXAMPLE entry)" \
+  --source-url "https://lnkd.in/p/gAUNq5ex" \
+  --summary "..." --tags "open-model, clinical-knowledge, decision-support, google" \
+  --relevance "..." --evidence "vendor claim" \
+  --seen-via "LinkedIn post by James Manyika" --example
+
+ui/.venv/bin/python scripts/research_add.py list --since 2026-12-01
+ui/.venv/bin/python scripts/research_add.py exists --title "MedGemma 2: open model trained on clinical knowledge (EXAMPLE entry)"
+ui/.venv/bin/python scripts/research_add.py exists --source-url "https://lnkd.in/p/gAUNq5ex"
+```
+
+`python -m modules.research add|list|exists ...` is equivalent. Exit code 0 means added, skipped (duplicate) or a successful query; 2 means a validation or usage error (also JSON).
 
 ## Verification
 
@@ -80,4 +102,4 @@ bash ui/run.sh  # 127.0.0.1:8501 by default
 
 ## Follow-ups
 
-Edit/delete of ideas and comments, notifications, attachments, duplicate detection, a research review cadence and an agreed decision rubric for Pilot candidate → Adopted. Real entries need a named reviewer for any item that touches clinical practice. No HOD email delivery or external messaging is part of this module.
+Edit/delete of ideas and comments, notifications, attachments, UI-side duplicate detection, a scheduled web scan that feeds this CLI, a research review cadence and an agreed decision rubric for Pilot candidate → Adopted. Real entries need a named reviewer for any item that touches clinical practice. No HOD email delivery or external messaging is part of this module.
